@@ -181,3 +181,20 @@ USTH_Chatbot/src/vector_db/
 
 # Large PDFs or data
 *.pdf
+# Vector DB / indices / cache
+*.sqlite3
+*.bin
+vector_db/
+USTH_Chatbot/src/vector_db/
+
+# Docker volume and DB data
+volumes/
+src/volumes/
+USTH_Chatbot/volumes/
+
+# Large PDFs
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
