@@ -169,3 +169,15 @@ models/
 data/
 src/data/
 key.json
+# DB and vector indexes
+*.sqlite3
+*.bin
+
+# Milvus/ETCD volumes
+volumes/
+USTH_Chatbot/volumes/
+src/volumes/
+USTH_Chatbot/src/vector_db/
+
+# Large PDFs or data
+*.pdf
