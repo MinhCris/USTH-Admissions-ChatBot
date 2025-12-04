@@ -1,0 +1,54 @@
+URL: https://usth.edu.vn/chon-loi-di-rieng-cuu-hoc-vien-usth-gat-trai-ngot-tai-dat-nuoc-hinh-luc-lang-25667/
+Title: Chọn lối đi riêng, cựu học viên USTH gặt “trái ngọt” tại đất nước hình lục lăng
+================================================================================
+**Choosing His Own Path: USTH Alumnus Thrives in France**
+
+Trần Mai Thành, a former student of the first master's program in Information Technology - Communication at the University of Science and Technology of Hanoi (USTH), has found success and opportunity in France. His bold decision to choose USTH, when it was still a relatively new and unfamiliar institution in Vietnam, led to unexpected experiences and achievements.
+
+**A Pivotal Decision**
+
+Born into a family of educators (both parents were physics teachers), Trần Mai Thành developed an early interest in science and technology. Graduating from the Hanoi - Amsterdam High School for the Gifted in Physics and then the Faculty of Electronics - Telecommunications at Hanoi University of Science and Technology, he always aspired to advance his studies, ultimately aiming for a PhD.
+
+While researching master's programs, he discovered USTH, which was newly established and just beginning to recruit master's students in Information Technology - Communication. Intrigued by its novelty, Thành was drawn to the international learning environment, professors from prestigious universities, modern curriculum, reasonable tuition fees, and, most notably, instruction entirely in English – a rarity for master's programs in Vietnam at the time.
+
+"Although the university was still unfamiliar to many people then, I wanted to try it and believed it would be the right place to continue my academic journey," Thành shared.
+
+**Proving His Choice**
+
+Enrolling in the Master's program in Information Technology - Communication (2011-2013), Thành was among the first students to experience USTH's new training model. Recalling that time, he said, "The USTH master's program was built to be comprehensive and up-to-date, equipping students with a strong foundation of skills. However, to keep up with the program, one needed to be proactive, serious, and truly eager to learn. If a skill was weak, students had to be prepared to 'grind' to improve themselves."
+
+Through this "trial by fire," Thành recognized that USTH graduates could confidently rely on their professional skills, adaptability, and ability to update their knowledge, which were comparable to those of international students. He saw this as a crucial foundation for further studies or employment in a global environment.
+
+He also praised the close cooperation between USTH and French universities and research institutes. French professors not only encouraged and acknowledged the students' diligence, but also proactively introduced and supported them in accessing internship opportunities in major laboratories in France.
+
+"That year, 100% of my master's classmates found internship positions in France. I interned at the INRIA/IRISA lab, belonging to the CAIRN research group at the University of Rennes, with the topic "Implementation of a Super-Fast Filter on FPGA". After 6 months of effort, the professors "offered" me the opportunity to stay and pursue a PhD. It was a major turning point for me," Thành recalled.
+
+He believes that the international learning environment at USTH served as an important foundation, enabling him to confidently enter the PhD program at the Department of Information and Communication Technology, University of Rennes (France). With its practical curriculum and numerous assignments and presentations, USTH honed Thành's presentation, analysis, critical thinking, and problem-solving skills—essential for in-depth research at the PhD level. The opportunity to continue working with the professors who taught him in the master's program also provided Thành with many advantages and meaningful experiences.
+
+**Unforgettable Memories at USTH**
+
+Looking back on his time at USTH, Thành believes that the most valuable lesson was not only the specialized knowledge, but also the way of thinking and the serious, proactive learning attitude. One of his most unforgettable memories was when he studied VHDL programming (a hardware description language).
+
+"At university, I had only been introduced to the principles and had not actually practiced writing code. Therefore, when I studied this subject at USTH and had to program a large assignment, it was a real challenge for me. Fortunately, it coincided with the May 1st holiday, and I used that time to 'grind' code and complete the assignment on time," Thành recalled.
+
+Completing that assignment not only helped Thành achieve a high score, but also unexpectedly opened the door to his career later on. Thanks to the skills he acquired, Thành had the opportunity to intern in France, using VHDL to program FPGA. This opportunity continued to accompany him throughout his PhD and even to his current job at Steel – an electronics company belonging to the Actia group, specializing in the aerospace field. He currently holds the position of FPGA Development Engineer at the NewSpace FPGA department, which focuses on developing programmable circuits (FPGA) for NewSpace projects.
+
+"If I hadn't spent those days diligently learning VHDL programming, perhaps I wouldn't have found my own path and my true passion," Thành said.
+
+**His Heart Always with USTH**
+
+Although his current work is mainly related to the aerospace field, with many military projects, he has not had the opportunity to collaborate with the university. However, Thành still maintains connections and feels a strong connection to USTH. He revealed that he recommended his best friend to study for a master's at USTH, and the good news is that his friend later found love and became a lecturer at the university. He is also always willing to support USTH students if they go to France for internships or research, helping them to quickly adapt to the new environment and ease their homesickness.
+
+Based on his own experiences, Thành believes that perseverance and proactivity with the chosen path are the most important things for students studying science and technology, as these fields require sustained effort, a spirit of self-learning, and a high capacity for adaptation.
+
+"There will be times when you feel things are difficult, unclear, or that you're not good enough. But if you maintain your curiosity, your desire to improve, and are always willing to learn, you will gradually overcome everything," Thành said.
+
+Additionally, he encourages students to make the most of opportunities, from assignments and presentations to internships and conversations with professors. Many important turning points in a career can be formed from opportunities that seem ordinary and simple.
+
+In particular, he encourages students, if possible, to seek opportunities to study, intern, or conduct research abroad, even for a short time. Exposure to a new environment will give you a broader and more multi-dimensional perspective – not only on your major but also on your work style, academic culture, and approach to problem-solving. These are invaluable for long-term career development in science and technology.
+
+**Related Information**
+
+*   Master's in Information Technology at USTH: Real Learning, Real Work
+*   Information Technology and Communication – Vietnam-France Dual Degree Program
+*   USTH and the Lao Institute of Information and Communication Technology Collaborate to Promote Training in Information Technology and Communication.

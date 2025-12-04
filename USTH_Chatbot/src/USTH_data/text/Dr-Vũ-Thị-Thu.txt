@@ -1,0 +1,49 @@
+URL: https://usth.edu.vn/en/dr-vu-thi-thu-4904/
+Title: Dr. Vũ Thị Thu
+================================================================================
+**Dr. Vu Thi Thu**
+
+**Qualifications**
+
+*   **2008:** Bachelor of Physics, Faculty of Physics, Hanoi University of Education
+*   **2010:** Master of Physics, Faculty of Physics, Hanoi University of Education
+*   **2014:** Doctorate in Materials Chemistry, Pharmacochemistry, and pharmacology for development (PHARM-DEV), University of Toulouse, Paul Sabatier, France.
+
+**Achievements**
+
+*   Intellectual Woman Representative in Vietnam (2016)
+*   Asian Nanotechnology Forum (ANF) Representative (2015, 2016)
+
+**Teaching Interests**
+
+*   Solid-State Physics
+*   Physicochemistry of Interfaces
+*   General Physics
+*   Biosensors
+*   Microfluidics
+*   Fundamentals of Materials
+*   Nanomaterials for Environmental Applications
+*   Materials Characterization and Spectroscopy
+
+**Research Interests**
+
+Research focuses on the development of electrochemical micro-sensor systems oriented for applications in food safety, environmental monitoring, medicine, and precision agriculture. These sensors can be integrated with microfluidic systems (allowing precise manipulation at small volumes, on the nL scale) to create rapid, on-site, and automated analysis systems. Bio-recognition based on biochemical, immunological, or molecular amplification reactions are selected to enhance the selectivity of these sensors. Advanced materials such as metal nanoparticles, carbon nanotubes, conducting polymers, and metal-organic frameworks (MOFs) are incorporated onto the sensor surfaces to improve sensor sensitivity. In upcoming research, the goal is to integrate additional components with different functions, such as micro-reactors and micro-magnets, into these analytical systems. These analytical systems have high application potential in quality control for food safety and water environment monitoring on a large scale, and towards personalized medicine in the near future.
+
+**Selected Publications**
+
+*   Nguyen Tien Hoang, Pham Do Chung, Vu Thi Thu Ha, Pham Truong Thuan Nguyen, Pham Thi Nam, Tran Quang Hung, **Vu Thi Thu***, Electrochemical preparation of monodisperse Pt nanoparticles on grafted 4-aminothiophenol supporting layer for enhanced MOR reaction, *RSC Advances*, 2022, 12, 8137. ISSN: 2046-2069
+*   Vu Cam Nhung, Nguyen Ngoc Tien, Dau Thi Ngoc Nga, Pham Do Chung, Nguyen Thi Thanh Ngan, Vu Cam Tu, **Vu Thi Thu***, Facile preparation of uniform and stable AuNPs/rGO-PEDOT:PSS hybrid film for electrochemical detection of pharmaceutical residue in water, *Journal of Nanoparticles Research*, 2021, 24:34. ISSN (electronic) 1572-896X. ISSN (Print) 1388-0764
+*   Manh B Nguyen, Dau Thi Ngoc Nga, **Vu Thi Thu***, Giang H Le, Vu Thi Hong Nhung, Pham Thi Hai Yen, Tuan A Vu, Dao Ngoc Nhiem, Vu Thi Thu Ha*, Novel nanoscale Yb-MOF used as highly efficient electrode for heavy metal ions detection, *Journal of Materials Science*, 2021, 56, 8172–8185. ISSN (print): 0022-2461. ISSN (electronic): 1573-4803
+*   **Vu Thi Thu***, Dau Thi Ngoc Nga, Ly Cong Thanh, Pham Do Chung, Pham Van Trinh, Nguyen Thi Thanh Ngan, Aqueous electrodeposition of (AuNPs/MWCNT-PEDOT) composite for high-affinity acetylcholinesterase electrochemical sensors, *Journal of Materials Science*, 2020, 55, 9070–9081. ISSN: 0022-2461 (print), 1573-4803 (electronic)
+*   Dau Thi Ngoc Nga, Vu Viet Hung, Cao Thi Thanh, Nguyen Van Chuc, Ly Cong Thanh, Tran Dai Lam, Pham Truong Thuan Nguyen, Nguyen Thai Loc, Benoit Piro, **Vu Thi Thu***, In-situ electrochemically deposited Fe3O4 nanoparticles onto graphene nanosheets as amperometric amplifiers for electrochemical biosensing applications, *Sensors and Actuators B*, 2019, 283, 52-60. ISSN: 0925-4005.
+*   **Vu Thi Thu***, Bui Quang Tien, Dau Thi Ngoc Nga, Ly Cong Thanh, Le Hoang Sinh, Le Cam Tu, Tran Dai Lam, Reduced graphene oxide-polyaniline film as enhanced sensing interface for the detection of loop-mediated-isothermal-amplification products by open circuit potential measurement, *RSC Advances*, 2018, 8, 25361-25367. ISSN 2046-2069
+*   Biochip for real-time monitoring of Hepatitis B Virus (HBV) by combined loop-mediated isothermal amplification and solution-phase electrochemical detection for real-time monitoring hepatitis B virus (HBV), Bui Quang Tien, Nguyen Thy Ngoc, Nguyen Thai Loc, **Vu Thi Thu**, Tran Dai Lam, *Journal of Electronic Materials*, 46(6), 2017, 3565-3571. ISSN: 0361-5235
+*   Development of a PMMA electrochemical microfluidic device for carcinoembryonic antigen detection, Nguyen Van Anh, Hoang Van Trung, Bui Quang Tien, Nguyen Hai Binh, Cao Hong Ha, Nguyen Le Huy, Nguyen Thai Loc, **Vu Thi Thu**, Tran Dai Lam, *Journal of Electronic Materials* 45 (2016) 2455-2462. ISSN: 0361-5235
+*   Fabrication of PDMS-based microfluidic devices: Application for the synthesis of magnetic nanoparticles, **VU Thi Thu**, An Ngoc Mai, Bui Quang Tien, Hoang Van Trung, Phung Thi Thu, Nguyen Tran Thuat, Tran Dai Lam, *Journal of Electronic Materials* 45 (2016) 2576-2581. ISSN: 0361-5235
+
+\* Corresponding author
+
+**For further information, please visit:**
+
+*   Google Scholar
+*   Research Gate

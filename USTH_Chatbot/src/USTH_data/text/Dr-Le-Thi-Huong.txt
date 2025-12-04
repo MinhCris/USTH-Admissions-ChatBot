@@ -1,0 +1,31 @@
+URL: https://usth.edu.vn/en/dr-le-thi-huong-4939/
+Title: Dr. Le Thi Huong
+================================================================================
+**Qualifications**
+
+*   **2010:** Bachelor of Chemistry, Hanoi University of Science, Vietnam
+*   **2012:** Master of Science in Advanced Material and Electrochemistry, University of Science and Technology of Ha Noi (USTH)
+*   **2018:** PhD in Chemistry, Laboratoire de Physicochimie des Polymères et des Interfaces (LPPI), University of Cergy-Pontoise, France
+
+**Teaching Interests**
+
+*   Organic Chemistry
+*   Analytical Chemistry
+*   Materials for Energy Conversion and Storage
+*   Materials for Energy
+
+**Research Interests**
+
+Focuses on the development of organic materials for energy conversion. Primary interest lies in charge transport materials for organic and hybrid solar cells, with an emphasis on device performance and long-term operational stability (specifically solid-state dye-sensitized solar cells, perovskite solar cells, and organic photovoltaics). Other interests include electron donor and acceptor materials for the active layer of organic photovoltaics, interfacial materials and dopants for perovskite solar cells, and Visible and NIR photo-initiators for photo-polymerization processes.
+
+**Selected Publications**
+
+1.  Seul-Gi Kim, Thi Huong LE, Thybault de Monfreid de Monfreid, Fabrice Goubard, Thanh-Tuân Bui, Nam-Gyu Park. “Capturing mobile lithium ions in a molecular hole transporter enhances the thermal stability of perovskite solar cells”. *Advanced Materials* 33 (12), 2007431
+2.  Huong T Le, Rusrina Saleah, Nawee Kungwan, Mai‐Phuong Nghiem, Fabrice Goubard, Thanh‐Tuân Bui. “Synthesis, Thermal, Optical and Electrochemical Properties of Acridone and Thioxanthone Based Push‐Pull Molecules”. *Chemistry Select* 5 (48), 15180-15189
+3.  Alexandre Mau, Thi Huong LE, Celine Dietlin, Thanh-Tuan Bui, Bernadette Graff, Frederic Dumur, Fabrice Goubard and Jacques Lalevee. “Donor-acceptor-donor structured thioxanthone derivatives as visible photoinitiators”. *Polymer Chemistry* 2020, Advance Article. DOI: 10.1039/D0PY01244K
+4.  Thi Huong LE, Quang-Duy Dao, Mai-Phuong Nghiêm, Sébastien Péralta, Regis Guillot, Quoc Nghi Pham, Akihiko Fujii, Masanori Ozaki, Fabrice Goubard, Thanh-Tuân Bui. “Triphenylamine-thienothiophene organic charge transport molecular materials: impact of arylamine substitution position on thermal, photolectrochemical and photovoltaic properties”. *Chemistry-an Asian journal*. DOI: 10.1002/asia.201701790
+5.  Thi Huong LE, Van Quyen Nguyen, Pascal Martin, Gaelle Trippe-Allard, Jean-Christophe Lacroix. “Dithienylpyrrole Electrografting on a surface through the electroreduction of diazonium salts”, *Electrochem* 2020, 1, 20-31. https://doi.org/10.3390/electrochem1010003
+6.  Thitirat Putnin, Thi Huong LE, Thanh-Tuan Bui, Pierre-Henri Aubert, Fabrice Goubard, Kontad Ounnunkad, Sébastien Péralta, Jaroon Jakmunee, Aurica Farcas. “Poly(3,4- ethylenedioxythiophene/ permethylated β-cyclodextrin) pseudo- and polyrotaxane: Synthesis, characterization and application as hole transporting materials in perovskite solar cells”, *European Polymer Journal* 105 (2018) 250–256.
+7.  Mira Abdallah, Thi Huong LE, Bernadette Graff, Fabrice Morlet-Savary, Céline Dietlin, Frederic Dumur , Thanh-Tuan Bui, Fabrice Goubard, Jean-Pierre Fouassier, Jacques Lalevée “Acridone derivatives with Thermally Activated Delayed Fluorescence Property as High Performance Visible Light Photoinitiators for Cationic and Radical Photosensitive Resins for 3D Printing Technology and for low Migration Photopolymer Property”, *Polymer* 2018 https://doi.org/10.1016/j.polymer.2018.11.021
+8.  K. Mahesh, S. Karpagam, Thitirat Putnin, Thi Huong LE, Thanh-Tuan Bui, Kontad Ounnunkad, Fabrice Goubard. “Role of Cyano Substituents on Thiophene vinylene benzothiadiazole conjugated polymers and application as hole transporting materials in perovskite solar cells” *Journal of Photochemistry and Photobiology A: Chemistry* 2018 https://doi.org/10.1016/j.jphotochem.2018.11.024
+9.  Tran Quang Vinh, Le Thi Hoai Nam, Nguyen Van Quyen, Nguyen Thi Huong, Thi Huong LE, Michael Hunger et al, “Synthesis and characterization of ZSM-5/SBA-15 composite materials”, *Proceeding of IWNA* 2013, p.617-622, 2013.

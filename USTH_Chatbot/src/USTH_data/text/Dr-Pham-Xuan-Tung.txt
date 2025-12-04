@@ -1,0 +1,44 @@
+URL: https://usth.edu.vn/en/dr-pham-xuan-tung-5043/
+Title: Dr. Pham Xuan Tung
+================================================================================
+## Qualifications
+
+*   Bachelor's Degree, National Aerospace University, Kharkov, Ukraine
+*   Master's Degree, National Aerospace University, Kharkov, Ukraine
+*   PhD, Tokyo Institute of Technology, Tokyo, Japan
+
+## Teaching Interests
+
+*   Sensors and Analytical Devices
+*   Electrical Energy Storage
+
+## Research Interests
+
+*   Automatic Control Systems, Unmanned Vehicle Systems
+*   Unmanned air vehicles (UAVs), unmanned ground vehicles (UGVs), and autonomous underwater vehicles (AUVs) can be used in various civil applications such as real-time road traffic monitoring, search and rescue operations, delivery of goods, security, surveillance, and precise agriculture. Challenges in controlling these vehicles arise from the combination of nonlinear and linear controllers. Additional challenges include complex fault detection, collision avoidance, and swarm control.
+*   Weigh-in-motion systems and applications
+    *   Accurately and reliably measuring the gross weight and static load of axles of moving vehicles, particularly trucks, is crucial for preventing road damage, improving traffic safety, and monitoring efficiency. This type of vehicle weight measurement is referred to as "weigh-in-motion" (WIM). While WIM is conventionally used for estimating vehicle gross weight, it is also valuable for estimating the static axle load, the height of the vehicle’s center of gravity, and potentially other measurements.
+
+## Selected Publications
+
+**International Publications**
+
+*   P. X. Tung, N. L. Thien, P. V. B. Ngoc, and M. H. Vu, “Research and Development of a Traffic Sign Recognition Module in Vietnam”, *Eng. Technol. Appl. Sci. Res.*, vol. 14, no. 1, pp. 12740–12744, Feb. 2024.
+*   Pham X.T, Okuma M., Bur M., and Abidin Z., Vehicle’s center of gravity estimation using pavement Weight-in-Motion, *JSME Mechanical Engineering Journal*, ISSN: 2187-9745, Vol. 9, No.1, 2022.
+*   Thanh Le Xuan, Tuan Phan Anh, Duong Tran Khanh, Dong Nguyen, Tung Pham Xuan, Communication and Control for Remotely Operated Underwater Vehicles, *VSOE 2021, Lecture Notes in Civil Engineering*, Volume 208, Springer, ISSN: 2366-2557, 2022, pp. 216-221.
+*   Pham X.T, Okuma M., Bur M., and Abidin Z., Basic study on weigh-in-motion of vehicles in acceleration and deceleration, *JSME Mechanical Engineering Journal*, ISSN: 2187-9745, Vol.8, No.1, 2021.
+*   Pham X.T, Okuma M., Bur M., and Abidin Z., An estimation method for pavement weigh- in-motion system with preliminary experiment, *JSME Mechanical Engineering Journal*, ISSN: 2187-9745, Vol.7, No.6, 2020.
+
+**National Publications**
+
+*   Nguyen Viet, B., Pham Xuan, T., “Lane detection using Hough transformation and Yolov8”, *Tạp Chí Khoa Học Giao Thông Vận Tải*, 75(4), 1659-1672, 2024.
+
+**Conferences**
+
+*   L. T. Tuyet Nhung, V. Dinh Quy, N. Q. Hung and P. Xuan Tung, “Sliding Mode Control for the hovering flight of a Tilt tri-rotor UAV,” *2022 11th International Conference on Control, Automation and Information Sciences (ICCAIS)*, Hanoi, Vietnam, 2022, pp. 448-454, doi: 10.1109/ICCAIS56082.2022.9990488.
+*   Lương Quang Huân, Phạm Xuân Tùng, Ngô Văn Hiền, Vũ Quốc Huy, Research and development of stabilization and obstacle avoidance system for quadrotor, Proc. of National Fluid Mechanics Conference, 2016.
+*   Tung P.X., Diem P.G., Huy V.Q., Hien N.V., A Capsule- Based Model to Implement Controllers for Quadrotor UAVs, *International Conference on Engineering Mechanics and Automation (ICEMA 3)*, ISBN: 978-604-913-367-1, 2014, pp. 179-186.
+*   Tung P.X., Hung N.P., Hien N.V., Huy V.Q., An automatic stabilization of control system for indoor quadrotor, *AUSEED-Net Regional Conference on Mechanical and Manufacturing Engineering 2014 (RCMME-2014)*, ISSN: 978-604-911-942-2, 2014, pp. 353-357.
+*   Vu Quoc Huy, Pham Xuan Tung, Design and simulation tiltrotor aircraft, Proc. of National Fluid Mechanics Conference, Ninh Thuan, Vietnam, 2014
+*   Vu Dinh Quy, Pham Xuan Tung, Dinh Tan Hung. Design, fabrication and testing of UAV rescue system using parachute, Proc. of National Fluid Mechanics Conference, Ninh Thuan, Vietnam, 2014.
+*   Ta Dinh Giap, Vu Dinh Quy, Pham Xuan Tung, Vu Quoc Huy, “Numerical simulation of resin flow in resin transfer molding process”, *AUSEED-Net Regional Conference on Mechanical and Manufacturing Engineering 2013 (RCMME-2013)*, ISBN: 978-983-2408-14-7, 2013, pp.164-171.

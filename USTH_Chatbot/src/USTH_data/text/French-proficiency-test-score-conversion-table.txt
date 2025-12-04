@@ -1,0 +1,17 @@
+URL: https://usth.edu.vn/en/french-proficiency-test-score-conversion-table-4269/
+Title: French proficiency test score conversion table
+================================================================================
+Here's the cleaned and formatted text, preserving all essential information:
+
+**French Proficiency Test Score Conversion Table**
+
+| Level               | TCF Score Range | CEFR Level (DELF/DALF) |
+|---------------------|-----------------|-----------------------|
+| Elementary          | 100 - 199        | A1                   |
+| Elementary Advanced | 200 - 299        | A2                   |
+| Intermediate        | 300 - 399        | B1                   |
+| Upper Intermediate  | 400 - 499        | B2                   |
+| Advanced            | 500 - 599        | C1                   |
+| Proficient          | 600 - 699        | C2                   |
+
+**Note:** "Chia sẻ" is not related to the content and has been omitted.

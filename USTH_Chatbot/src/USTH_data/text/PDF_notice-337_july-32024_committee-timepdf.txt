@@ -1,0 +1,13 @@
+URL: https://usth.edu.vn/en/wp-content/uploads/sites/2/2022/09/notice-337_july-32024_committee-time.pdf
+Title: PDF_notice-337_july-32024_committee-time.pdf
+================================================================================
+Please provide the text you would like me to clean and format. I need the text to be able to help you. I will:
+
+*   **Remove unnecessary spaces** (multiple spaces between words, leading/trailing spaces on lines)
+*   **Correct common spelling errors** (using my knowledge and, if appropriate, a dictionary).
+*   **Standardize punctuation** (periods, commas, etc.).
+*   **Ensure consistent capitalization** (e.g., titles, proper nouns).
+*   **Break up long paragraphs for readability**.
+*   **Format using Markdown** (bold, italics, lists, etc.) if you indicate it's desired.
+
+I will preserve all the key information, but the exact changes will depend on the nature of the text you provide.

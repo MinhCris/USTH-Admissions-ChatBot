@@ -1,0 +1,45 @@
+URL: https://usth.edu.vn/khoa-trung-tam/khoa-vu-tru-va-ung-dung/nghien-cuu-khoa-vu-tru-va-ung-dung/
+Title: Nghiên cứu Khoa Vũ trụ và Ứng dụng
+================================================================================
+**Khoa Vũ trụ và Ứng dụng**
+
+**Nghiên cứu:**
+
+*   **Xếp hạng hiệu suất đa thí nghiệm độ nhạy CORDEX-SEA:** hướng các lựa chọn sơ đồ vật lý tối ưu cho mô hình RegCM trên khu vực Đông Nam Á.
+
+    *   **Mô tả:** Khu vực Đông Nam Á, với dân số chiếm khoảng 8.6% dân số thế giới, thường xuyên phải đối mặt với các sự kiện thời tiết khí hậu cực đoan.
+
+    *   [chi tiết]
+*   **So sánh ảnh vệ tinh SAR Sentinel-1 và ALOS-2 trong giám sát biến động tài nguyên nước mặt hồ chứa.**
+
+    *   **Mô tả:** Nghiên cứu tập trung vào đánh giá hiệu quả của cảm biến radar sử dụng băng tần C (5.405 GHz) trên vệ tinh Sentinel-1 và băng tần L (1.2 GHz).
+
+    *   [chi tiết]
+*   **Xác định và phân tích xu thế các nguy cơ khí tượng phức hợp dọc bờ biển Việt Nam.**
+
+    *   **Mô tả:** Khái niệm hiểm họa phức hợp (compound hazards) đề cập đến sự xuất hiện đồng thời hoặc liên tiếp của nhiều hiểm họa riêng lẻ trên một khu vực cụ thể.
+
+    *   [chi tiết]
+
+**Các công bố khoa học:**
+
+*   **2024:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2023:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2022:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2021:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2020:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2019:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2018:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2017:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+*   **2016:** Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh.
+    *   [chi tiết]
+
+**Note:** The "[chi tiết]" tags likely indicate links or further details about each research topic or publication. These would need to be replaced with the actual links if available. The formatting preserves the structure and key information from the original text.

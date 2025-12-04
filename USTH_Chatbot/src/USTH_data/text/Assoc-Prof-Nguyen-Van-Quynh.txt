@@ -1,0 +1,68 @@
+URL: https://usth.edu.vn/en/dr-nguyen-van-quynh-4861/
+Title: Assoc. Prof. Nguyen Van Quynh
+================================================================================
+## Qualifications
+
+*   **Bachelor's Degree:** Hanoi University of Science and Technology
+*   **Master's Degree:** Hanoi University of Science and Technology
+*   **PhD:** University of Paris Diderot
+
+## Teaching Interests
+
+*   **Bachelor's Level:**
+    *   Electrochemistry (B2)
+    *   Material Characterization (B3)
+    *   Microfabrication (B3)
+    *   Practical in Physics and Electronics (B2 & B3)
+*   **Master's Level:**
+    *   MEMS and NEMS (Master 2)
+    *   Advanced Electrochemistry (Master 1)
+    *   Experimental Units (Electrochemistry + AFM)
+
+## Research Interests
+
+*   Surface modification and characterization of electrode surfaces via electrochemistry.
+*   Fabrication of bio-electrochemical sensors.
+*   Current research also merges with:
+    *   Plasmon-enhanced thermal therapy and plasmonic-electrochemistry
+    *   Hybrid organic/inorganic materials
+    *   Microfluidic and MEMS devices
+
+## Selected Publications
+
+1.  Vuong, A. K.; Nguyen, T. X.; Wei, L.; Van Pham, H.; Nguyen, N. H.; Pham, N. H.; Van Nguyen, Q.; Vuong, O. K. T.; Vu, K. H.; Zhen, X. Large-scale production and magnetic properties of Sn-substituted MnBi rare-earth-free melt-spun ribbons. *Applied Physics A* **2024**, *130*(9), 630.
+2.  Thanh, T. D.; Van Quynh, N.; Nha, T. T. N.; Nam, P. H.; Phong, P. T. Correlation between critical magnetic behavior and Griffiths phase in ferromagnetic La0. 7Sr0. 3Mn1− xFexO3 (x= 0.05) nanoparticle. *Physica Scripta* **2023**, *98*(10), 105533.
+3.  Nguyen, L. H.; Nam, N. H.; Van Tuan, D.; Truong, N. X.; Van Quynh, N.; Tuyet, P. T. H.; Thu, H. P.; Phong, P. T.; Nam, P. H. Effect of Gd substitution on structure, optical and magnetic properties, and heating efficiency of Fe3O4 nanoparticles for magnetic hyperthermia applications. *Journal of Alloys and Compounds* **2023**, *968*, 172205.
+4.  Nguyen, L. H.; Nam, N. H.; Truong, N. X.; Van Tuan, D.; Van Quynh, N.; Tri, N. L. M.; Phong, P. T.; Nam, P. H. Evaluation of structural, optical, and magnetic properties of Gd doped MnFe2O4 nanoparticles. *Ceramics International* **2023**, *49*(24), 40981-40989.
+5.  Le, Q.-H.; Tran, T.-U.; Dinh, V.-T.; Nguyen, H.-N.; Pham, H.-N.; Nguyen, X.-T.; Nguyen, L.-L.; Nguyen, V.-Q. Fabrication of an inverse opal structure of a hybrid metal-conducting polymer for plasmon-induced hyperthermia applications. *RSC advances* **2023**, *13*(9), 6239-6245.
+6.  Benaoudia, D.; Nguyen, V.-Q.; Bennevault, V.; Martin, P.; Montel, F.; Guégan, P.; Lacroix, J.-C. Direct Electrografting of Poly (2-alkyl-2-oxazoline) s on Gold, ITO, and Gold Nanoparticles for Biopassivation. *ACS Applied Nano Materials* **2023**, *6*(18), 16267-16275.
+7.  Tung, D. T.; Nguyet, H. M.; Linh, N. T. N.; Dung, N. T.; Van Quynh, N.; Van Dang, N.; Vernardou, D.; Le, T. K.; Minh, P. N. High electrochemical performance of ink solution based on manganese cobalt sulfide/reduced graphene oxide nano-composites for supercapacitor electrode materials. *RSC advances* **2022**, *12*(31), 20182-20190.
+8.  Thu, N. M.; Van Tuan, D.; Ngan, D. T. T.; Nam, P. H.; Van Quynh, N. Silver nanoparticles decorated a hybrid of PANI/MoS2 and PANI/WO3 as potential catalysts for direct photoelectrochemical oxidation of glucose. *Vietnam Journal of Chemistry* **2022**, *60*(5), 597-605.
+9.  Phong, L.; Dang, N.; Dang, N.; Nguyen, V.-Q.; Manh, D.; Nam, P.; Nguyen, L.; Phong, P. Structural, optical and conductivity properties in tetragonal BaTi 1− x Co x O 3 (0≤ x≤ 0.1). *RSC advances* **2022**, *12*(25), 16119-16130.
+10. Nguyen, T. X.; Vuong, A. K.; Dang, N. T. T.; Nguyen, N. H.; Pham, N. H.; Van Quynh, N.; Van Tuan, D.; Van Nguyen, V. Melt Spun Ribbons: Microstructures and Magnetic Properties. *Communications in Physics* **2022**, *32*(3), 285-285.
+11. Le, Q.-H.; Nguyen, T.-L.; Dinh, V.-T.; Nguyen, H.-N.; Pham, H.-N.; Nguyen, T.-A.; Nguyen, L.-L.; Nguyen, V.-Q. Electrosynthesized nanostructured molecularly imprinted polymer for detecting diclofenac molecule. *Journal of Electroanalytical Chemistry* **2022**, *921*, 116709.
+12. Dinh, Q. T.; Nguyen, H. N.; Nguyen, T. A.; Nguyen, X. T.; Nguyen, L. L.; Dinh, T. M. T.; Pham, H. N.; Nguyen, V. Q. Synthesis of magneto-plasmonic hybrid material for cancer hyperthermia. *Journal of Military Science and Technology* **2022**, (81), 128-137.
+13. Dat, L. T.; Nguyen, L. H.; Nam, N. H.; Van, T. D.; Tam, L. T.; Truong, N. X.; Nguyen, V.-Q.; Phong, P. T.; Nam, P. H. Dependence of specific absorption rate on concentration of Fe3O4 nanoparticles: from the prediction of Monte Carlo simulations to experimental results. *Journal of Nanoparticle Research* **2022**, *24*(11), 214.
+14. Tung, D. T.; Nguyet, H. M.; Dung, N. T.; Dung, H. T.; Yen, N. T.; Thanh, N. B.; Hong, P. N.; Van Hoi, P.; Van Quynh, N.; Minh, P. N. Pulse electrodeposition of polyaniline/Mn-Fe binary metal hydroxide composite cathode material for a Zn-ion hybrid supercapacitor. *Journal of Electronic Materials* **2021**, *50*(8), 4407-4414.
+15. Tung, D. T.; Dung, H. T.; Dung, N. T.; Hong, P. N.; Nguyet, H. M.; Van-Quynh, N.; Van Chuc, N.; Trung, V. Q.; Minh, P. N. Freeze gelation 3D printing of rGO-CuCo2S4 nanocomposite for high-performance supercapacitor electrodes. *Electrochimica Acta* **2021**, *392*, 138992.
+16. Thanh, C. T.; Binh, N. H.; Duoc, P. N. D.; Thu, V. T.; Van Trinh, P.; Anh, N. N.; Van Tu, N.; Tuyen, N. V.; Van Quynh, N.; Tu, V. C. Electrochemical sensor based on reduced graphene oxide/double-walled carbon nanotubes/octahedral Fe 3 O 4/chitosan composite for glyphosate detection. *Bulletin of Environmental Contamination and Toxicology* **2021**, *106*, 1017-1023.
+17. Nha, T.; Nam, P.; Phuc, N.; Nguyen, V.; Nam, N.; Manh, D.; Tam, L.; Linh, N.; Khanh, B.; Lu, L. Sensitive MnFe 2 O 4–Ag hybrid nanoparticles with photothermal and magnetothermal properties for hyperthermia applications. *RSC advances* **2021**, *11*(48), 30054-30068.
+18. Nguyen, L.-L.; Le, Q.-H.; Pham, V.-N.; Bastide, M.; Gam-Derouich, S.; Nguyen, V.-Q.; Lacroix, J.-C. Confinement effect of plasmon for the fabrication of interconnected aunps through the reduction of diazonium salts. *Nanomaterials* **2021**, *11*(8), 1957.
+19. Nguyen, L. L.; Trinh, Q. T.; Tu, Q. B.; Nguyen, V. Q.; Hoang, T. H. C. Effect of Geometrical Properties on Localized Surface Plasmon Resonance of Gold Nanoparticles. *Communications in Physics* **2021**, *31*(4), 369-369.
+20. Nguyen, L.; Phuc, N.; Manh, D.; Nam, N.; Truong, N.; Quynh, N.; Phong, P.; Nam, P. Size-dependent magnetic heating of MnFe2O4 nanoparticles. *Journal of Electronic Materials* **2021**, *50*(9), 5318-5326.
+21. Nguyen, L.; Le, Q.; Pham, V.; Bastide, M.; Gam-Derouich, S.; Nguyen, V.; Lacroix, J. Confinement Effect of Plasmon for the Fabrication of Interconnected AuNPs through the Reduction of Diazonium Salts. *Nanomaterials* **2021**, *11*, 1957.
+22. Ngan, L.; Dang, N.; Nam, P.; Khan, D.; Nguyen, L.; Bau, L.; Dang, N.; Nguyen, V.; Phong, P. Prediction of Magnetocaloric Effects of La 0.7 Sr 0.3 Mn 1-x Cu x O 3 Compounds (x= 0.08 and 0.12) Using a Phenomenological Model. *Journal of Electronic Materials* **2021**, *50*, 978-986.
+23. Nam, P. H.; Bach, T.; Nam, N.; Quynh, N.; Truong, N.; Manh, D.; Nguyen, L.; Phong, P. Enhancement of specific absorption rate in CoO. 7ZnO. 3Fe2O4 and CoO. 5ZnO. 5Fe2O4 composite nanoparticles. *Vietnam Journal of Science and Technology* **2021**, *59*(1), 30-39.
+24. Nam, P.; Phuc, N.; Manh, D.; Tung, D.; Nguyen, V.; Nam, N.; Son, P.; Bach, T.; Phong, P. Physical characterization and heating efficacy of chitosan-coated cobalt ferrite nanoparticles for hyperthermia application. *Physica E: Low-dimensional Systems and Nanostructures* **2021**, *134*, 114862.
+
+## Projects
+
+*   **Principle Investigator:** "Integrating plasmonic substrate inside microfluidic channel for advanced SERS-based sensor.” (USTH funding, 01/2024 – 12/2026)
+*   **Principle Investigator:** “Elaboration of a regular structure of a multifunctional hybrid organic-inorganic surface towards to controllable drug releasing, antibacterial film and plasmonic-based wound healing.” (VAST, 07/2020 – 07/2022)
+*   **Principle Investigator:** “Elaboration of hybrid immunosensor based on dual channel tranduction mechanisms: electrochemical and surface plasmon resonance detection for determining organic pollutants in waters.” (NAFOSTED, 05/2017 – 04/2019)
+*   **Principle Investigator:** “Synthesis and characterization of the hybrid organic/inorganic materials. Applications in enzyme-based electrochemical biosensors for glucose detection.” (USTH, 01/2017 – 12/2017)
+*   **Science Secretary:** “Development of a microfluidic system for investigating a large number of single cancer cells.” (NAFOSTED, 05/2018 – 05/2020, PI: TS. Nguyen Tien Anh – MTA)
+*   **Key Research Member:** "Smart garden for waste water treatment." (VAST, 06/2018 – 06/2020)
+*   **Key Research Member:** "An investigation of plasmon induced nanolocalized chemistry, application in advanced nanofabrication" (USTH, 04/2018 – 04/2020)
+*   **Key Research Member:** "Lab on Printed Circuited Board (PCB) for nanomaterials synthesis investigation" (USTH, 2021 – 2022)
+

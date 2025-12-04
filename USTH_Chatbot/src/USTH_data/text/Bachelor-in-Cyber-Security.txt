@@ -1,0 +1,129 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-information-and-communication-technology-ict/training-ict/bachelor-ict/cyber-security/#5
+Title: Bachelor in Cyber Security
+================================================================================
+## Bachelor in Cyber Security
+
+**Table of Contents**
+
+1.  PROGRAM INTRODUCTION
+2.  PROGRAM CURRICULUM
+3.  PROGRAM OUTCOMES
+4.  CAREER OPPORTUNITIES
+5.  CONTACT INFORMATION
+
+---
+
+**1. PROGRAM INTRODUCTION**
+
+The increasing prevalence and affordability of interconnected machines in the 4th industrial revolution, while offering convenience, also heighten the risks of unsecured information sharing. Network devices and collected data are vulnerable to various attacks, necessitating robust cybersecurity measures, particularly for critical services like national security.
+
+The Cyber Security bachelor's program at USTH addresses the urgent need for qualified professionals in this field, equipping graduates for roles in organizations, enterprises, and state agencies. Graduates can also pursue research opportunities at academic institutions.
+
+**Program Highlights:**
+
+*   All courses are taught in English, including lectures, practical works, and tutorials.
+*   The international environment fosters self-study and access to the latest cybersecurity information, which is predominantly in English and unlikely to be translated into Vietnamese soon.
+
+---
+
+**2. PROGRAM CURRICULUM**
+
+The Cyber Security bachelor’s program is a 3-year program comprising:
+
+*   **Foundation Year (60 ECTS):** Provides foundational knowledge across all specialties.
+*   **Second Year (60 ECTS):** Focuses on fundamental knowledge in mathematics and computer science, forming the core of Cyber Security. A significant portion of these courses are shared with the ICT specialty.
+*   **Third Year (60 ECTS):** Consists of Cyber Security specialization courses, grouped into two categories based on employer requirements:
+    *   **Information Assurance:** Focuses on data quality and security, including data encryption, key exchange, malware attack mechanisms, and data recovery.
+    *   **Network Security:** Focuses on organizational network protection against attacks, covering services such as Web, Cloud, and wireless systems. Includes intrusion detection and prevention.
+
+**Course Breakdown:**
+
+| **Academic Year** | **Semester** | **Name of Course**                                 | **ECTS** |
+| :---------------- | :----------- | :------------------------------------------------- | :------- |
+| **B2**            | **Semester 3** |                                                    |          |
+|                   |              | Management Sciences                                | 1        |
+|                   |              | Law on IP rights                                   | 1        |
+|                   |              | Project Management                                 | 1        |
+|                   |              | Foreign language French 2.1                        | 4        |
+|                   |              | Foreign language French 2.2                        | 4        |
+|                   |              | Probability and Statistics                         | 4        |
+|                   |              | Numerical Methods                                  | 3        |
+|                   |              | Computational Theory                               | 3        |
+|                   |              | Algorithms and Data structures                     | 3        |
+|                   |              | Object-oriented Programing                         | 4        |
+|                   |              | Basic Databases                                   | 3        |
+| **B2**            | **Semester 4** |                                                    |          |
+|                   |              | Advanced programming with Python                    | 3        |
+|                   |              | Mobile Application Development                     | 4        |
+|                   |              | Computer Network                                   | 4        |
+|                   |              | Operating System                                   | 4        |
+|                   |              | Web application development                        | 4        |
+|                   |              | Advanced Computer Architecture and x86 ISA           | 4        |
+|                   |              | Software Engineering (Optional)                    | 4        |
+|                   |              | Network Programing (Optional)                      | 4        |
+|                   |              | Mobile Wireless Communication (Optional)            | 3        |
+|                   |              | Distributed Systems (Optional)                     | 3        |
+|                   |              | **Total ECTS**                                    | **60**   |
+| **B3**            | **Semester 5** |                                                    |          |
+|                   |              | Scientific Writing                                 | 2        |
+|                   |              | Foreign language French 3.1                        | 3        |
+|                   |              | Foreign language French 3.2                        | 4        |
+|                   |              | Law of cyberspace and ethics                       | 4        |
+|                   |              | Information Security                               | 3        |
+|                   |              | Digital forensics                                  | 4        |
+|                   |              | Malware analysis                                   | 4        |
+|                   |              | Data Integrity and Disaster Recovery                | 3        |
+|                   |              | Intrusion Detection and Prevention System           | 4        |
+| **B3**            | **Semester 6** |                                                    |          |
+|                   |              | Administration of Computer Systems                 | 3        |
+|                   |              | Web security                                       | 4        |
+|                   |              | Cloud Security and Privacy                         | 4        |
+|                   |              | Group Project                                      | 3        |
+|                   |              | Internship                                         | 15       |
+|                   |              | **Total ECTS**                                    | **60**   |
+
+---
+
+**3. PROGRAM OUTCOMES**
+
+Graduates will be able to:
+
+*   Implement technologies, processes, and practices to protect networks, computers, programs, and data from attacks, damage, and unauthorized access.
+*   Operate and maintain security in information systems.
+*   Detect, analyze, and recover from security threats to information systems.
+*   Develop security-related software.
+
+The program also emphasizes the development of soft skills and language skills to prepare students for a professional working environment.
+
+---
+
+**4. CAREER OPPORTUNITIES**
+
+Graduates are prepared for positions such as:
+
+*   Cyber Security (System) Engineer
+*   Cyber Security Analyst
+*   Network Administrator
+*   System Administrator
+
+In organizations such as:
+
+*   Banks, Insurance Companies (data integrity, data protection)
+*   IT or Production Companies (network security)
+*   Security-focused Companies
+
+---
+
+**5. CONTACT INFORMATION**
+
+*   **About the Training Program:**
+    *   Department of Information and Communication Technology (ICT)
+    *   Tel: (+84-24) 32 12 18 01
+    *   Email: ict\_dept@usth.edu.vn
+    *   Add: Room 408, 4th floor, A21 building, University of Science and Technology of Hanoi
+
+*   **About Admission:**
+    *   Department of Academic Affairs (DAA)
+    *   Tel: ( + 84-24) 7772 7748
+    *   Email: admission@usth.edu.vn
+    *   Add: Room 102, 1st floor, A21 building, University of Science and Technology of Hanoi

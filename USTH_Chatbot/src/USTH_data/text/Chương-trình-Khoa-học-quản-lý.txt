@@ -1,0 +1,31 @@
+URL: https://usth.edu.vn/chuong-trinh-khoa-hoc-quan-ly-150/
+Title: Chương trình Khoa học quản lý
+================================================================================
+## Khoa học Quản lý
+
+**Mục tiêu:** Trang bị cho sinh viên/học viên kiến thức, công cụ và kỹ năng cần thiết trong giai đoạn chuyển đổi sang phát triển bền vững thông qua khoa học, công nghệ và đổi mới. Chương trình giúp sinh viên/học viên có khả năng tổ chức và quản lý công việc theo trình tự khoa học và logic.
+
+---
+
+**Chương trình học:**
+
+**1. Hệ Cử nhân**
+
+| Mã môn học | Môn học                                                           | Số tín chỉ | Thời lượng (giờ) | Lưu ý               |
+|--------------|--------------------------------------------------------------------|------------|-------------------|----------------------|
+| MS1.001      | Kinh tế học đại cương                                             | 2          | 20                | SV chọn 1 trong 2 môn |
+| MS1.002      | Giới thiệu về Luật quốc tế và Luật Khoa học và Công nghệ Việt Nam | 2          | 20                |                      |
+| MS2.001      | Những nguyên lý cơ bản về Quản lý dự án                            | 2          | 20                | SV chọn 1 trong 2 môn |
+| MS2.002      | Quản lý sở hữu trí tuệ                                          | 2          | 20                |                      |
+| MS3.001      | Phương pháp viết bài báo khoa học                                | 2          | 20                | SV chọn 1 trong 2 môn |
+| MS3.002      | Khởi nghiệp                                                       | 2          | 20                |                      |
+
+---
+
+**2. Hệ Thạc sĩ**
+
+| Mã môn học | Môn học                                                       | Số tín chỉ | Thời lượng (giờ) |
+|--------------|---------------------------------------------------------------|------------|-------------------|
+| MMS1.1       | Quản lý khoa học công nghệ                                    | 1.5        | 20                |
+| MMS2.1       | Quản lý Đổi mới sáng tạo Khoa học và Công nghệ               | 1.5        | 20                |
+| MMS 2.2      | Phương pháp nghiên cứu Khoa học và Công nghệ                | 1.5        | 20                |

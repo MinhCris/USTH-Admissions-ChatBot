@@ -1,0 +1,20 @@
+URL: https://usth.edu.vn/en/dr-pham-duy-an-6532/
+Title: Dr. Pham Duy An
+================================================================================
+## Qualifications
+
+*   **2005-2010:** Engineer, Hanoi University of Science and Technology, Vietnam.
+*   **2010-2011:** Master's Degree, Université Grenoble Alpes, France.
+*   **2015-2018:** Ph.D., University of Reims Champagne-Ardenne, France.
+
+## Research Interests
+
+*   Solar powered drones
+*   Optimal control of electrical systems using renewable energy sources: solar energy systems, wind energy system.
+*   Nonlinear Control: Fuzzy Control.
+
+## Publications
+
+1.  **PHAM, D. A., Nollet, F., & Essounbouli, N.** (Mar. 2017). "A One Input Fuzzy Logic Controller for Maximum Power Point Tracking of a Photovoltaic System." *Journal of Electrical Engineering*, vol. 17, no. 1, pp. 9–15.
+2.  **Pham, D. A., Nollet, F., Essounbouli, N., & Hamzaoui, A.** (2017). "Voltage and Frequency Regulation for Wound Rotor Synchronous Generator in Micro Hydro Power Plants with Real-Time Implementation." *2017 International Renewable and Sustainable Energy Conference (IRSEC)*, pp. 1-6. doi: 10.1109/IRSEC.2017.8477386.
+3.  **Pham, D. A.** (2021). "Modeling and Simulation of Photovoltaic Pumping System Used for Irrigation." *2021 9th International Renewable and Sustainable Energy Conference (IRSEC)*, pp. 1-5. doi: 10.1109/IRSEC53969.2021.9740735.

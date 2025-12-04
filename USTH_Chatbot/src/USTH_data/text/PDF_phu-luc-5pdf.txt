@@ -1,0 +1,429 @@
+URL: https://usth.edu.vn/wp-content/uploads/2023/05/phu-luc-5.pdf
+Title: PDF_phu-luc-5.pdf
+================================================================================
+Okay, here's the cleaned and formatted text, preserving all the crucial information:
+
+```
+Phụ lục 5/Annex 5
+ĐỀ CƯƠNG CHI TIẾT HỌC PHẦN
+COURSES SYLLABUSES
+Ngành/ Major: Dược học/Pharmacy
+(kèm theo Quyết định số /Attached with Decision No.            /QĐ-ĐHKHCN
+dated/ ngày       tháng 1 1 năm 2022)
+
+1. MỤC LỤC/ TABLE OF CONTENTS
+DANH SÁCH CÁC HỌC PHẦN/LIST OF COURSES                                                                                   5
+I. NĂM THỨ NHẤT/THE FIRST YEAR                                                                                                9
+1.  CHE1.001. HÓA HỌC ĐẠI CƯƠNG 1/ GENERAL CHEMISTRY 1                                                                9
+2.  BIO1.001. SINH HỌC TẾ BÀO/ CELLULAR BIOLOGY                                                                            11
+3.  CH2.007. HÓA LÝ 1/ PHYSICAL CHEMISTRY I                                                                                  13
+4.  PHA1.001 NHẬP MÔN DƯỢC KHOA/INTRODUCTION TO PHARMACY                                                     16
+5.  PHA1.002. THỰC VẬT DƯỢC/ PHARMACEUTICAL BOTANY                                                                     18
+6.  PHA1.003 HÓA SINH/BIOCHEMISTRY                                                                                             22
+7.  ENG1.012. TIẾNG ANH VIẾT HỌC THUẬT/ENGLISH ACADEMIC WRITING                                               25
+8.  ENG1.013. TIẾNG ANH THUYẾT TRÌNH/ENGLISH PRESENTATION                                                          27
+9.  ENG1.014.  TIẾNG ANH NGHE VÀ GHI CHÉP TIẾNG ANH/ENGLISH LISTENING AND NOTE TAKING                 32
+10. CHE1.003 HÓA HỮU CƠ/ORGANIC CHEMISTRY                                                                               34
+11. HÓA LÝ 2/PHYSICAL CHEMISTRY 2                                                                                            36
+12. BIO1.002 DI TRUYỀN HỌC/GENETICS                                                                                         38
+13. BIO1.004. VI SINH ĐẠI CƯƠNG/MICROBIOLOGY                                                                           41
+14. MS1.001. KINH TẾ HỌC ĐẠI CƯƠNG /FOUNDATION OF ECONOMICS                                                  43
+15. CHE1.002 . HÓA ĐẠI CƯƠNG 2/ GENERAL CHEMISTRY 2                                                                     44
+16. CHEM1.004.  THỰC HÀNH HÓA HỌC/PRACTICAL CHEMISTRY                                                                48
+17. BIT2.004 . THỐNG KÊ SINH HỌC/BIOSTATISTICS                                                                           49
+18. PHA1.004 NẤM VÀ KÝ SINH TRÙNG Y HỌC/ MEDICAL MYCOLOGY AND PARASITOLOGY                     53
+19.  QP1.001. GIÁO DỤC QUỐC PHÒNG VÀ AN NINH/NATIONAL DEFENSE AND SECURITY EDUCATION                  56
+II. NĂM THỨ HAI/THE SECOND YEAR                                                                                           59
+1.  PHA2.001. GIẢI PHẪU/ HUMAN ANATOMY                                                                                   59
+2.  PHA2.002. HÓA DƯỢC 1/MEDICINAL CHEMISTRY 1                                                                            64
+3.  PHA2.00 3. SINH LÝ HỌC/PHYSIOLOGY                                                                                        69
+4.  PHA2.00 4. KĨ NĂNG GIAO TIẾP DƯỢC/ PHA RMACY PROFESSIONAL COMMUNICATION                   72
+5.  PHA 2.005. SINH LÝ BỆNH / PATHOLOGY                                                                                       75
+6.  PHA 2.006. DƯỢC LIỆU /PHARMACOGNOSY                                                                                   81
+7.  PHA 2.007. DƯỢC LÝ 1 /PHARMACOLOGY  1                                                                                  87
+8.  PHA 2.008. HOÁ DƯỢC 2/ MEDICINAL CHEMISTRY 2                                                                          90
+9.  BIT2.003. HÓA SINH PHÂN TÍCH/BIOANALYTICAL CHEMISTRY                                                             95
+10. BIT 2.005. MIỄN DỊCH / IMMUNOLOGY                                                                                        97
+11. BIT2.007. HÓA HỮU CƠ  / ORGANIC CHEMISTRY                                                                              102
+12. PHI2.001. TRIẾT HỌC/PHILOSOPHY                                                                                             104
+13. CH 2.005. PHÂN TÍCH CÔNG CỤ 1 / INSTRUMENTAL ANALYSIS 1                                                        106
+14. MS2.005. NHỮNG NGUYÊN LÝ CƠ BẢN VỀ QUẢN TRỊ DỰ ÁN/ BASIC PRINCIPLES OF PROJECT MANAGEMENT  109
+15. MS 2.002. QUẢN LÝ SỞ HỮU TRÍ TUỆ /  INTELLECTUAL PROPERTY MANAGEMENT                  111
+16. FR2.001 TIẾNG PHÁP 2.1/ FRENCH 2.1                                                                                        117
+17. FR 2.002. TIẾNG PHÁP 2.2 / FRENCH 2.2                                                                                        119
+III. NĂM THỨ BA/THE THIRD YEAR                                                                                           121
+1.  PHA 3.001. DƯỢC  XÃ HỘI HỌC /SOCIAL  AND BEHAVIORAL PHARMACY                                                 121
+2.  PHA 3.002. PHÁP  CHẾ DƯỢC /PHARMACY  LAWS AND ETHICS                                                             124
+3.  PHA 3.003. ĐỘC  CHẤT /TOXICOLOGY                                                                                           128
+4.  PHA 3.004. BÀO  CHẾ VÀ SINH DƯỢC 1 /PHARMACEUTICAL  AND BIOPHARRMACY 1                             131
+5.  PHA 3.005. DƯỢC  ĐỘNG HỌC /PHARMACOKINETICS                                                                         134
+6.  PH A3.006. KIỂM  NGHIỆM /DRUG  QUALITY CONTROL                                                                    139
+7.  PHA 3.007. DƯỢC  LÝ 2 /PHARMACOLOGY  2                                                                                 142
+8.  PHA 3.008. HOÁ  SINH LÂM SÀNG /CLINICAL  BIOCHEMISTRY                                                          145
+9.  PHA 3.009. THỰC  HÀNH TỐT PHÂN PHỐI, LƯU TRỮ, CẤP PHÁT THUỐC /GDP , GSP, GPP                 151
+10. PHA 3.010. BÀO  CHẾ VÀ SINH DƯỢC 2 /PHARMACEUTICAL  AND BIOPHARMACY 2                           154
+11. PHA 3.011. ĐẠO  ĐỨC NGÀNH DƯỢC /PHARMACY  ETHICS                                                                157
+12. PHA 3.012. DƯỢC  LÂM SÀNG /CLINICAL  PHARMACY                                                                       160
+13. PHA 3.013. HỌC  MÁY VÀ DỮ LIỆU LỚN ỨNG DỤNG TRONG NGÀNH DƯỢC /MACHINE  LEARNING AND DATA SCIENCE IN PHARMACY 163
+14. PHA 3.014. Y HỌC DỰA TRÊN BẰNG CHỨNG /EVIDENCE  BASED MEDICINE                                           166
+15. PHA 3.015. THỰC  HÀNH PHÒNG THÍ NGHIỆM TỐT, THỰC HÀNH SẢN XUẤT TỐT/GMP /GLP                   168
+16. PHA 3.016. NGHIÊN  CỨU SỰ ỔN ĐỊNH CỦA THUỐC /DRUG  STABILITY STUDIES                                   172
+17. PHA 3.017. NGHIÊN  CỨU PHÁT TRIỂN THUỐC TỪ DƯỢC LIỆU /PHYTOPHARMACEUTICAL  SCIENCES                                                                                                                175
+18. MS 3.002. KHỞI  NGHIỆP /STARTUP S                                                                                            178
+19. FR 3.001. TIẾNG  PHÁP 3.1 /FRENCH  3.1                                                                                        180
+20. FR3.0 02. TIẾNG  PHÁP 3. 2/FRENCEH  3.2                                                                                       182
+IV. NĂM THỨ TƯ/THE FOURTH YEAR                                                                                           184
+1.  PHA4.001. DƯỢC CỘNG ĐỒNG/ COMMUNITY PHARMACEUTICAL                                                    184
+2.  PHA4.002. DƯỢC CỔ TRUYỀN/ TRADITIONAL MEDICINE                                                                   187
+3.  PHA4.003. GIÁM SÁT ĐIỀU TRỊ THUỐC/ DRUG THERAPEUTIC MONITORING                                           189
+4.  PHA4.004. KINH TẾ DƯỢC/ PHARMACOECO NOMICS                                                                    193
+5.  PHA4.005.THỰC HÀNH PHA CHẾ TRONG BỆNH VIỆN/ COMPOUNDING IN HOSPITAL                                  195
+6.  PHA4.006. THÔNG TIN VÀ TƯ VẤN SỬ DỤNG THUỘC/ DRUG INFORMATION AND COMMUNICATION        199
+7.  PHA4.007. TRỊ LIỆU CÂY CỎ, VI LƯỢNG ĐỒNG CĂN/ PHYTOTHERAPY, HOMEOPATHY             202
+8.  PHA4.008. DƯỢC LÝ PHÓNG XẠ/ RADIOLOGY PHARMACOLOGY                                                              205
+9.  PHA4.009. SINH PHẨM/ BIOLOGICAL PRODUCT                                                                             209
+10. PHA4.010. MAKETING DƯỢC/ PHARMACY MARKETTING                                                                   212
+11. PHA4.011. KĨ THUẬT SẢN XUẤT DƯỢC PHẨM I/ PHARMACEUTICAL INDUSTRY I                                        214
+12. PHA4.012. NGHIÊN CỨU PHÁT TRIỂN THUỐC/ DRUG DISCOVERY AND DEVELOPMENT                                218
+13. PHA4.013. DƯỢC LÝ TRỊ LIỆU I/ PHARMACOTHERAPY 1                                                                 225
+14. PHA4.014. DƯỢC LÝ TRỊ LIỆU 1/ PHARMACOTHERAPY 2                                                                228
+15. PHA4.015. THỰC HÀNH DƯỢC LÝ TRỊ LIỆU 1/ PRACTI CAL PHARMACOTHERAPY 1                                  231
+16. PHA4.016. THỰC HÀNH DƯỢC LÝ TRỊ LIỆU 2/ PRACTICAL PHARMACOTHERAPY 2                                 235
+17. PHA4.017. CÁC DẠNG THUỐC GIẢI PHÓNG TẠI ĐÍCH VÀ KIỂM SOÁT GIẢI PHÓNG/TARGAETED AND CONTROLLED RELEASE DRUG DELIVERY SYSTEM  240
+18. PHA4.018. BỆNH GÂY RA BỞI THUỐC/ DRUG INDUCED DISEASE                                                        245
+19. PHA4.019. QUẢN LÝ DƯỢC/ PHARMACY MANAGEMENT                                                                      248
+20. PHA4.020. Y HỌC CÁ THỂ/ PERSONALIZED MEDICINE                                                                        251
+21. PHA4.021. ĐẢM BẢO CHẤT LƯỢNG THUỐC/ QUALITY ASSURANC E DRUG                                                 253
+22. PHA4.022. CÔNG NGHỆ VI SINH TRONG SẢN XUẤT DƯỢC PHẨM/ MICROBIOLOGY -BASED PHARMACEUTICS         258
+23. PHA4.023. PHARMACEUTICAL ENGINEERING 2                                                                             265
+24. PHA4.024. CÔNG NGHỆ SINH HỌC NANO, CẢM BIẾN SINH HỌC VÀ HỆ DẪN/ NANOBIOTECH, BIOSENSORS AND NANO DELIVERY 268
+25. PHA4.025. MỸ PHẨM/ COMESTIC                                                                                                  271
+26. BIT2.019 . NHẬP MÔN HÓA THỰC VẬT VÀ CÁC HỢP CHẤT THIÊN NHIÊN                                                        276
+27. FST2.007. DINH DƯỠNG VÀ CHUYỂN HÓA/ NUTRIENTS AND METABOLISM                                                  277
+28. FST3.015. THỰC PHẨM CHỨC NĂNG/ FUNCTIONAL FOOD                                                                       280
+V. NĂM THỨ NĂM/THE FIFTH YEAR                                                                                               282
+1.  PHA5.001. CẢNH GIÁC DƯỢC/ PHARMACEUTICAL VILLAGE                                                                282
+2.  PHA5.002. THỰC TẬP BỆNH VIỆN/ PRACTICAL IN HOSPITAL                                                               285
+3.  PHA5.003. CHUYỂN ĐỔI SỐ TRONG QUẢN LÝ DƯỢC                                                                         286
+4.  PHA5.004. AN TOÀN MÔI TRƯỜNG TRONG CÔNG NGHIỆP DƯỢC PHẨM/ENVIRONMENTAL SAFETY IN PHARMACEUTICAL INDUSTRY 288
+5.  PHA5.005. CÔNG NGHỆ SẢN XUẤT VACCIN/VACCINE PRODUCTION TECHNOLOGY                                  290
+6.  PHA5.006. XÂY DỰNG VÀ THẨM ĐỊNH PHƯƠNG PHÁP PHÂN TÍCH/ ANALYTICAL METHOD DEVELOPMENT          295
+7.  PHA5.007. THỰC TẬP TRONG PHÂN XƯỞNG/ FACTORY INTERNSHIP                                                          299
+8.  HA5.008. THỰC TẬP KIỂM TRA CHẤT LƯỢNG/ ĐẢM BẢO CHẤT LƯỢNG                                                    300
+9.  PHA5.009. THỰC TẬP HIỆU THUỐC/ PHARMACY STORE INTERNSHIP                                                    301
+10. PHA5.010. AN TOÀN SINH HỌC VÀ KIỂM SOÁT NHIỄM KHUẨN                                                                  302
+11. PHA5.011. ĐĂNG KÝ THUỐC/ DRUG REGULATORY AFFAIRS                                                                   303
+12. PHA5.012. BÀO CHẾ SINH PHẨM/BIOPHARMACEUTICALS                                                                    305
+14. PHA5.013. THỬ NGHIỆM LÂM SÀNG/ CLINICAL TRIAL                                                                      306
+15. PHA5.014. DƯỢC LÝ THỰC NGHIỆM/ EXPERIMENTAL PHARMACOLOGY                                                 308
+16. PHA5.015. THỰC TẬP NGHIÊN CỨU VÀ PHÁT TRIỂN                                                                        310
+17. MST3.014. THIẾT BỊ Y TẾ/ MEDICAL DEVICES                                                                               311
+18. MST3.009. CHỈ THỊ PHÂN TỬ CHO XÉT NGHIỆM                                                                                313
+19. BIT3.005. NHẬP MÔN TẾ BÀO GỐC/ INTRODUCTION TO STEM CELL                                                       315
+
+HIỆU TRƯỞNG CHÍNH
+PRINCIPAL RECTOR
+Jean -Marc Lavest
+
+I. NĂM THỨ NHẤT/THE FIRST YEAR
+1. CHE1.001. HÓA HỌC ĐẠI CƯƠNG 1/ GENERAL CHEMISTRY 1
+THÔNG TIN CHUNG/GENERAL INFORMATION
+Tên học phần
+Course/Module In English: General chemistry 1
+In Vietnamese: Hóa học đại cương 1
+Mã/Code CHE1.001 Số tín chỉ/Credit points (ECTS) 4
+Yêu cầu/Requirement
+Môn điều kiện tiên quyết/Prerequisites
+Phân bổ thời lượng giảng dạy/Time Commitment Giảng dạy trên lớp/Lecture 28 hrs
+Bài tập/Tự học/Tutorial/Exercises 12 hrs
+Thực hành/Practical/Labwork 0 hrs
+Tổng cộng/Total 40 hrs
+MÔ TẢ CHI TIẾT/DESCRIPTION
+Course Objectives (CO) CO1 Learn physical and chemical properties of matter
+CO2 Learn electronic structure of atoms
+CO3 Learn periodic properties of elements
+CO4 Learn Chemical bonding
+CO5 Learn structure of molecules and materials
+CO6 Learn how structure impacts to chemical properties of matter
+Course learning outcomes (CLO) CLO1 Get familiar with physical, chemical changes and their central roles in the application
+CLO2 Get familiar with different models describing the electronic structure of atoms.
+CLO3 Get familiar with the evolution of atomic radii, ionization energy, electron affinity, etc
+CLO4 Get familiar with chemical bonding (metallic bond, ionic bond, covalent bond).
+CLO5 Get familiar with Lewis structure, molecule geometry, with a strong emphasis on molecular orbital theory and its application
+CLO6 Get familiar with basic concepts of chemical reactions in solution.
+Course description The General Chemistry I course provides fundamental knowledge on chemical composition and structure of matters
+Textbooks [1] Brown, LeMay, Bursten, Murphy, Woodward, Stoltzfus, Chemistry: The Central Science, 2015, 13th Edition, Pearson Education.
+[2] Petrucci, Herring, Madura, Bissonnette, General Chemistry: Principles and Modern Application, 2011, 10th Edition, Pearson Canada
+ĐÁNH GIÁ/ASSESSMENT/EVALUATION
+Percentage (%) Type
+Performance and Contribution during Tutorials & Attendance 10
+Mid- term exam 40 Written Exam
+Final exams 50 Written Exam
+NỘI DUNG CHÍNH /MAIN CONTENTS
+No. Contents Contact hours
+Lecture Exercise Practical
+1 Introduction:
+- A general introduction to chemistry
+- Illustration of the central role of chemistry/ chemical science (in the application sense) 2 - -
+2 Matter and Measurement
++ Classification of matter
++ Physical and chemical changes, separation of mixtures
++ Units of measurement and measurement 4 1
+3 Atoms
++ The atomic theory of Matter
++ The discovery of Atomic structure
++ The modern view of atomic structure (atomic number, mass, isotopes) 2 1
+4 Electronic structure of atoms
++ The wave nature of light
++ Quantized energy and photons
++ Line spectra and the Bohr model
++ Quantum mechanics and atomic orbitals
++ Representations of orbitals
++ Many electron atoms
++ Electron configurations
++ Electron configurations and the periodic table 4 2
+5 Periodic properties of the elements
++ Development of the periodic table
++ Effective nuclear charge
++ Sizes of Atoms and Ions
++ Ionization energy
++ Electron affinity 4 2
+6 Basic concepts of chemical bonding
++ Lewis symbols and the octet rule
++ Ionic bonding
++ Covalent bonding 4 2
+7 Molecular geometry and bonding theories
++ Molecular shapes
++ VSEPR Model
++ Molecular shape and molecular polarity
++ Covalent bonding and orbital overlap
++ Hybrid orbitals
++ Multiple bonds
++ Molecular orbitals 4 2
+8 Chemical reaction
++ Theory of solutions and Solubility Rules
++ Molecular and Ionic equations
++ Types of chemical reactions : Precipitations; acid -base reactions; Oxidation – Reduction reactions
++ Working with solution: Molar concentration; Diluting solution
++ Quantitative analysis: Gravimetric analysis; Volumetric analysis 4 2
+Total 28 12 0
+2. BIO1.001. SINH HỌC TẾ BÀO/ CELLULAR BIOLOGY
+THÔNG TIN CHUNG/GENERAL INFORMATION
+Tên học phần
+Course/Module In English: Cellular biology
+In Vietnamese: Sinh học tế bào
+Mã/Code BIO1.001 Credit points (ECTS) 4
+Yêu cầu/Requirement Required
+Môn điều kiện tiên quyết/Prerequisites
+Phân bổ thời lượng giảng dạy/Time Commitment Lecture 32 hrs
+Exercises 3 hrs
+Practical 6 hrs
+Total 41 hrs
+MÔ TẢ CHI TIẾT/DESCRIPTION
+Course Objectives (CO) CO1 Understand general areas in cell biology, cell structure and how it relates to cell functions
+CO2 Understand how cells grow, divide, and die and how these important processes are regulated
+CO3 Understand cell signaling and how it regulates cellular functions
+Course learning outcomes (CLO) CLO1 Get familiar with the concepts of cell biology, cell organelles and how it relates to cell functions
+CLO2 Get familiar with cellular processes, how cell grow and divide, how cells exchange information with the external environment
+CLO3 Get familiar with the concepts of prokaryotic cells and virus
+CLO4 Get familiar with apoptosis, cancer, stem cells, cell culture and applications
+Course description The focus of Cell Biology is the study of the structure and function of the cell. This course will focus on Eukaryotic cell biology and will cover topics such as structure and composition of membrane, transport mechanism; the cytoskeleton and cell movement; bioenergetics and cellular metabolism; and the integration of cells into tissues. The important cellular processes such as cell division, signal transduction, apoptosis and cancer cell biology will be focused also
+Textbooks [1] CELLS, 2nd edition, Lewin
+[2] Molecular cell biology, 6th edition, Lodish, Berk, Kaiser, Krieger, Scott, Bretscher,
+ĐÁNH GIÁ/ASSESSMENT/EVALUATION
+Percentage (%) Type
+Attendance/Attitude 10
+Mid- term exam 20
+Lab-work 20
+Final exams 50 Writing exams
+NỘI DUNG CHÍNH /MAIN CONTENTS
+No. Contents Contact hours
+Lecture Exercise Practical
+1 Topic 1: Introduction 3
+2 Topic 2: The components of the cells 6
+3 Topic 3: Membranes and transport mechanism 3
+4 Topic 4: The nucleus 3
+5 Topic 5: The cytoskeleton
+Midterm test 3
+6 Topic 6: Cell cycle and cell division 3
+7 Topic 7: Cell communication 3
+8 Topic 8: Apoptosis, cancer, and stem cells 3
+9 Topic 9: Prokaryotic and virus 3
+10 Topic 10: Cell culture and applications 2
+11 Lab work: Carry out practical work to use a microscope to examine and identify the cells; Observe mitosis in root tips. 6
+12 Tutor 3
+Total 32 3 6
+3. CH2.007. HÓA LÝ 1/ PHYSICAL CHEMISTRY I
+GENERAL INFORMATION
+Course title In English: Physical chemistry 1
+In Vietnamese: Hóa lý 1
+Course code CH2.007 Credit points (ECTS) 3
+Requirement Required
+Prerequisites General chemistry
+Time Commitment Lecture 24 hours
+Exercises 6 hours
+Practical 6 hours
+Total 36 hours
+DESCRIPTION
+Course objectives (CO) CO1 The course provides the learners basic and modern knowledge on theorical and experimental basics of chemical thermodynamics such as heat and energy, chemical equilibrium, phase equilibrium, optimal conditions of a reaction in labs, industrial sectors or nature. The applications of theses knowledge in industry.
+CO2 Besides, the course provides the learners an environment to develop the personal skills such as finding and resolving the problem, the ability of life -long studying, and other professional skills for working in the future.
+Course learning outcomes (CLO) CLO1 Students will be able to explain and apply concepts of physical chemistry;
+CLO2 Students will be able to explain the broad role of the chemist and chemical engineer in physical chemical measurements and processes;
+CLO3 Students will be able to solve problems in physical chemistry by using appropriate methodologies;.
+CLO4 Students will be able to demonstrate procedures and instrumental methods applied in analytical and practical tasks of physical chemistry;
+CLO5 Students will be able to apply the scientific process in the design, conduct, evaluation and reporting of experimental investigations;
+CLO6 Students will able to assess and mitigate risks when working with chemicals and hazardous substances.
+Course descriptions The course provides the learners basic and modern knowledge on theorical and experimental basics of chemical thermodynamics such as heat and energy, chemical equilibrium, phase equilibrium, optimal conditions of a reaction in labs, industrial sectors or nature. The applications of theses knowledge in industry.
+Textbooks [1] Physical Chemistry, P. W. Atkins, Sixth edition, Oxford University Press
+ĐÁNH GIÁ/ASSESSMENT/EVALUATION
+Percentage (%) Type
+Attendance 5% -
+Exercises 10% -
+Practical 20%
+Mid-term exams 30% Written
+Final exams 35% Written
+MAIN CONTENTS
+Class Contents Contact hours
+Lecture Exercise Practical
+1 Chapter 1. Revisited Thermodynamic basic
+The first Law
+The second Law
+Gibbs Free Energy
+Chemical potential 2 0 0
+2 Chapter 2 Chemical Equilibrium
+I. Chemical Equilibrium and Equilibrium constant
+II. The response of equilibria to the conditions
+II.1. The response of equilibria to temperature Van’t Hoff equation . 2
+3 II.2. How equilibria respond to pressure
+II.3. How equilibria respond to inert addition
+II.4. The response of equilibria to concentration
+II.5. Le Chatelier principle 2
+4 III. Chemical equilibrium of heterogenous systems
+IV. Methods to determine the equilibrium constant 1 1
+5 Chapter 3. Phase rules
+I. Phase, components and degree of freedom
+II. The Gibbs’s phase rule 2
+6 III. Phase transition and phase equilibrium
+IV. The phase diagrams rule 2
+7 Chapter 4. Phase equilibrium of pure substances
+I. The response of transition temperature to Pressure - Clapeyron equation
+II. The response of vapour pressure to temperature - Clausius Clapeyron equation 2
+8 III. Phase diagrams of pure substance 1 1
+9 Practical 1: Vapour pressure - Clausius Clapeyron equation 3
+10 Chapter 5: The properties of mixtures
+I. Homogenous mixtures (Solutions)
+Ideal solutions -Raoult’s law
+Ideal –dilute solutions
+Real solutions – Henry’s Law
+11 II. Colligative properties of ideal –dilute solutions
+II.1. Lowering the vapour pressure
+II.2. Elevation of boiling point
+II.3. Depression of freezing point
+II.4. Osmotic pressure 2
+12 III. Phase diagrams of mixtures
+III.1. Vapour -liquid phase diagrams
+a. Completely miscible liquids
+Ideal solutions
+Raoult and Dalton law
+Konovalop -1 law 2
+13 Real solutions
+Konovalop -2 law
+Distillation of solutions
+b. Immiscible liquids
+Liquid – vapour equilibrium
+The boiling point
+Steam distillation
+Liquid – liquid equilibrium
+c. Partially miscible liquids 2
+14 III.3. Liquid -solid phase diagrams
+Solubility – Shreder’s equation 2
+15 Practical 2: Mixtures of 2 partially miscible liquids 3
+16 Exercises 2
+17 Exercises and Conclusion 2
+Total 24 6 6
+4. PHA1.001 NHẬP MÔN DƯỢC KHOA/INTRODUCTION TO PHARMACY
+GENERAL INFORMATION
+Tên học phần
+Course/Module Tiếng Anh /Course name in English Introduction to Pharmacy
+Tiếng Việt/Course name in Vietnamese Nhập môn Dược khoa
+Mã/Code PHA1.001 Số tín chỉ/Credit points (ECTS) 2
+Yêu cầu/ Requirement Bắt buộc hay tự chọn/Compulsory or Optional Bắt buộc/Compulsory
+Là môn điều kiện tiên quyết/ Prerequisites Không/No
+Phân bổ thời lượng giảng dạy/ Time Commitment Giảng dạy trên lớp/Lecture giờ/hrs 24
+Bài tập/Tự học/Tutorial/Exercises giờ/hrs 0
+Thực hành/ Practical/Labwork giờ/hrs 0
+Tổng cộng/Total giờ/hrs 24
+MÔ TẢ CHI TIẾT/DESCRIPTION
+Mục tiêu
+Objectives CO1 Mô tả vai trò ngày càng phát triển của dược sĩ và dược sĩ trong việc cung cấp dịch vụ chăm sóc sức khỏe.
+Describe the evolving role of pharmacy and pharmacists in health care delivery
+CO2 Giải thích tác động của việc thay đổi các yêu cầu giáo dục, giấy phép, quy định, kỹ thuật viên và các tổ chức nghề nghiệp đối với việc hành nghề dược.
+Explain the impact of changing educational requirements, licensure, regulation, technicians, and professional organizations on the practice of pharmacy.
+CO3 Describe the significant place of pharmacy artifacts in the history of the profession.
+CO4 Explain the evolution of practice in the variety of sites in which pharmacy is practiced.
+CO5 Mô tả sự trưởng thành của ngành công nghiệp dược phẩm Việt Nam và tác động của nó đối với chăm sóc sức khỏe ở Việt Nam và trên toàn thế giới
+Describe the maturation of the Vietnamese pharmaceutical industry and the impact it has had on health care in Vietnam and worldwide
+Mô tả/Description Khóa học khảo sát này sẽ cung cấp một cái nhìn tổng quan về ngành dược thế giới và Việt Nam từ thời kỳ thuộc địa đến ngày nay. Các chủ đề sẽ bao gồm sự phát triển của thực hành, những thay đổi trong giáo dục và các yêu cầu về giấy phép, sự phát triển của các tổ chức chuyên nghiệp, sự phát triển củ a ngành công nghiệp dược phẩm và vai trò của dược trong thực hành chăm sóc sức khỏe hiện đại. Ngoài ra, khóa học sẽ bao gồm giới thiệu về các hiện vật dược và vai trò không thể thiếu của họ đối với sự phát triển của ngành dược ở Việt Nam và trên thế giới.
+This survey course will provide an overview of world and Vietnam pharmacy from the colonial period to today. Topics will include the evolution of practice, changes in education and licensure requirements, the development of professional organizations, the growth of the pharmaceutical industry, and the role of pharmacy in contemporary health care practice. In addition, the course will include an introduction to pharmacy artifacts and the integral role they played in the development of pharmacy in Vietnam an d over the world.
+Tài liệu học tập/Textbook(s) Slides do giảng viên chuẩn bị.
+Slides prepared by the lecturer.
+ĐÁNH GIÁ/ASSESSMENT/EVALUATION
+% kết quả/Percentage Loại hình/Type
+Chuyên cần/ Attendance/Attitude 0%
+Làm bài tập/ Assignment 10%
+Đồ án, Thuyết trình/ Project / Presentation 30%
+Thi cuối kỳ/Final exam 50%
+NỘI DUNG CHÍNH /MAIN CONTENTS
+Clas
+s Nội dung/Contents Số giờ/Hours Tài liệu
+Ref./Resources Lect. Exr. Prc.
+1 Lịch sử Dược học: lịch sử ngành Dược Việt Nam và thế giới, vòng đời của thuốc và vị trí việc làm của Dược sĩ
+Early Pharmacy 3
+2 Con đường phát triển thuốc điều trị từ cây thuốc truyền thống đến hiện đại ở Việt Nam và trên thế giới 3
+The path of drug development from traditional to modern medicinal plants in Vietnam and around the world
+3 Giới thiệu thuốc, thực phẩm chức năng, thực phẩm bảo vệ sức khỏe, vật tư thiết bị y tế thường gặp tại Nhà thuốc, Danh mục thuốc thiết yếu
+Introduction of drugs, functional foods, health foods, medical supplies and equipment commonly found at pharmacies, List of essential drugs 3
+4 Quy định Hành nghề Dược
+Regulating Pharmacy Practice 3
+5 Xu hướng của thực hành Dược: Từ nhà tổng hợp sang chăm sóc dược phẩm
+Evolution of Practice: From Compounder to Pharmaceutical Care 3
+6 Pharmacy Practice Sites
+Các cơ sở thực hành Dược 3
+7 Sự phát triển của Dược điển
+Evolution of the Pharmacopoeia 3
+8 Những tổ chức chuyên nghiệp
+Professional Organizations 2
+9 Ngành dược trong thế kỷ 21
+Pharmacy in the The 21st Century 1
+Tổng/Total 24
+5. PHA1.002. THỰC VẬT DƯỢC/ PHARMACEUTICAL BOTANY
+GENERAL INFORMATION
+Tên học phần
+Course/Module Tiếng Anh /Course name in English Pharmaceutical Botany
+Tiếng Việt/Course name in Vietnamese Thực vật Dược
+Mã/Code PHA1.002 Số tín chỉ/Credit points (ECTS) 5
+Yêu cầu/ Requirement Bắt buộc hay tự chọn/Compulsory or Optional Bắt buộc /Compulsory
+Là môn điều kiện tiên quyết/ Prerequisites Cell biology/Sinh học tế bào
+Phân bổ thời lượng giảng dạy/ Time Commitment Giảng dạy trên lớp/Lecture giờ/hrs 40
+Bài tập/Tự học/Tutorial/Exercises giờ/hrs 5
+Thực hành/ Practical/Labwork giờ/hrs 17
+Tổng cộng/Total giờ/hrs 62
+MÔ TẢ CHI TIẾT/DESCRIPTION
+Mục tiêu
+Objectives CO1 Giải thích các khái niệm cơ bản về thực vật học;
+Explain the basic concepts of botany;
+CO2 Xác định và so sánh các loại và vai trò của các mô thực vật;
+Define and compare the types and roles of plant tissues;
+CO3 Xác định được các đặc điểm hình thái, giải phẫu của các cơ quan sinh dưỡng và sinh dưỡng của thực vật;
+Define the morphological and anatomical characteristics of vegetative and generative plant organs;
+CO4 Mô tả chức năng của các cơ quan thực vật;
+Describe the functions of plant organs;
+CO5 Mô tả được các quá trình thụ phấn, thụ tinh và phát tán của hạt, quả;
+Describe the processes of pollination, fertilization and dispersal of seeds and fruits;
+CO6 Phân biệt và xác định các loài của các họ đã chọn, đặc biệt chú trọng đến các loài cây thuốc;
+Differentiate and identify the species of selected families with special emphasis on medicinal plant species;
+CO7 Thực hiện phân tích hiển vi các mô và cơ quan thực vật
+Perform microscopic analysis of plant tissues and organs
+Mô tả/ Description Khóa học này được thiết kế để giới thiệu về phân loại, xác định, hình thái và nuôi cấy mô của cây thuốc. Sinh viên sẽ học cách mô tả chính xác các đặc điểm của các cơ quan khác nhau và cấu tạo bên trong của cây thuốc, đồng thời xác định các cây thuốc thông thường.
+This course is designed to introduce the classification, identification, morphology and tissue culture of medicine plants. Students will learn how to describe accurately the characteristics of the various organs and internal structure of the medicinal plants, and to identify common medicinal plants.
+Khóa học này giới thiệu về nghiên cứu khoa học về thực vật và giá trị của chúng như một phần không thể thiếu của hệ sinh thái và lĩnh vực dược phẩm. Trọng tâm: tập trung vào sự hiểu biết về hình thái thực vật, giải phẫu, sinh lý học

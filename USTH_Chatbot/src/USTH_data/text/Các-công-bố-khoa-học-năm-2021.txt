@@ -1,0 +1,120 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2021-20442/
+Title: Các công bố khoa học năm 2021
+================================================================================
+Các công bố khoa học năm 2021
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2021 của Khoa.
+Magnaye, A., L. Aragon, J. Dado, F. Cruz, L. Olaguera, G. Narisma, F. Tangang, L. Juneng,
+T. Ngo-Duc
+, T. Phan-Van, J. Santisirisomboon, P. Singhruck, D. Gunawan, E. Aldrian, 2021: Potential Influence of Sea Surface Temperature Representation in Climate Model Simulations over CORDEX-SEA Domain.
+International Journal of Climatology
+, conditionally accepted.
+Arias, P. A., N. Bellouin, E. Coppola, …,
+T. Ngo-Duc
+, F. Otto, I. Pinto, A. Pirani, K. Raghavan, R. Ranasinghe, A. C. Ruane, L. Ruiz, J-B. Sallée, B. H. Samset, S. Sathyendranath, S. I. Seneviratne, A. A. Sörensson, S. Szopa, I. Takayabu, A-M. Treguier, B. van den Hurk, R. Vautard, K. von Schuckmann, S. Zaehle, X. Zhang, K. Zickfeld, 2021, Technical Summary. In: Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Masson-Delmotte, V., P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu and B. Zhou (eds.)]. Cambridge University Press. In Press.
+Gutiérrez, J. M., R. G. Jones, G. T. Narisma, L. M. Alves, M. Amjad, I. V. Gorodetskaya, M. Grose, N. A. B. Klutse, S. Krakovska, J. Li, D. Martínez-Castro, L. O. Mearns, S. H. Mernild,
+T. Ngo-Duc
+, B. van den Hurk, J-H. Yoon, 2021, Atlas. In: Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Masson-Delmotte, V., P. Zhai, A. Pirani, S. L. Connors, C. Péan, S. Berger, N. Caud, Y. Chen, L. Goldfarb, M. I. Gomis, M. Huang, K. Leitzell, E. Lonnoy, J. B. R. Matthews, T. K. Maycock, T. Waterfield, O. Yelekçi, R. Yu and B. Zhou (eds.)]. Cambridge University Press. In Press.
+[Book chapter] Tangang, F., J.X. Chung, F. Cruz, Supari, S.T. Ngai, E. Salimun, F. Cruz, G. Narisma,
+T. Ngo-Duc
+, J. Santisirisomboon, L.Juneng, A. Spaheluwakan, M.F. Akhir, M.S.F. Mohd, 2021: Progress in Climate Change Downscaling Simulations in Southeast Asia. Springer book chapter in “Climate Resilience and Environmental Sustainability Approaches – Global Lessons and local Challenges” (edited by A. Kaushik, C.P. Kausick, and S.D. Attri), Springer, 12–36.
+[Book in Vietnamese]
+Ngô Đức Thành
+, 2021:
+Giáo trình Đánh giá Biến đổi Khí hậu
+. Nhà xuất bản Đại học Quốc gia Hà Nội, 247pp.
+Binh Pham-Duc*
+,
+Tong Si Son
+, 2021: Monitoring spatial-temporal dynamics of small lakes based on SAR Sentinel-1 observations: a case study over Nui Coc Lake (Vietnam).
+Vietnam Journal of Earth Sciences
+,
+https://doi.org/10.15625/2615-9783/16315
+.
+Desmet, Q. and
+T. Ngo-Duc*
+, 2021: A novel method for ranking CMIP6 Global Climate Models over the Southeast Asian region.
+International Journal of Climatology
+,
+https://doi.org/10.1002/joc.7234
+.
+Xiao, H., Y. Tang, H. Li, L. Zhang,
+T. Ngo-Duc
+, D. Chen, Q. Tang, 2021: Saltwater intrusion into groundwater systems in the Mekong Delta and links to global change.
+Advances in Climate Change Research
+, 12(3), 342–352,
+https://doi.org/10.1016/j.accre.2021.04.005
+.
+Nguyen-Ngoc, B.P., T. Phan-Van,
+T. Ngo-Duc
+, T. Vu-Minh, L. Trinh-Tuan, F. Tangang, L. Juneng, F. Cruz, J. Santisirisomboon, G. Narisma, E. Aldrian, 2021: Projected Evolution of Drought Characteristics in Vietnam Based on CORDEX-SEA downscaled CMIP5 data.
+International Journal of Climatology
+,
+https://doi.org/10.1002/joc.7150
+.
+Binh Pham-Duc
+, Trung Tran, Hien-Thu-Thi Le, Nhi-Thi Nguyen, Ha-Thi Cao, Tien-Trung Nguyen, 2021: Research on Industry 4.0 and on key related technologies in Vietnam: A Bibliometric Analysis using Scopus.
+Learned Publising
+,
+https://doi.org/10.1002/leap.1381
+Tibay, J., G. Narisma, F. Cruz, F. Tangang, L. Juneng,
+T. Ngo-Duc
+, T. Phan-Van, J. Santisirisomboon, P. Singhruck, D. Gunawan, E. Aldrian, 2021: Detecting Tropical Cyclones in Regional Climate Model Simulations over the CORDEX-Southeast Asia Domain,
+International Journal of Climatology
+, 41: 4236– 4252.
+https://doi.org/10.1002/joc.7070
+.
+Nguyen-Thuy, H.,
+T. Ngo-Duc*
+, L. Trinh-Tuan, F. Tangang, F. Cruz, T. Phan-Van, L. Juneng, G. Narisma, J. Santisirisomboon, 2021: Time of Emergence of Climate Signals over Vietnam detected from the CORDEX-SEA experiments.
+International Journal of Climatology
+, 41(3), 1599-1618.
+https://doi.org/10.1002/joc.6897
+.
+Thiem Hoang,
+Le Ngoc Tram
+, Hyeseung Lee, Pham Ngoc Diep, Nguyen Bich Ngoc, 2021: Grain alignment and disruption by radiative torques in dense molecular clouds and implication for polarization holes. ”The Astrophysical Journal, accepted”
+Nguyen Bich Ngoc, Pham Ngoc Diep, …,
+Le Ngoc Tram
+et al., 2021: Observations of magnetic fields surrounding LkHalpha 101 taken by the BISTRO survey with JCMT-POL-2. ”The Astrophysical Journal, accepted”
+D. Arzoumanian, R. Furuya, …,
+Le Ngoc Tram
+et al., 2021: Dust polarized emission observations of NGC 6334. ”Astronomy & Astrophysics, accepted”
+Le Ngoc Tram
+, Thiem Hoang, Hyeseung Lee, Fabio P. Santos, Archana Soam, Pierre Lesaffre, Antoine Gusdorf, William Reach, 2021: Understanding polarized dust emission from Rho Ophiuchi A in light of grain alignment and disruption by radiative torques.
+The Astrophysical Journal, Volume 906, Number 2
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/abc6fe
+Joseph M. Michail, Peter C. Ashton, …,
+Le Ngoc Tram
+et al., 2021: Far-Infrared polarization spectrum of the OMC-1 star-forming region.
+The Astrophysical Journal, Volume 907, Number 1
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/abd090
+P. Dell’Ova, A. Gusdorf, …,
+Le Ngoc Tram
+et al., 2020: Interstellar anatomy of the TeV gamma-ray peak in the IC443 supernova remnant.
+Astronomy & Astrophysics, Volume 644, Number A64
+,
+https://doi.org/10.1051/0004-6361/202038339
+Nguyen Quoc Long, Le Thi Thu Ha,
+Si Son Tong
+, Kim Thi Thu Huong, 2020: UAV Photogrammetry-Based for Open Pit Coal Mine Large Scale Mapping, Case Studies in Cam Pha city, Vietnam. ”Sustainable Development of Mountain Territories 12(4):501-509″,
+https://doi.org/10.21177/1998-4502-2020-12-4-501-509
+M. Piat, G. Stankowiak, E.S. Battistelli, P. de Bernardis, G. D’Alessandro, M. De Petris, L. Grandsire, J.-Ch. Hamilton,
+T.D. Hoang
+, S. Marnieros, …, ey al., QUBIC IV: Performance of TES Bolometers and Readout Electronics,
+https://arxiv.org/abs/2101.06787
+Nguyen-Thi, T.,
+T. Ngo-Duc*
+, F. Tangang, F. Cruz, L. Juneng, J. Santisirisomboon, E. Aldrian, T. Phan‐Van, G. Narisma., 2021: Climate analogue and future appearance of novel climate in Southeast Asia.
+International Journal of Climatology
+, 41v(Suppler. 1): E392-E409.
+https://doi.org/10.1002/joc.6693
+.
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

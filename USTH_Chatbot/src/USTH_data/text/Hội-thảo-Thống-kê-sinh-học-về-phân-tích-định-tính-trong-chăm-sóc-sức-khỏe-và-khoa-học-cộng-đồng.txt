@@ -1,0 +1,102 @@
+URL: https://usth.edu.vn/hoi-thao-thong-ke-sinh-hoc-ve-phan-tich-dinh-tinh-trong-cham-soc-suc-khoe-va-khoa-hoc-cong-dong-24337/#iv
+Title: Hội thảo “Thống kê sinh học về phân tích định tính trong chăm sóc sức khỏe và khoa học cộng đồng”  
+================================================================================
+## Workshop: "Biostatistics on Qualitative Analysis in Healthcare and Public Health"
+
+**Date:** March 3 - 7, 2025
+
+**Location:** USTH, Building A21, 18 Hoang Quoc Viet, Cau Giay, Hanoi
+
+**Organizers:** Hanoi University of Science and Technology (USTH) in collaboration with the Council of Flemish University Colleges for Development Cooperation, the University of Antwerp, and Hasselt University.
+
+**Workshop Overview:** This workshop aims to provide participants with theoretical knowledge and practical skills in statistical methods, qualitative research, and digital educational tools, with a focus on healthcare and public health. The program includes four in-depth training courses taught by reputable Belgian scientists.
+
+**Key Information:**
+
+*   **Registration Deadline:** February 23, 2025
+*   **Limited Capacity:** 50 participants
+*   **Registration Link:** [https://forms.gle/QC4AfnEcEMwmzUjm6](https://forms.gle/QC4AfnEcEMwmzUjm6)
+
+**Workshop Content:**
+
+**I. Course Content:**
+
+*   **Course 1: Basic Concepts in Spatial Data Analysis**
+    *   **Lecturer:** Prof. Thomas Neyens, Hasselt University, Belgium
+    *   **Description:** Introduces key methods in spatial statistics, focusing on the analysis of spatial discrete data. Topics include spatial visualization, exploratory data analysis, techniques for identifying patterns and spatial dependencies, methods for standardizing counts, and statistical models for spatially structured data (including Conditional Autoregressive (CAR) and Besag-York-Mollié (BYM) models). The course will cover applications in health and environmental data analysis.
+
+*   **Course 2: Introduction to Qualitative Research in Healthcare**
+    *   **Lecturers:** Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp, Belgium
+    *   **Description:** Introduces qualitative research in healthcare through lectures, practical exercises, small group work, and discussions. Participants will gain theoretical knowledge and practical skills to conduct a basic qualitative research project. Topics include an overview of qualitative research concepts, sampling principles, data collection techniques (interviews, focus groups), interview scenario development, and data analysis (with a focus on thematic analysis).
+
+*   **Course 3: Developing E-learning Platforms Using R**
+    *   **Lecturers:** Prof. Ziv Shkedy & PhD Student Nguyen Thi Huyen, Institute for Statistics and Data Science, Hasselt University, Belgium
+    *   **Description:** Covers hypothesis testing, simple linear regression, and the use of R software for modern statistical analysis and result generation. The course will focus on practical applications, with a focus on various tools for different parts of the analysis process, starting from data visualization and exploration, analysis and modeling, to generating output. Examples and R programs will be provided. Basic knowledge of statistics and R is recommended, but even participants who are not familiar with R can participate.
+
+*   **Course 4: Research Design in Epidemiology: Going Beyond Traditional Concepts**
+    *   **Lecturer:** Prof. Joost Weyler, University of Antwerp, Belgium
+    *   **Description:** This introductory course will discuss the "traditional concepts" in epidemiological research. The course will make epidemiology more accessible to non-specialists, while experts will need to abandon incorrect concepts in epidemiology that still influence today. The course will start by constructing basic questions (diagnosis, causes, prognosis) that are relevant to medical practice, and turning these questions into an appropriate theoretical design (function and range of occurrence). Each question will be illustrated with a specific theoretical design, linked to the design of data collection and management. Additionally, the course will discuss true causal research (cause/symptom) as an example of explanatory research, and diagnostic research as an example of predictive research.
+
+**II. Target Audience:**
+
+Students, researchers, and professionals in public health, medical research, epidemiology, biostatistics, and related fields.
+
+**III. Registration:**
+
+Due to limited space, please register early before February 23, 2025, using the provided link.
+
+**IV. Detailed Program:**
+
+**Monday, March 3, 2025**
+
+*   08:45-09:00: Registration
+*   09:00-09:30: Welcome and Opening Remarks: Assoc. Prof. Nguyen Hai Dang, USTH & Prof. Ziv Shkedy, Hasselt University
+*   09:30-10:30: Course 2: Introduction to Qualitative Research in Healthcare, Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+*   10:30-10:45: Break
+*   10:45-12:00: Course 3: Developing E-learning Platforms Using R, Prof. Ziv Shkedy & PhD Student Nguyen Thi Huyen, Hasselt University
+*   12:00-13:30: Lunch
+*   13:30-15:00: Course 2: Introduction to Qualitative Research in Healthcare (continued), Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+*   15:00-15:30: Break
+*   15:30-17:00: Course 2: Introduction to Qualitative Research in Healthcare (continued), Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+
+**Tuesday, March 4, 2025**
+
+*   09:00-10:30: Course 2: Introduction to Qualitative Research in Healthcare (continued), Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+*   10:30-10:45: Break
+*   10:45-12:00: Course 2: Introduction to Qualitative Research in Healthcare (continued), Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+*   12:00-13:30: Lunch
+*   13:30-15:00: Course 2: Introduction to Qualitative Research in Healthcare (continued), Prof. Sibyl Anthierens & Prof. Hilde Bastiaens, University of Antwerp
+*   15:00-15:30: Break
+*   15:30-17:00: Course 4: Research Design in Epidemiology: Going Beyond Traditional Concepts, Prof. Joost Weyler, University of Antwerp
+
+**Wednesday, March 5, 2025**
+
+*   09:00-10:30: Course 4: Research Design in Epidemiology: Going Beyond Traditional Concepts (continued), Prof. Joost Weyler, University of Antwerp
+*   10:30-10:45: Break
+*   10:45-12:00: Course 1: Basic Concepts in Spatial Data Analysis, Prof. Thomas Neyens, Hasselt University
+*   12:00-13:30: Lunch
+*   13:30-15:00: Course 1: Basic Concepts in Spatial Data Analysis (continued), Prof. Thomas Neyens, Hasselt University
+*   15:00-15:30: Break
+*   15:30-18:00: Guest Speaker Presentation, Chaired by Dr. Leyla Kodalci, Hasselt University
+*   18:00-20:00: Dinner, All Participants
+
+**Thursday, March 6, 2025**
+
+*   09:00-10:30: Course 1: Basic Concepts in Spatial Data Analysis (continued), Prof. Thomas Neyens, Hasselt University
+*   10:30-10:45: Break
+*   10:45-12:00: Course 1: Basic Concepts in Spatial Data Analysis (continued), Prof. Thomas Neyens, Hasselt University
+*   12:00-13:30: Lunch
+*   13:30-15:00: Course 1: Basic Concepts in Spatial Data Analysis (continued), Prof. Thomas Neyens, Hasselt University
+*   15:00-15:30: Break
+*   15:30-17:00: Course 4: Research Design in Epidemiology: Going Beyond Traditional Concepts (continued), Prof. Joost Weyler, University of Antwerp
+
+**Friday, March 7, 2025**
+
+*   09:00-10:30: Course 3: Developing E-learning Platforms Using R (continued), Prof. Ziv Shkedy & PhD Student Nguyen Thi Huyen, Hasselt University
+*   10:30-10:45: Break
+*   10:45-12:00: Course 3: Developing E-learning Platforms Using R (continued), Prof. Ziv Shkedy & PhD Student Nguyen Thi Huyen, Hasselt University
+*   12:00-13:30: Lunch
+*   13:30-15:00: Course 4: Research Design in Epidemiology: Going Beyond Traditional Concepts (continued) & Workshop Wrap-up, Prof. Joost Weyler & Guest Speaker
+*   15:00-15:30: Break
+*   15:30-17:00: Course 3: Developing E-learning Platforms Using R (continued) & Workshop Wrap-up, Prof. Ziv Shkedy, PhD Student Nguyen Thi Huyen & Guest Speaker
+*   17:00-20:00: Dinner, All Lecturers & Guest Speakers

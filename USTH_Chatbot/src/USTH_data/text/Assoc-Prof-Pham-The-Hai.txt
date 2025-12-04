@@ -1,0 +1,33 @@
+URL: https://usth.edu.vn/en/assoc-prof-pham-the-hai-9205/
+Title: Assoc. Prof. Pham The Hai
+================================================================================
+**Qualifications**
+
+*   2002-2003: Bachelor of Pharmacy, Hanoi University of Pharmacy
+*   2003-2004: Licentiate in Spanish Language, University of Matanzas “Camilo Cienfuegos”, Matanzas, Cuba
+*   2004-2009: Bachelor of Pharmaceutical Sciences, Universidad Central "Martha Abreu" de las Villas, Santa Clara, Villa Clara, Cuba
+*   2010-2013: Ph.D. in Pharmaceutical Sciences (specialized in pharmaceutical chemistry), Universidad Central "Martha Abreu" de las Villas, Santa Clara, Villa Clara, Cuba
+
+**Research Interests**
+
+*   Drug discovery and development
+*   Chem/Bio/Pharmacoinformatics tools
+
+**Selected Publications**
+
+*   **Patent:** Sang-Bae Han, Kim Young Soo, Hong JinTae, Eun Jae Park, Nguyen Hai Nam, **Pham-The Hai**, Do Thi Mai Dung, Phuong Thao Tran. "Novel 3-((1-Benzyl-1H-1,2,3triazol-4-yl)methyl)quinazolin- 4(3H)-ones and N-(1benzylpiperidin-4-yl)quinazolin-4amines and its use." *Korean Patent No. 10-20200042040* (Registered No. 11-20200359420-65) 07/04/2020.
+
+*   **Pham-The Hai**, Gerardo Casanola-Martin, Karel Diéguez-Santana, Nam Nguyen-Hai, Nguyen Thi Ngoc, Loi Vu Duc, Huong Le-Thi-Thu. "Quantitative structure–activity relationship analysis and virtual screening studies for identifying HDAC2 inhibitors from known HDAC bioactive chemical libraries." *SAR and QSAR in environmental research* 28(3):199-220. February 2017. https://doi.org/10.1080/1062936X.2017.1294198
+
+*   Yunierkis Perez-Castillo, Aminael Sánchez-Rodríguez, Eduardo Tejera, Maykel Cruz-Monteagudo, Fernanda Borges, M. Natália D. S. Cordeiro, Huong Le-Thi-Thu, **Hai Pham-The***. "A desirability-based multi objective approach for the virtual screening discovery of broad-spectrum anti-gastric cancer agents." *PLoS ONE* 13(2): e0192176. February 2018. https://doi.org/10.1371/journal.pone.0192176
+
+*   Le-Quang Bao, Daniel Baecker, DTM Dung, NP Nhung, NT Thuan, PL Nguyen, PTP Dung, TTL Huong, Bakhtiyor Rasulev, Gerardo M Casanola-Martin, Nguyen-Hai Nam, **Hai Pham-The***. "Development of Activity Rules and Chemical Fragment Design for In Silico Discovery of AChE and BACE1 Dual Inhibitors against Alzheimer’s Disease." *Molecules* 28(8): 3588. April 2023. doi: https://doi.org/10.3390/molecules28083588
+
+*   Phan Thi Diem-Tran, Tue-Tam Ho, Nguyen-Van Tuan, Le-Quang Bao, Ha Tran Phuong, Trinh Thi Giao Chau, Hoang Thi Binh Minh, Cong-Truong Nguyen, Zulayho Smanova, Gerardo M. Casanola-Martin, Bakhtiyor Rasulev, **Hai Pham-The***, and Le Canh Viet Cuong*. "Stability Constant and Potentiometric Sensitivity of Heavy Metal–Organic Fluorescent Compound Complexes: QSPR Models for Prediction and Design of Novel Coumarin-like Ligands." *Toxics* 11(7): 595. July 2023. Doi: https://doi.org/10.3390/toxics11070595
+
+**Notes:**
+
+*   Asterisks (\*) indicate corresponding authors.
+*   Preserved original formatting such as line breaks and date styles.
+*   Added bullet points for readability.
+*   Corrected formatting of journal titles and volume numbers for consistency.

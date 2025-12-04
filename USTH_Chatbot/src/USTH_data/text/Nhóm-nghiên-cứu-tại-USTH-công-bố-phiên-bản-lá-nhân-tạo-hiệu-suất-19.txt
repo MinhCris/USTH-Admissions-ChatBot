@@ -1,0 +1,34 @@
+URL: https://usth.edu.vn/nhom-nghien-cuu-tai-usth-cong-bo-phien-ban-la-nhan-tao-hieu-suat-1-9-8308/
+Title: Nhóm nghiên cứu tại USTH công bố phiên bản "lá nhân tạo" hiệu suất 1.9%
+================================================================================
+**USTH Researchers Announce Artificial Leaf with 1.9% Efficiency**
+
+A research group at the University of Science and Technology of Hanoi (USTH) has published research on an "artificial leaf" that produces H2 fuel from water and sunlight with a 1.9% efficiency. The study was published in the *Journal of the American Chemical Society* (JACS), a leading and reputable scientific journal in the field of Chemistry. JACS was founded in 1879 by the American Chemical Society and holds an Impact Factor of 15.42.
+
+**Background:**
+
+The prevalent use of fossil fuels (coal, oil, and natural gas) releases CO2 upon combustion, contributing to environmental pollution and climate change. Therefore, the search for environmentally friendly alternative fuels is crucial. Sunlight is a clean and abundant natural energy source.
+
+**Artificial Leaf Development:**
+
+Inspired by the photosynthesis process in natural leaves, a team of researchers from USTH (under the Vietnam Academy of Science and Technology) in collaboration with the PTN Chemistry and Biology of Metals (CEA – Grenoble, France) developed an "artificial leaf." This device converts solar energy into chemical energy, storing it in hydrogen (H2) fuel through water photo-splitting. The produced H2 can then be stored, transported, and used in fuel cells. The only byproduct of H2 fuel use is water, making it environmentally friendly. The research commenced at USTH in 2015.
+
+**Artificial Leaf Design and Performance:**
+
+In the study published on May 27, 2022, the “artificial leaf” - CoWO|ITO|3jn-Si|Steel|CoWS - was created by immersing an ITO|3jn-Si|Steel solar panel in a solution of [Co(WS4)2]2- and illuminating it with 1 Sun light. The solar panel absorbs the light, generating energy that decomposes [Co(WS4)2]2-, creating two catalyst layers, CoWO and CoWS, that deposit on the front and back of the solar panel, completing the desired “artificial leaf” structure. This “artificial leaf” achieved a 1.9% efficiency in H2 production in a pH 7 solution.
+
+**Addressing Challenges and Improving Durability:**
+
+The research team also developed a technique to identify defects in the "artificial leaf" to diagnose the causes of failures and devise methods to protect and prolong the device's lifespan.
+
+According to Associate Professor Dr. Tran Dinh Phong, Head of the research group: "After complete assembly, identifying the operating mechanism, finding bottlenecks, or the causes of failures of the "artificial leaf" is very difficult. The new method we have developed uses 2 or 3 potentiostats (electrochemical measurement devices) simultaneously, which is a breakthrough that contributes to solving the problem that research groups on "artificial leaves" around the world are facing. From the knowledge about the errors arising in the "artificial leaf", scientists can propose treatment methods to protect and extend its life."
+
+**More information:**
+
+*   **Publication:**  https://pubs.acs.org/doi/10.1021/jacs.2c00666
+
+**Related Information:**
+
+*   USTH successfully organized the Second International Chemistry Conference (ICCS 2024)
+*   Associate Professor Dr. Tran Dinh Phong named in the list of 100,000 top influential scientists in the world in 2020
+*   Impressive achievements of the USTH team at the 12th National Chemistry Olympiad

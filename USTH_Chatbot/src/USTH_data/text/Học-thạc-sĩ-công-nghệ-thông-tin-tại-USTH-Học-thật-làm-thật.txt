@@ -1,0 +1,47 @@
+URL: https://usth.edu.vn/hoc-thac-si-cong-nghe-thong-tin-tai-usth-hoc-that-lam-that-7621/
+Title: Học thạc sĩ công nghệ thông tin tại USTH: Học thật, làm thật
+================================================================================
+## Học Thạc Sĩ Công Nghệ Thông Tin tại USTH: "Học Thật, Làm Thật"
+
+**Bối cảnh:** Nhiều sinh viên tốt nghiệp cử nhân Công nghệ Thông tin (ICT) mong muốn học lên cao hơn. Tuy nhiên, việc chọn trường để đảm bảo "học thật, làm thật" là một thách thức.
+
+**Phỏng vấn:** Phỏng vấn anh Phan Trường Lâm, cựu học viên thạc sĩ ngành Công nghệ Thông tin và Truyền thông khóa 2 (2012-2014) của USTH.
+
+**Thông tin về anh Phan Trường Lâm:**
+
+*   Thành viên Hội đồng trường Đại học FPT.
+*   Chủ nhiệm bộ môn Computing Fundamentals kiêm Trưởng ban Đào tạo Đại học FPT cơ sở Hòa Lạc.
+*   Trước đây: Giảng viên, Giám đốc đào tạo kiêm Giám đốc Trung tâm đào tạo lập trình viên FPT-Aptech.
+
+**Câu hỏi và câu trả lời:**
+
+**1. Giới thiệu bản thân:**
+
+*   Anh Phan Trường Lâm hiện giữ các vị trí như trên.
+
+**2. Sự cần thiết của việc học thạc sĩ ICT và lý do chọn USTH:**
+
+*   **Cần thiết:** Học thạc sĩ là một khoản đầu tư cho tương lai, bao gồm kiến thức, kỹ năng giải quyết vấn đề và quản lý thời gian.
+*   **Chọn USTH:**
+    *   Anh Lâm đã học thạc sĩ tại một trường khác nhưng bỏ dở vì chương trình học không mới, chủ yếu lý thuyết.
+    *   USTH có chương trình học hấp dẫn, thi tuyển linh hoạt, tập trung thực hành, hướng nghiên cứu cập nhật xu hướng thế giới.
+    *   Giảng viên USTH đến từ Pháp, giảng dạy hoàn toàn bằng tiếng Anh giúp cập nhật kiến thức quốc tế.
+
+**3. Điểm khác biệt của chương trình thạc sĩ ICT tại USTH:**
+
+*   **Tập trung chuyên sâu:** Đào tạo chuyên ngành hẹp thay vì bao quát.
+*   **Chuyên ngành:** Internet vạn vật (IoT) với hai chuyên ngành hẹp:
+    *   Khai phá dữ liệu cho IoT (data mining for IoT).
+    *   Cơ sở hạ tầng cho IoT (Infrastructure for IoT).
+*   **Ứng dụng:** Trang bị kiến thức xây dựng hệ thống thông minh trong các lĩnh vực như môi trường, nông nghiệp, y tế, giao thông.
+*   **Đội ngũ giảng viên:** 100% giảng dạy bằng tiếng Anh, 80% giảng viên là các nhà khoa học nước ngoài.
+
+**4. Ứng dụng kiến thức USTH trong công việc:**
+
+*   Phân tích, thiết kế, triển khai các hệ thống thông tin nghiệp vụ/hệ thống hỗ trợ quyết định bằng mô phỏng agent-based/hệ thống data warehouse.
+*   Tư vấn, thiết kế, triển khai các ứng dụng phần mềm (thi trực tuyến, quản lý khóa học, quản lý học vụ).
+*   Thông thạo các ngôn ngữ lập trình C, C++, C#, VB.NET, Java.
+
+**5. Dự định sắp tới:**
+
+*   Thi tuyển chương trình đào tạo tiến sĩ ngành công nghệ thông tin tại USTH.

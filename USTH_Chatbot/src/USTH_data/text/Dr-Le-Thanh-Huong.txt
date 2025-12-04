@@ -1,0 +1,33 @@
+URL: https://usth.edu.vn/en/dr-le-thanh-huong-6834/
+Title: Dr. Le Thanh Huong
+================================================================================
+**Qualifications**
+
+*   **2011:** Bachelor of Biology, Hanoi University of Science, Vietnam National University.
+*   **2013:** Master of Biotechnology, University of Science and Technology of Hanoi.
+*   **2018:** Ph.D. in Pathology, Toxicology, Genetics, and Nutrition, Paul Sabatier University, France.
+
+**Research Interests**
+
+*   Animal Cell Biotechnology
+*   Investigating bioactive compounds, new medicinal materials, and drug interactions, with a focus on:
+    *   Anti-cancer
+    *   Anti-osteoclastogenesis
+    *   Anti-inflammatory
+
+**Selected Publications**
+
+1.  Le Thanh Huong, Minju Gal, Okwha Kim, Phuong Thao Tran, Nguyen Xuan Nhiem, Phan Van Kiem, Chau Van Minh, Nguyen Hai Dang, Jeong-Hyung Lee. 23-Hydroxyursolic acid from *Viburnum lutescens* inhibits osteoclast differentiation *in vitro* and lipopolysaccharide-induced bone loss *in vivo* by suppressing c-Fos and NF-κB signaling. *International Immunopharmacology*. 2022; 111: 109038.
+2.  Minju Gal, Okwha Kim, Phuong Thao Tran, Le Thanh Huong, Nguyen Xuan Nhiem, Phan Van Kiem, Nguyen Hai Dang, Jeong-Hyung Lee. Mussaendoside O, a N-triterpene cycloartane saponin, attenuates RANKL-induced osteoclastogenesis and inhibits lipopolysaccharide-induced bone loss. *Phytomedicine*. August 2022: 154378. https://doi.org/10.1016/j.phymed.2022.154378
+3.  Kieu-Oanh Nguyen Thi, Thanh-Huong Le, Hai-Dang Nguyen, Quang-Huy Nguyen, Thi-Yen Do, Thi-Phuong-Nga Mai, Thi-Van-Anh Le. Phytochemical Composition and Potential Bioactivities of the Essential Oil from the Peels of *Paramignya trimera* (Oliv.) Guillaum from Vietnam. *J. Essential Oil Bearing Plants*. 2022; 25. DOI: 10.1080/0972060X.2022.2066987
+4.  Le Thanh Huong, Tran Phuong Thao, Do Thi Trang, Jeong-Hyung Lee, Bui Huu Tai, Phan Van Kiem, Nguyen Xuan Nhiem, Nguyen Hai Dang. Anti-osteoclastogenic cycloartane saponins from *Mussaenda pubescens.* *Natural Product Research*. 2021 Dec 13: 1-8. doi: 10.1080/14786419.2021.2012671
+5.  Le Thanh Huong, Pham Anh Thu, Phi Thi Dao, Doan Thi Mai Huong, Pham Van Cuong, Nguyen Hai Dang. Anti-Inflammatory Properties of Longifuran A, a New Benzofuran from the Stems of *Amomum longiligulare*. *Chemistry & Biodiversity*. 2021; 18 (12): e2100518. DOI: https://doi.org/10.1002/cbdv.202100518
+6.  Thanh Huong Le, Thu Trang Duong, Phuong Thao Tran, Van Cuong Pham, Hai Dang Nguyen, Jeong-Hyung Lee. Anti-osteoclastogenesis Potential Agents from Plants Naturalized in Vietnam. *Pharmacognosy Magasine*. 2021; 17: 525-8. DOI: 10.4103/pm.pm_562_20
+7.  Wonyoung Seo, Suhyun Lee, Phuong Thao Tran, Thi Quynh-Mai Ngo, Okwha Kim, Thanh Huong Le, Nguyen Hai Dang, Cheol Hwangbo, Byung Sun Min, and Jeong-Hyung Lee. 3-Hydroxyolean-12-en-27-oic Acids Inhibit RANKL-Induced Osteoclastogenesis *in Vitro* and Inflammation-Induced Bone Loss *in Vivo*. *International journal of molecular sciences*. 2020; 21(15), 5240.
+8.  Le Thanh Huong, Imourana Alassane-Kpembi, Isabelle P.Oswald, Philippe Pinton. Analysis of the interactions between environmental and food contaminants, cadmium and deoxynivalenol, in different target organs. *Science of the Total Environment*. 2018; 622-623: 841-842.
+9.  Le Thanh Huong, Le Hoang Long, Nguyen Tien Dat, Tran Phuong Thao, Jeong-Hyung Lee, Nguyen Hai Dang. Anti-Osteoclastogenic Plants from the Northern Part of Vietnam. *Journal Of Medicinal Materials*. 2021; 26 (5) : 307- 311.
+10. Le Thanh Huong, Duong Thu Trang, Nguyen Hai Dang. Screening for Vietnamese plant extracts with potential benefit for anti-osteoclastogenesis. *Vietnam Journal of Science and Technology*. 2021; 59 (4): 507-517.
+11. Pham Anh Thu, Nguyen Hoang Son, Le Thanh Huong, Nguyen Hai Dang. Anti-inflammatory properties of *Amomum maximum* roxb and *Amomum muricarpum* elmer in the North of Vietnam. *Vietnam Journal of Biotechnology*. 2021; 19 (2): 301-307.
+12. Le Thanh Huong, Nguyen Nhat Linh, Bui Manh Minh, Ha Hong Hanh, Huynh Thi Thu Hue, Nong Van Hai, Ha Van Huan, Le Thi Thu Hien. Application of DNA Barcodes in identification of Ginseng samples in the genus *Panax* L.. *Vietnam Journal of Biotechnology*. 2017; 15(1): 63-72.
+13. Le Thi Thu Hien, Hugo de Boer, Nong Van Hai, Le Thanh Huong, Nguyen Mai Huong, Lars Bjork. Overview of DNA barcoding and the Barcode of Life Data Systems. *Journal of Biotechnology*. 2012; Vol 10(3): 393-405.
+14. Ha Hong Hanh, Le Thanh Huong, Le Thi Thu Hien. Isolation of chitinase-encoding gene and construction of plant transformation vectors. *Vietnam Scientific Conference on Biotechnology*. 2013: 82-86.

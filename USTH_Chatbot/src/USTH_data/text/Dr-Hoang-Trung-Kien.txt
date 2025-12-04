@@ -1,0 +1,66 @@
+URL: https://usth.edu.vn/en/dr-hoang-trung-kien-5073/
+Title: Dr. Hoang Trung Kien
+================================================================================
+## Qualifications
+
+*   **2003-2008:** Bachelor's Degree, Hanoi University of Science and Technology
+*   **2009-2011:** Master's Degree, University of Science and Technology, South Korea
+*   **2013-2016:** Ph.D., ENS Paris-Saclay, Paris-Saclay, France
+*   **2017:** Postdoc, CentraleSupélec, Paris-Saclay, France
+
+## Achievements
+
+*   **April 2017:** Best Paper Award, 12th International Conference on Ecological Vehicles and Renewable Energies (EVER), Monaco.
+*   **February 2011:** Excellent Award for Outstanding Achievement of Scholarly Works and Excellent Results from Research Works, University of Science and Technology (UST).
+
+## Teaching Interests
+
+*   Electrical Machines
+*   Wind Power
+*   Power Electronics and Applications
+*   Smart-Grid Technology
+
+## Research Interests
+
+**Wind Energy:**
+
+Offshore wind energy presents a sustainable solution due to its potential for high installed capacity facilitated by large areas and consistent, high wind speeds. However, the energy cost remains a challenge. Research focuses on applying modern technologies, such as lightweight blades and wind generators, to make the cost competitive with traditional generation. Furthermore, wind farm layout optimization is crucial to minimize the wake effect, inter-array cable costs, and transmission losses.
+
+**Electrical Machine Modeling:**
+
+Electrical machines are fundamental components of power systems, including power grids and electric vehicles. Accurate design is essential before manufacturing to reduce potential failures and financial losses. Research explores various design approaches, including the Finite Element Method (FEM) for high accuracy and alternative methods to reduce simulation time.
+
+## Selected Publications
+
+**International Publications**
+
+*   Hoang, T.-K., Vido, L.; Tchuanlong, C., “Torque Ripple and Mass Comparison between 20 MW Rare-Earth and Ferrite Permanent Magnet Wind Generators”, *Machines* 11, no. 12, 2023.
+*   Hoang, T.-K., Queval, L., Vido, L., & Nguyen, D.-Q. (2022). “Levelized Cost of Energy Comparison Between Permanent Magnet and Superconducting Wind Generators for Various Nominal Power,” *IEEE Transactions on Applied Superconductivity*, *32*(7), 1-6, Art no. 5202606.
+*   Hoang, T.-K., Vido, L., Gillon, F., & Gabsi, M. (2019). “Structural optimization to maximize the flux control range of a double excitation synchronous machine”, *Mathematics and Computers in Simulation*, *158*, 235-247.
+*   Hoang, K., Queval, L., Vido, L., & Berriaud, C. (2018). “Design of a 20 MW fully superconducting wind turbine generator to minimize the levelized cost of energy”, *IEEE Transactions on Applied Superconductivity*, *28*(4), 1-5, Art. no. 5206705.
+*   Hoang, K., Vido, L., Gabsi, M., & Gillon, F. (2017). “Flux control range broadening and torque ripple minimization of a double excitation synchronous motor”, *IEEE Transactions on Magnetics*, *53*(1), 1-10, Art. no. 8100510.
+*   Hoang, T.-K., Kang, D.-H., & Lee, J.-Y. (2010). “Comparison between various designs of transverse flux linear motor”, *IEEE Transactions on Magnetics*, *46*, 3975-3801.
+
+**National Publications**
+
+*   Hoang, T. K., & Le, M. (2024). “Short-term forecasting of wind speed in Vietnam using a statistical model”, *HaUI Journal of Science and Technology*, *60*(7), 47-53.
+*   Hoang, T. K., & Huyen, N. T. K. (2022). “Torque ripple and mass minimization of a 20-MW direct-drive wind generator”, *Journal of science and technology – The University of Danang*, *20*(12.1), 41-46.
+*   Hoa, N. T. K., Hoang, T. K., & Quang, N. D. (2022). “Cost of energy reduction for offshore wind energy in South-central coast, Vietnam”, *Journal of science and technology – The University of Danang*, *20*(12.1), 1-6.
+*   Duong, D. T., & Hoang, T. K. (2021). “Impact of the ground clearance on the annual energy production and tower cost of an offshore wind turbine”, *The University of Da Nang – Journal of Science and Technology*, *19*(12.1).
+*   Hoang, T.-K., Vido, L., & Nguyen, D.-Q. (2020). “A simple approach for air-gap permeance calculations in double excitation synchronous motor modelling with reluctance network”, *Vietnam Journal of Science, Technology and Engineering*, *63*(2), 25 – 31.
+
+**Conferences**
+
+*   Oumessaoud, M., Hoang, T.-K., & Nguyen, D.-Q. (2023). “Optimal Design of a Magnetic Sensor for a Linear Machine,” 2023 Asia Meeting on Environment and Electrical Engineering (EEE-AM), Hanoi, Vietnam, 1-4.
+*   Hoang, K., Vido, L., Gillon, F., & Gabsi, M. (2017). “Thermal analysis of a double excitation synchronous machine”, Electrimacs international conference, Toulouse, France.
+*   Hoang, K., Vido, L., Gillon, F., & Gabsi, M. (2017). “Geometry optimization to increase the flux control range of a double excitation synchronous motor”, Electrimacs international conference, Toulouse, France.
+*   Hoang, T.-K., Queval, L., Vido, L., & Berriaud, C. (2017). “Impact of the rotor blade technology on the levelized cost of energy of an offshore wind turbine”, International Conference on Optimization of Electrical and Electronic Equipment & International Aegean Conference on Electrical Machines and Power Electronics (OPTIM-ACEMP) Proceeding, 623-629, Brasov, Romania.
+*   Hoang, K., Gabsi, M., Vido, L., & Gillon, F. (2017). “Comparison between a double excitation synchronous machine and a permanent magnet synchronous machine according to various constant power speed ranges”, Twelfth International Conference on Ecological Vehicles and Renewable Energies (EVER), 1-7, Monaco.
+*   Hoang, K., Vido, L., Gabsi, M., & Gillon, F. (2015). “Modeling of double excitation synchronous motors using nodal based – generalized equivalent magnetic circuit”, Symposium on Electromagnetic Fields (ISEF) Proceeding, Valencia, Spain.
+*   Hoang, K., Vido, L., Gabsi, M., & Gillon, F. (2014). “3D modeling of double excitation synchronous motor with reluctance network”, The International Conference on Electrical Machines (ICEM) Proceeding, 2598-2604, Berlin, Germany.
+*   Hoang, T.-K., Lee, J.-Y., Kim, J.-W., Hong, D.-K., Chung, S.-U., & Woo, B.-C. (2010). “Magnetic sensor design for linear machine”, the Korean Institute of Electrical Engineers (KIEE) Proceeding, Busan, South Korea.
+*   Hoang, T.-K., Lee, J.-Y., Kim, J.-W., Moon, S.-R., Hong, D.-K., & Woo, B.-C. (2010). “Transverse flux rotary machine with orthogonal lamination stator core”, the Korean Institute of Electrical Engineers (KIEE) Proceeding, Busan, South Korea.
+*   Hoang, T.-K., & Kang, D.-H. (2009). “Designing of transverse flux machine considering magnetic saturation”, LDIA Proceeding, 377-380, Seoul, South Korea.
+*   Lee, J.-Y., Kim, J.-W., Woo, B.-C., Kang, D.-H., Kim, K.-W., & Hoang, T.-K. (2009). “Characteristic analysis of permanent magnet transverse flux linear motor spiral core”, Japanese-Mediterranean Workshop on Applied Electromagnetics Engineering for Magnetic, Superconducting Multifunctional and Nanomaterials (JAPMED) Proceeding, 177-178, Bucharest, Romania.
+*   Choi, E. S., Hoang, T.-K., Rim, G. H., & Kim, C. S. (2009). “Promotion policy for popularization and economic evaluation of electric vehicles”, the Korean Institute of Electrical Engineers (KIEE) Proceeding, 949-950, Muju, South Korea.
+*   Lee, J.-Y., Kim, J.-W., Woo, B.-C., & Hoang, T.-K. (2009). “Characteristic analysis using equivalent magnetic circuit network method for permanent magnet excited transverse flux linear motor with spiral core in a mover”, the Korean Institute of Electrical Engineers (KIEE) Proceeding, 794-795, Muju, South Korea.

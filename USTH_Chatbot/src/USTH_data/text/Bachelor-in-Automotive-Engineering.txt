@@ -1,0 +1,142 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-applied-engineering-and-technology/training-aet/bachelor-aet/automotive-engineering/#5
+Title: Bachelor in Automotive Engineering
+================================================================================
+# Bachelor in Automotive Engineering - USTH
+
+This program is designed to meet the growing demand for automotive engineers in Vietnam and internationally. The curriculum is built closely with the practical needs of the labor market through links with research centers and businesses.
+
+## Table of Contents
+
+1.  INTRODUCTION
+2.  PROGRAM
+3.  PROGRAM OUTCOMES
+4.  CAREER OPPORTUNITIES
+5.  CONTACT INFORMATION
+
+## 1. INTRODUCTION
+
+Vietnam's automotive industry is experiencing rapid growth due to a rising population (97 million) and a developing economy. This has led to increased demand for cars. Recent reports indicate significant advancements in the domestic automotive industry with new manufacturers and increased investment in production and assembly lines. The industry's growth rate is projected to reach 10.5% annually in the next 5 years.
+
+Car manufacturers are also focusing on producing modern car models equipped with advanced features and technologies to enhance customer experience. This necessitates highly qualified experts and technicians in designing, manufacturing, maintaining, and repairing automotive systems and new technologies.
+
+The Bachelor’s program in Automotive Engineering at USTH aims to train high-quality human resources with:
+
+*   Good expertise
+*   High proficiency in English
+*   Soft skills to adapt to the changing labor market.
+
+## 2. PROGRAM
+
+*   The Bachelor’s Program in Automotive Engineering is a 3-year program.
+    *   Includes 1 Foundation Year and 2 years of specialization.
+    *   Total of 180 credits.
+*   Students participate in 3-6 month internships at automotive companies and research institutes in Vietnam, France, and other countries.
+
+**Curriculum:** Students gain foundational knowledge in science and technology, building a strong base for specialized automotive engineering topics such as:
+
+*   Automotive structure calculations
+*   Automotive theory
+*   Automotive design
+*   Maintenance and repair
+*   Dynamics control systems
+*   Automotive operation safety systems
+*   Automotive mechatronic systems
+*   Electrical and electronics
+*   Control engineering
+*   Signal processing
+
+**Training Approach:**
+
+*   Theoretical knowledge closely combined with practical application.
+*   Modern laboratories with state-of-the-art equipment.
+*   Emphasis on critical thinking, creativity, professional work ethic, and soft skills:
+    *   Scientific presentation
+    *   Scientific report writing
+    *   Communication
+    *   Teamwork
+    *   Leadership
+
+**Course Breakdown:**
+
+| Year          | Course                                            | ECTS | Course                                             | ECTS |
+| :------------ | :------------------------------------------------ | :--- | :----------------------------------------------- | :--- |
+| **General Education** | **60 ECTS**                                     |      |                                                  |      |
+|               | English                                           | 8    |                                                  |      |
+|               | Basic Sciences                                    | 38   |                                                  |      |
+|               | Management Sciences                               | 2    |                                                  |      |
+|               | Oriented Courses                                  | 12   |                                                  |      |
+| **2nd Year**  | **60 ECTS**                                     |      |                                                  |      |
+|               | French                                            | 8    | Principles of Internal Combustion Engine           | 3    |
+|               | Introduction to Automotive Engineering           | 2    | Mechanics of Materials                             | 3    |
+|               | General Mechanics of Rigid Solids                  | 3    | Sensors and Analytical Devices                      | 4    |
+|               | Analog and Digital Electronics                    | 3    | Mathematics for the Mechanical Engineers           | 3    |
+|               | Fluid Mechanics                                   | 3    | Materials                                          | 3    |
+|               | Probability and Statistics                         | 3    | Machine Design                                     | 3    |
+|               | Automobile Structure                              | 4    | Automotive Theory                                  | 4    |
+|               | Technical Drawing                                 | 3    | Automobile Design                                  | 3    |
+|               | Electrical Engineering                            | 3    | Elective Management Science Courses (Choose One)  |      |
+|               | Law on Intellectual Property Rights               | 2    | Project Management                                 | 2    |
+| **3rd Year**  | **60 ECTS**                                     |      |                                                  |      |
+|               | Summer Internship                                 | 2    | Embedded System for Automobile                   | 3    |
+|               | Automobile Manufacturing                           | 3    | Automobile Simulation                              | 2    |
+|               | Environmental Engineering                         | 2    | Group Project                                     | 3    |
+|               | Power Electronics and Applications                | 3    | Automobile Diagnostics, Maintenance, and Repair F2 | 3    |
+|               | Automatic Control                                 | 3    | Mechatronics System on Automobiles                | 4    |
+|               | Automobile Diagnostics, Maintenance, and Repair F1 | 3    | French                                           | 7    |
+|               | Automotive Electrical Systems                     | 3    | Internship                                       | 9    |
+|               | Automotive Research and Development               | 2    | Elective Courses (Choose 6 ECTS)                  |      |
+|               | Automobile Experiment                             | 3    | Connected Autonomous Vehicles                      | 3    |
+|               | Management in Automotive Manufacturing             | 3    | Hybrid and Electric Vehicles                      | 3    |
+|               | Elective Management Science Courses (Choose One)  |      |                                                  |      |
+|               | Startups                                          | 2    | Scientific Writing and Communication               | 2    |
+
+## 3. PROGRAM OUTCOMES
+
+Graduates of the Automotive Engineering program will be able to:
+
+*   Design new automotive products and renovate standard automotive components.
+*   Calculate and design the technological processes for manufacturing and assembling automotive products.
+*   Use, operate, test, diagnose, maintain, repair, and improve automotive systems and components to enhance efficiency.
+*   Manage and provide automotive engineering-related services.
+*   Proficiently use informatics software relevant to automotive and mechanical engineering.
+*   Research, implement, receive, and transfer technologies.
+*   Apply knowledge of mechanics, control, and electrical/electronics to simulate, manufacture, and evaluate new automotive systems.
+*   Meet the knowledge requirements of the international labor market and pursue higher education abroad.
+*   Identify and solve technical problems.
+*   Organize, manage, and direct production in enterprises.
+*   Apply scientific principles to develop engineering solutions to practical problems.
+*   Communicate effectively and professionally with industry experts.
+*   Collaborate effectively in multidisciplinary teams.
+
+## 4. CAREER OPPORTUNITIES
+
+Graduates have diverse job opportunities:
+
+*   **Business Sectors:**
+    *   Mechanical technicians
+    *   Automobile repair and maintenance staff
+    *   Installers of electrical and electronic systems
+    *   Heavy vehicle service technicians
+    *   Automotive telecommunications equipment installers and repairers
+    *   Quality controllers and inspectors
+    *   Automobile service advisors
+    *   Operator engineers, supervising the production of auto spare parts, accessories, and assembly
+    *   Inspectors at automobile registration stations
+    *   Sales and technical staff at automotive manufacturers (e.g., Ford, BMW, Toyota)
+    *   Working in companies that manufacture autonomous vehicles (e.g., FGA (FPT Software Global Automotive), VinFast, LG VS DCV, Panasonic)
+    *   Automotive software research and development engineers for automobile manufacturers
+*   **Further Studies:** Graduates can pursue a Master's degree abroad, particularly in France and other European countries, supported by a Consortium of more than 40 French universities and research institutions. They can also pursue a research career or become lecturers at universities and colleges.
+
+## 5. CONTACT INFORMATION
+
+*   **About the Training Program:**
+    *   Department of Applied Engineering and Technology
+    *   Tel: (+84-24) 37 91 87 19
+    *   Email: en_dept@usth.edu.vn
+    *   Add: Room 302, 3rd floor, A21 Building, University of Science and Technology of Hanoi
+*   **About Admission:**
+    *   Department of Admission
+    *   Tel:(+84) 24 77 74 77 48 / (+84)24 77 72 77 48
+    *   Email: admission@usth.edu.vn
+    *   Website: admission.usth.edu.vn
+    *   Address: R102, A21 Building, 18 Hoang Quoc Viet, Cau Giay District, Hanoi

@@ -1,0 +1,56 @@
+URL: https://usth.edu.vn/en/dr-nguyen-xuan-truong-5066/
+Title: Dr. Nguyen Xuan Truong
+================================================================================
+**Qualifications**
+
+*   Bachelor of Electrical Engineering, Hanoi University of Science and Technology
+*   Master of Electrical Engineering, Grenoble Institute of Technology (Grenoble INP), France
+*   PhD in Electrical Engineering, Paul Sabatier University (Toulouse III), France
+
+**Teaching Interests**
+
+*   Photovoltaic Systems
+*   Conversion of Energy
+*   Electrical Circuits
+
+**Research Interests**
+
+*   Grid and Smart Grid
+*   Energy mix: Energy management system for Photovoltaic-Battery mini/ micro-grid
+*   Dynamic thermal rating solution for sustainable electrical power systems
+*   Renewable Energies
+*   Photovoltaic Systems: technical and economic aspects; forecasting of PV power generation
+*   Solar power generation monitoring
+*   Energy Efficiency in Data Center
+*   Critical infrastructure design: technical and economic aspects; energy consumption behavior in data-centers; CFD model and simulation
+*   A proper hybrid energy structure: green data center with energy mix (on-site renewable energy supply, storage and with/without grid connection) solution
+
+**Selected Publications**
+
+**International Publications**
+
+*   Nguyen, X. T., Nguyen, T. D. (2022). "Dynamic Line Rating Solution: Deployment Opportunities for the Power Transmission Grid of Vietnam". *International Journal of Energy and Power Engineering*, 11(2), 56-67. ISSN Print: 2326-957X.
+*   Nguyen, K. H., Vu, N. H. G., Nguyen, X. T. (2020). "The Status and Potential Assessment of Solar Power Energy Development in Vietnam". *International Journal of Energy and Power Engineering*, 9(5), 69-80. ISSN Print: 2326-957X.
+*   Vu, T. T. N., Teyssèdre, G., Roy, S. L., Anh, T. T., Trần, T. S., Nguyen, X. T., Nguyễn, Q. V. (2019). "The challenges and opportunities for the power transmission grid of Vietnam". *European Journal of Electrical Engineering*, 21(6), 489-497. ISSN Print: 2103-3641.
+*   Le, T. T. H., Huyen, C. T. T., Hung, B. B., Duy, P. V., Nguyen, X. T. (2018). "Business Models of a Solar Powered Charging Station for Electric Two-Wheelers in Hanoi-Vietnam". *IOSR Journal of Engineering (IOSRJEN)*, 08(7), 51-56. ISSN (e): 2250-3021.
+*   Griseri, V., Nguyen, X. T., Berquez, L. (2013). "Analysis of the Pulsed Electro-Acoustic signal treatment recorded on electron beam irradiated dielectrics". *Journal of Electrostatics*, 71(3), 422-428. ISSN 0304-3886.
+
+**National Publications**
+
+*   Nguyễn, X. T., Trịnh, T. H., Nguyễn, T. Đ. (2022). "Phân tích đánh Giá giải pháp nhiệt động đường dây DDK 220 KV". *Tạp Chí Khoa học Và Công nghệ – Đại học Đà Nẵng*, 20(3), 29-34. ISSN: 1859-1531.
+*   Dang, H. A., Nguyen, D. Q., Dinh, V. B., Delinchant, B., Wurtz, F., Nguyen, X. T. (2015). "Renewable energy supply (PV) integration with building energy management: modeling and intelligent control of electrical storage". *Journal of Science and Technology-Vietnam Academy of Science and Technology*, 53(6A), 173-187. ISSN 0866-708X.
+*   Nguyen, X. T., Nguyen, D. Q., Tran, T. (2015). "Power control of a photovoltaic system connected to a distribution grid in Vietnam". *Journal of Science and Technology-Vietnam Academy of Science and Technology*, 53(3A), 331-336. ISSN: 0866-708X.
+
+**Conferences**
+
+*   Nguyen, X. T., Nguyen, T. M. N., Trinh, D. T. (2020). "A Low-Cost Battery Monitoring System for Batteries Performance Assessment with Internet of Things". The 3rd International Conference on Smart City Innovation (ICSCI), 27 – 28 October 2020, Indonesia (online conference).
+*   Vu, T. T. N., Teyssèdre, G., Le Roy, S., Anh, T. T., Trần, T. S., Nguyen, X. T., Nguyen, Q. V. (2019). "Prospects for HVDC links in electricity network of Vietnam". 10th International Conference on Insulated Power Cables, Jicable 19 – Paris – Versailles 23-27 June, 2019.
+*   Nguyen, D. V., Delinchant, B., Dinh, B. V., Nguyen, T. X. (2019). "Irradiance forecast model for PV generation based on cloudiness web service". IOP Conf. Series: Earth and Environmental Science 307 (2019) 012008 (Scopus-indexed Conference Proceedings)
+*   Nguyen, X. T., Nguyen, V. D., Nguyen, D. Q., Nguyen, L. T., Nguyen, D. Q. (2017). "Performance comparison between tracking and fixed photovoltaic system: a case study of Hoa Lac Hi-tech Park, Hanoi". 18th International Seminar on Intelligent Technology and Its Application 2017, 28 -29 August 2017, Surabaya, Indonesia. Electronic ISBN: 978-1-5386-2708-2
+*   Nguyen, D. Q., Nguyen, X. T., Nguyen, H. T. (2017). "A Hybrid Method to Determine the Short-Circuit Location on Medium-Voltage Network: Simulation and Measurement". 18th International Seminar on Intelligent Technology and Its Application 2017, 28 -29 August 2017, Surabaya, Indonesia. E-ISBN: 978-1-5386-2708-2
+*   Nguyen, X. T., Nguyen, L. T., Nguyen, Q. H., Delinchant, B. (2016). "Grid-connected PV system design option for nearly Zero Energy Building in reference building in Hanoi". 4th IEEE International Conference on Sustainable Energy Technologies (ICSET 2016), 14-16 November 2016, Hanoi, Vietnam, pp.310- 315. E-ISBN: 978-1-5090-5200-4
+*   Nguyen, X. T., Nguyen, Q. H., Nguyen, D. Q. (2016). "Performance analysis of roof-mounted photovoltaic systems on the office building in Hanoi, 4th AUN/SEED-Net Regional Conference on Energy Engineering", 24-25 November 2016, Phnom Penh, Cambodia (JICA Project)
+*   Nguyen, X. T., Nguyen, Q. H. (2015). "Service issues: overview of electric vehicles used in Vietnam", Armand Peugeot Chair International Conference: 3rd Electromobility Challenging Issues, December 1 – 4, 2015, Singapore.
+*   Nguyen, X. T., Nguyen, D. Q., Tran, T. (2014). "Grid Synchronization for Photovoltaic generation systems, case of study: a low-voltage distribution grid in Hanoi", Proceedings of the International Conference on Green Growth and Energy for ASEAN (GGEA2014), December 15 -18, 2014, Hanoi., pp. 170 – 178, ISBN: 978-604-913-389-3
+*   Nguyen, X. T., Griseri, V., Berquez, L. (2013). "In-situ charge measurements on dielectrics during electronic irradiation by PEA", IEEE Conference International on Electrical Insulation and Dielectric Phenomena (CEIDP), pp. 226 – 269, Annual Report 2013, Shenzhen-China, October 2013. E-ISBN: 978-1-4799-2597-1
+*   Nguyen, X. T., Bouchareb, S., Griseri, V., Berquez, L. (2011). "Post-Electronic Irradiation Measurements by PEA and FLIMM Methods on Dielectric Films", IEEE Conference International on Electrical Insulation and Dielectric Phenomena (CEIDP), pp. 812 – 815, Annual Report, Cancun, Canada, November 2011.

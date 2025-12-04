@@ -1,0 +1,34 @@
+URL: https://usth.edu.vn/en/dr-nguyen-minh-huong-6257/
+Title: Dr. Nguyen Minh Huong
+================================================================================
+## Qualifications
+
+**2012-2016**
+*   **University:** University of Avignon, France
+*   **Major:** Computer Science
+*   **Degree:** PhD
+
+**2006-2011**
+*   **University:** Military Technical Academy
+*   **Major:** Electronics and Telecommunication
+*   **Degree:** Engineer
+
+## Research Interests
+
+*   Safety applications in vehicular networks including security and performance improving solutions at medium access level and routing level.
+
+## Publications
+
+1.  **A. Benslimane, H Nguyen-Minh.** “Jamming Attack Model and Detection Method for Beacons Under Multichannel Operation in Vehicular Networks.” *IEEE Transaction on Vehicular Technology, Volume 66, Issue: 7, July 2017.*
+
+2.  **Nguyen-Minh, Huong, Abderrahim Benslimane, and Der-Jiunn Deng.** “Reliable broadcasting using polling scheme based receiver for safety applications in vehicular networks.” *Vehicular Communications Journal Vol. 4 (2016), Elsevier Publisher, pp. 1-14.*
+
+3.  **H. Nguyen-Minh, A. Benslimane.** “Polling Scheme for Reliable Broadcasting in Vehicular Networks”, *IEEE ICC 2014, 9-13 June.*
+
+4.  **Nguyen-Minh, Huong, Abderrahim Benslimane, and Milena Radenkovic.** “Social delay tolerant approach for safety services in vehicular networks.” *IWCMC, 2015 International. IEEE, 2015.*
+
+5.  **Nguyen-Minh, Huong, Abderrahim Benslimane, and Abderrezak Rachedi.** “Jamming detection on 802.11p under multi-channel operation in vehicular networks.” *WiMob, 2015 IEEE 11th International Conference on. IEEE, 2015.*
+
+6.  **H. NGUYEN-MINH, H. T. TRAN, A. T. GIANG and T. T. HOANG.** “Channel Surfing to Mitigate against Jamming Attacks on Safety Applications in Vehicular Networks,” *2020 RIVF International Conference on Computing and Communication Technologies (RIVF), 2020, pp. 1-5, doi: 10.1109/RIVF48685.2020.9140788.*
+
+7.  **Huong Nguyen Minh, Anna Maria Vegni, Valeria Loscrí, and Abderrahim Benslimane.** “Connectivity Management in an Integrated Heterogeneous Social Networks Framework in Vehicular Environments.” *In Proceedings of the Conference on Information Technology for Social Good (GoodIT ’21). Association for Computing Machinery, New York, NY, USA, 25–30. https://doi.org/10.1145/3462203.3475899*

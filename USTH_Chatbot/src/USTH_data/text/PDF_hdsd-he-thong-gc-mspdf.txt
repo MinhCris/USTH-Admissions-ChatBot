@@ -1,0 +1,305 @@
+URL: https://usth.edu.vn/wp-content/uploads/2024/01/hdsd-he-thong-gc-ms.pdf
+Title: PDF_hdsd-he-thong-gc-ms.pdf
+================================================================================
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 1 
+  
+ 
+                    
+                      
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HƯỚNG DẪN SỬ DỤNG HỆ THỐNG  
+SẮC KÝ  KHỐI PHỔ GCMS ISQ -7000  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 2 
+ 1. Hướng dẫn bật, tắt máy  
+1.1 Bật máy:  
+Bước 1: kiểm tra nguồn điện.   
+ - Kiểm tra ổ cắm nguồn đã có điện.  
+ - Kiểm tra các dây ngu ồn đã được cắm vào máy GC, MS và công tắc nguồn ở chế độ OFF.  
+ - Bật CB điện, bật UPS.  
+Bước 2: kiểm tra máy GC  
+ - Kiểm tra bình khí He đã được mở.  
+ - Cột đã được lắp vào cổng SSL.  
+ - Kiểm tra liner, septum có cần phải thay.  
+Bước 3: kiểm tra máy khối phổ  
+ - Kiểm tra mức dầu trong bơm chân không nằm ở khoảng cho phép.  
+ - Dây nguồn của bơm đã được nối vào MS và công tắc trên bơm chân không ở vị trí ON.  
+- Cột đã được gắn vào Transferline.  
+ - Dùng dụng cụ vặn chặt lại ferrule ở transferline.  
+ - Kiểm tra nút xả c hân không đã được vặn chặt.  
+ - Kiểm tra cửa buồng MS đã được đóng kín.  
+Bước 4 .:Bật máy tính, màn hình, máy in.  
+Bước 5:  Bật Autosampler.  
+ - Cắm dây nguồn vào Autosampler.  
+ - Để Autosampler khởi động và tự kiểm tra.  
+Bước 6: Bật máy GC  
+ - Bật công tắc nguồn m áy GC sang ON. Để máy khởi động và tự kiểm tra (không báo lỗi).  
+ - Bật tốc độ dòng khí He qua cột là 1.2 – 1.5 mL/phút.  Đặt dòng Split, nhie5t độ cho Injector  
+ - Vào injector, chỉnh Vacumn Compensation là ON.  
+Bước 5:  Bật máy khối phổ  
+ - Bật công tắc nguồn máy khối phổ sang ON.  
+ - Kiểm tra bơm chân không ngoài chạy.  
+- Kiểm tra các đèn LED ở mặt trước máy sáng bình thường. Đèn Power  sáng xanh, đèn 
+Vacumn chớp đỏ. 
+- Sau khoảng 10 phút thì đèn vacuum sáng xanh, đèn heater nhấp nháp đỏ  
+Bước 6:  Kiểm tra trong phầ n mềm Xcalibur.  
+ - Kiểm tra trạng thái của GC, MS Autosampler trên màn hình là Ready to download . 
+ - Giá trị Foreline Pressure giảm dần.  
+ - Giá trị Turbo pump speed tăng dần đến 100%.  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 3 
+  
+Bước 7: đặt nhiệt độ cho Transferline và ion source:  
+ - Vào ISQ Dashboa rd. Instrument Control.  
+  + Transferline:  250oC. 
+  + Ion Source:   200oC.  
+  + Filament   chọn 1.  
+ Nhấn send để gửi thông số qua MS.  
+ - Kiểm tra đèn LED heater chớp tắt đỏ.  
+- Kiểm tra trong phần status của ISQ Dashboard, nhiệt độ của Transferline và ion sou rce tăng 
+dần. 
+- Khi nhiệt độ của hệ thống đạt thì đèn LED heater sáng xach.  
+- Để hệ thống chạy qua đêm trước khi thực hiện các kiểm tra và chạy mẫu.  
+1.2 Tắt máy:  
+Bước 1:  Hạ nhiệt độ khối phổ  
+ - Trong phần mềm Xcalibur, hạ nhiệt độ Transferline và ion sour ce về 50oC 
+Bước 2:  Shutdown khối phổ trong phần mềm.  
+ - Khi nhiệt độ Transferline và ion source dưới 100oC 
+ - Vào phần mềm Xcalibur > phần khối phổ ISQ.  Nhấn vào nút Shutdown.  
+ 
+ - Màn hình xuất hiện cửa sổ yêu cầu xác nhận Shutdown máy khối phổ. Nhấn Yes . 
+ (Hoặc vào ISQ Dashboard > Shutdown)  
+ - Màn hình status ISQ hiển thị Shutdown.  
+ - Các thông số nhiệt độ ion source, Transferline đang giảm.  
+ - Tốc độ bơm turbo, turbo pump speed giảm dần.  
+ - Đợi tốc độ bơm turbo về 0% và các giá  trị nhiệt độ giảm xuống d ưới 5 0oC. 
+ - Tắt công tắc nguồn MS sang vị trí OFF.  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 4 
+ - Xoay nút xả chân không khoảng 1 -2 vòng để xả chân không trong hệ thống, đợi khoảng 5 
+phút thì vặn chặt nút lại.  
+- Kiểm tra bơm chân không ngoài tắt.  
+Bước 2:  Tắt máy GC  
+- Hạ nhiệt độ của injector và các  nguồn nhiệt, khi các nguồn nhiệt xuống dưới 100oC thì OFF 
+các nguồn nhiệt này.  
+- Off dòng khí mang qua cột.  
+- Tắt công tắc nguồn GC sang vị trí OFF.  
+Bước 3: Tắt Autosampler  
+ - Rút dây nguồn Autosampler.  
+Bước 4  : Đóng bình khí Helium.  
+Bước 5: Tắt phần mềm Xcalibur, tắt máy tính  
+ - Thoát khoải phần mềm Xcalibur.  
+ - Tắt máy tính.  
+2. Cách tháo và lắp cột:  
+2.1. Gắn cột cho SSL Injector  
+B1. Mở cửa trước của 
+GC, đặt cột vào trong 
+giá giữ cột.  
+ 
+ 
+B2. Nối cột vào bộ 
+tiêm mẫu (Injector)  
+ Chú ý:  khi thao tác lắp cột  cần phải mang găng tay không bụi, tuyệt đối 
+không dùng tay trần đề lắp cột.  
+- Kiểm tra đầu nối cột của injector không bị bịt, nếu có thì tháo ốc bịt của 
+injector.  
+- Dùng khăn giấy sạch tẩm Methanol lau khoảng 100 mm cột sắc ký (tính 
+từ đầu cột lắp vào Inj ector).  
+- Luồn cột sắc ký qua nút vặn và ferulle, chú ý mặt cone của ferulle hướng 
+ra ngoài, lau lại cột bằng Methanol (Sử dụng đúng loại Ferrule cho cột)  
+ 
+ 
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 5 
+ - Dùng dụng cụ cắt cột, cắt khoảng 1 cm cột (tính từ đầu cột). Quan sát vết 
+cắt phải thẳng, gọn. (Có thể luồn cột qua một miếng septum trước khi luồn 
+qua ốc và ferrule để dễ cố định chiều dài cột khi lắp).  
+ 
+- Lắp cột vào trong Injector, đưa cột vào đúng lỗ trên cổng lắp cột của 
+injector, vặt chặt ốc bằng tay sau đó dùng cờlê vặn thêm 1/4 vòng để đảm 
+bảo ferrule đã được cố định trên cột.  
+ 
+- Dùng cờlê nới lỏng ốc và dùng tay vặn ốc, lấy cột ra ngoài. Dùng tay kéo 
+dài cột và cắt 1 cm cột tính từ đầu cột.  
+- Dùng thước đo chiều dài cột tính từ đầu ferrule cho phù hợp với yêu cầu 
+của từng module tiêm mẫu. Dùng tay rút cột về sau để đạt đúng yêu cầu về 
+độ dài.  
+   
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 6 
+ 
+ 
+- Lau lại đầu cột bằng Methanol.  
+- Gắn cột vào cổng trên injector, vặn chặt bằng tay, dùng cờlê vặn thêm 
+1/4 vòng (không vặn quá chặt)  
+- Trên màn hình điều khiển, bật khí qua cột.  
+- Nhúng đầu cột  còn lại vào trong cốc Methanol, nếu có bọt khí thì có khí 
+qua cột. Nếu không, kiểm tra bình khí đã mở, cột có bị gãy). Lấy cột ra 
+ngoài để khí qua cột khoảng 5 phút.  
+B3. Kiểm tra leak cho 
+cột: 
+ - Nối đầu cột còn lại vào trong Flow meter Connector. Vặn ch ặt ốc lại.  
+ 
+- Trên màn hình điều hiển, vào phần leak check.  
+- Màn hình Leak check hiển thị, kiểm tra các thông số như hình. Nhấn 
+Start Check để bắt đầu thực hiện Leak check.  
+- Sau khi thực hiện xong.  
++ Màn hình hiển thị No leak detected thì tắt cửa sổ leak check.  
++ Màn hình hiển bị có leak. Kiểm tra lần lượt ốc nối trên cột gắn vào 
+injector, trên Flow meter Connector, vặn chặt ốc cố định septum trên 
+injector, thay septum mới. Thực hiện lại leak test.  
+- Tháo đầu cột khỏi Flow meter Connector.  
+ 
+ 
+ 
+ 
+ 
+ 
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 7 
+ 2.2. Lắp cột vào Tranferline của khối phổ  
+2.2.1 Lắp cột vào Tranferline của khối phổ  cho hệ có VPI (Gắn và thá o cột không tắt chân 
+không)  
+ Nếu máy khối phổ đang tắt  
+ Làm theo những bước phia dưới  
+ Nếu máy khối phổ đang bật thì trước khi 
+thay hay gắn cột  1. Tắt nhiệt độ lò cột  
+2. Hạ nhiệt độ của Transferline về 40oC 
+3. Hạ nhiệt độ ion source về 175oC 
+Các bước để g ắn cột vào Transferlune khối phổ với hệ có VPI  
+B1. Rút EI ion source ra ngoài (nếu đang 
+gắn EI ion source)   
+B2. Đặt V -lock source plug vào trong 
+source plug holder   
+ 
+ 
+B3. Nhấn source exchange tool vào 
+trong V -lock source plug   
+B4. Xoay source tool để kh óa source 
+plug, lưu ý phần pin định hướng trùng 
+nhau  
+ 
+B5. Dùng khí khô để thổi source plug 
+trước khi gắn vào khối phổ   
+B6. Thực hiện các bước tương tự như 
+khi gắn EI source vào máy khối phổ để 
+mở Interlock valve ball    
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 8 
+ B7. Đưa source plug vào máy khối phổ:  
+- Chỉnh pin định hướng trên source tool 
+ở vị trí gắn source vào (rãnh bên trái)  
+ 
+B8. Đẩy tay cầm của source theo rãnh 
+trái đến khi sát hết rãnh, lúc này source 
+plug đã được gắn vào vị trí, bịt lại lỗ 
+transferline  
+NOTE: TUYỆT ĐỐI KHÔNG ĐƯỢC 
+XOAY TAY CẦM CỦA SOURCE 
+REMOVE TOOL TRONG LUC NÀY 
+VÌ SẼ LÀM HỎNG SOURCE PLUG 
+VÀ TRANFERLINE  
+ 
+B9. Luồn cột qua septum, Spring Loaded 
+Transfer Line Nut và ferrule.  
+Lưu ý: mặt to của ferrule hướng ra ngoài  
+ 
+ 
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 9 
+ B10. Cắt bỏ 1 đoạn đầu cột, dùng MeOH 
+lau sạch một đoạn đầu cột khoảng 30cm.  
+- Đút cột vào trong Transferline đến khi 
+không vào được nữa (Đầu cột chạm vào 
+source plug)  
+- Dùng tay đẩy septum đến sát phần đầu 
+Spring Loader  transfer line nut  
+- Dùng cở lê vặn nut từ từ đến khi không 
+rút cột ra được  
+- Nhả nhẹ nut, sau đó rút ngược cột 
+khoảng 1mm rồi xiết chặt lại nut  
+ 
+B11. Kéo tay cầm của source tool về sau 
+để lấy source plug ra ngoài   
+B12. Thực hiện các b ước như khi thay 
+source để tháo source tool ra ngoài   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3. Kiểm tra hệ thống  
+3.1 Kiểm tra chân không của hệ (tùy thuộc vào cấu hình bơm):  
+- Ở chế độ full scan , tốc độ dòng 1.2 mL/min : 
++ Fore line pressure:  60-80 mTorr  
++ Ion gauge pressure: khoảng 10-6 Torr 
+3.2 Kiểm tra giá trị Air Water  
+- Vào phần mềm ISQ Series Dashboard  Air & water Tune  chọn Air  Nhấn Start  
+- Peak nước lớn hơn peak Nito, mass 28  
+- Theo dõi cường độ của peak nước, mass 18 . Tốt nhất ở khoảng nhỏ hơn 108 (sau khi chạy chân 
+không 2 – 3 ngày).  
+- Nhấn stop  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.3. Kiểm tra Cal gas  
+- Vào phần mềm ISQ Series Dashboard  Air & water Tune   chọn Full  Nhấn Start  
+- Phần Cal gas level  EI 
+- Theo dõi các peak của khí chuẩn xuất hiện 69, 100, 219,…  
+- Cường độ các peak phải tương đối  
+- Nhấn stop  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 11 
+ 
+ 
+3.4  Thực hiện leak check  
+- Vào phần mềm ISQ Series Dashboard  Auto tune  Advane Autotune  
+ 
+  
+- Nhấn chọn vào phần EI Diagnostics Leak check  Nhấn Start  
+- Sau khi chạy xomg báo cáo Tun e Report xuất hiện  
+- Giá trị leak check nằm trong khoảng 2 -6%, tốt nhất nhỏ hơn 2%  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 12 
+ 
+ 
+4. Thực hiện chạy mẫu:  
+- Sau khi kiểm tra các thông số đạt. 
+- Tạo Instrument Method, Processing Method cho GC và MS.  
+- Tạo Sequence để chạy mẫu với Instrument và Processin g Method vừa tạo.  
+- Cho các vial chứa mẫu vào trong khay đựng.  
+- Nhấn Run this Sequence hoặc Run this Sample để thực hiện phân tích mẫu.  
+Lưu ý:  Sau khi nhấn chạy Sequence hay mẫu thì màn hình hiển thị cửa sổ yêu cầu chọn cấu hình 
+muốn chạy.  
+ 
+- Khi tiêm mẫ u tự động:  
+Hướng dẫn sử dụng GCMS ISQ 7000  Page 13 
+  + Vào Change Instrument, kiểm tra mục Autsampler trong Start Instrument đã được chọn.  
+ 
+ + Nhấn OK để hoàn tất và chạy mẫu.  
+- Khi tiêm mẫu bằng tay:  
++ Vào Change Instrument, bỏ bỏ chọn mục Autosampler trong Start Instrument  
+ 
+ + Nhấn OK để ho àn tất và chạy mẫu.  
+ 

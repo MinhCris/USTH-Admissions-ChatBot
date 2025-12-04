@@ -2,8 +2,8 @@ import os
 import json
 import hashlib
 from langchain.text_splitter import RecursiveCharacterTextSplitter
-
-from search_embeddings import seed_milvus
+from search_embeddings import seed_vector_store
+from langchain.schema import Document
 
 
 def generate_doc_id(text, source, chunk_number):
@@ -38,7 +38,6 @@ def chunk_text_with_splitter(text, chunk_size=512, chunk_overlap=50):
 
 def chunk_documents(input_dir, output_dir, processed_files_path, chunk_size=512, chunk_overlap=50):
     os.makedirs(output_dir, exist_ok=True)
-    # processed_files = load_processed_files(processed_files_path)
     processed_files = {}
 
     for filename in os.listdir(input_dir):
@@ -66,35 +65,46 @@ def chunk_documents(input_dir, output_dir, processed_files_path, chunk_size=512,
         chunks = chunk_text_with_splitter(
             text, chunk_size=chunk_size, chunk_overlap=chunk_overlap)
 
+        # Create documents for vector store
+        documents = []
         for i, chunk in enumerate(chunks, start=1):
             chunk_metadata = metadata.copy()
             chunk_metadata.update({
                 "chunk_number": i,
                 "doc_id": generate_doc_id(chunk, filename, i),
-                "filename": filename  # Thêm tên tệp vào metadata
+                "filename": filename
             })
 
+            doc = Document(
+                page_content=chunk,
+                metadata=chunk_metadata
+            )
+            documents.append(doc)
+
+            # Save chunk to file
             output_data = {
                 "page_content": chunk,
                 "metadata": chunk_metadata
             }
-
             output_path = os.path.join(
                 output_dir, f"{base_filename}_chunk_{i}.json")
             with open(output_path, 'w', encoding='utf-8') as f:
                 json.dump(output_data, f, ensure_ascii=False, indent=4)
-
-            store = seed_milvus('http://localhost:19530', [output_data])
-            print("Saved data to milvus: ", store)
             print(f"Saved chunk {i} to {output_path}")
+
+        # Seed documents into vector store
+        if documents:
+            vectorstore = seed_vector_store(
+                documents=documents,
+                collection_name="school_data"
+            )
+            print(f"Successfully seeded {len(documents)} documents to vector store")
 
         # Cập nhật thông tin tệp đã xử lý
         processed_files[filename] = file_hash
 
     # Lưu lại danh sách tệp đã xử lý
     save_processed_files(processed_files, processed_files_path)
-
-# Các hàm hỗ trợ cho xử lý file đã được xử lý
 
 
 def compute_file_hash(file_path):

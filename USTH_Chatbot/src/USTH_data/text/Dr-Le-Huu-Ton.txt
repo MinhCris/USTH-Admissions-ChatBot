@@ -1,0 +1,27 @@
+URL: https://usth.edu.vn/en/dr-le-huu-ton-2-8857/
+Title: Dr. Le Huu Ton
+================================================================================
+## Qualifications
+
+| Time        | University                                        | Major                  | Degree    |
+|-------------|---------------------------------------------------|------------------------|-----------|
+| 2012-2015   | Đại học Poitiers, Cộng hòa Pháp                  | Khoa học máy tính       | Tiến sĩ   |
+| 2009-2010   | National Taiwan University of Science and Technology | Công nghệ thông tin      | Thạc sỹ  |
+| 2004-2008   | VNU University of Engineering and Technology       | Điện tử viễn thông     | Cử nhân   |
+
+## Research Interests
+
+*   Digital Image Processing
+*   Computer Vision
+*   Machine Learning
+*   Neural Networks
+
+## Publications
+
+1.  **Le, H. T.**, Gbèhounou, S., Urruty, T., Lecellier, F., Fernandez, C. "Iterative Random Visual Word Selection." *Proceedings of the 5th ACM on International Conference on Multimedia Retrieval*, June 23-26, 2015, Shanghai, China.
+2.  Urruty, T., Gbèhounou, S., **Le, H. T.**, Martinet, J., Fernandez, C. "Improving retrieval framework using information gain models." *International Conference on Multimedia Retrieval (ICMR 2014)*, pp. 249, April 2014, Glasgow, Scotland.
+3.  **Le, H. T.**, Urruty, T., Gbèhounou, S., Lecellier, F., Martinet, J., Fernandez, C. "Study of CNN Based Classification for Small Specific Datasets." *Signal, Image and Video Processing* 2016, pp. 1-8. ISSN 1863-1711, doi 10.1007/s11760-016-0938-x.
+4.  **Le, H. T.**, Urruty, T., Beurton-Aimar, M., Nghiem, T. P., Tran, H. T., Verset, R., Ballere, M., Lai, H. P., Visani, M. *10th Asian Conference on Intelligent Information and Database Systems* 19-21 March 2018, Dong Hoi City, Vietnam
+5.  Giraldo, J. H., **Le, H. T.**, Bowmans, T. "Deep learning_based background subtraction: a systematic survey." *The 6th Handbook of Pattern Recognition and Computer Vision*
+6.  **LE, H. T.**, NGUYEN-NGOC, D., TRAN, H. T., GIANG, A. T., AMOUROUX, E., MUÑOZ, A.-R., TAKASU, F*. "Egg pattern mimicry in avian brood parasitism using local image descriptors and human-eyes." *Ornithological Science* Vol. 21 No. 2, 2022
+

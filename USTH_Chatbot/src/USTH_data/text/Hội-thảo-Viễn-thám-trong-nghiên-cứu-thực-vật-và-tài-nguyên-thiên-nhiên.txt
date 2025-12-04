@@ -1,0 +1,39 @@
+URL: https://usth.edu.vn/hoi-thao-vien-tham-trong-nghien-cuu-thuc-vat-va-tai-nguyen-thien-nhien-17357/
+Title: Hội thảo Viễn thám trong nghiên cứu thực vật và tài nguyên thiên nhiên
+================================================================================
+**USTH Hosts Seminar on Remote Sensing in Plant and Natural Resources Research**
+
+On July 19, 2023, the Faculty of Space and Applications (USTH) organized a seminar titled "Remote Sensing in Plant and Natural Resources Research."
+
+**Attendees:**
+
+*   **USTH:** Mr. Luc Le Calvez (Head of Research, Innovation and Technology Transfer), Assoc. Prof. Dr. Ngô Đức Thành (Co-Dean of the Faculty of Space and Applications), faculty, lecturers, and students.
+*   **External:** Numerous speakers and researchers from universities and research institutions, including:
+    *   Institute of Space Technology (STI)
+    *   Hanoi University of Mining and Geology
+    *   Hanoi National University of Education
+    *   Vietnam National University, Hanoi - University of Science
+
+**Special Guest:** Dr. Alexandre Bouvet from the Center for Space Biosphere Research (CESBIO), also representing the French Research and Development Agency in Vietnam (IRD). CESBIO is a leading research institution in France focused on terrestrial surfaces and their interactions with climate and human activities using remote sensing technology.
+
+**Key Discussions:**
+
+*   **Opening Remarks:** Assoc. Prof. Dr. Ngô Đức Thành provided a brief overview of the Faculty of Space and Applications' (SA) activities related to remote sensing.
+    *   **Education:** The SA faculty offers Space Science and Satellite Technology programs at the Bachelor's, Master's, and Doctoral levels. Remote sensing and Earth modeling are one of the three main research and teaching directions, attracting interest from students both domestically and internationally.
+    *   **Research:** The SA faculty has established the Remote Sensing and Modeling of Surface and Atmosphere group (REMOSAT). REMOSAT's goal is to develop research and applications related to remote sensing and modeling in Vietnam. One of REMOSAT's most notable projects is the International Joint Laboratory of the Research Center for Land-Atmosphere-Ocean Coupled Systems (LMI-LOTUS), representing a symbol of cooperation between leading research units in France and Vietnam.
+        *   LMI-LOTUS, initiated in 2018, aims to develop and integrate innovative approaches to study water cycles and materials in river-estuary-ocean systems, focusing on Northern Vietnam. Scientists collect Earth observation data from satellites for analysis and evaluation. The results of such projects are crucial for Vietnam, which relies on industries that use a lot of water resources, such as agriculture, fisheries, and tourism.
+
+*   **Seminar Purpose:** The seminar aimed to provide USTH researchers, lecturers, and students with an opportunity for academic exchange and professional development.
+
+*   **Presentations:** Focused on applying remote sensing technology from space to research and manage natural resources, particularly crops and forest environments. Examples included:
+    *   Using SAR radar images to monitor deforestation based on the appearance of the forest canopy on images.
+    *   Using UAV images to assess the development of mangrove ecosystems.
+    *   Using Sentinel images to estimate crop yields.
+
+*   **Conclusion:** The seminar concluded with experts and researchers in the field of remote sensing exchanging ideas, networking, and suggesting new directions and collaborations for their ongoing projects. The seminar also raised awareness of the role of remote sensing technology from space in research and natural resource management, contributing to sustainable development and environmental protection.
+
+**Presenters (Examples):**
+
+*   Dr. Alexandre Bouvet
+*   Dr. Nguyễn Viết Lương (Institute of Space Technology)
+*   Dr. Đặng Vũ Khắc (Hanoi National University of Education)

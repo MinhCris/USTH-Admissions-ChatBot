@@ -1,0 +1,118 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-20445/
+Title: Các công bố khoa học năm 2022
+================================================================================
+Các công bố khoa học năm 2022
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2022 của Khoa.
+[Book chapter] Trung Tran, Hien Thu Thi Ta,
+Binh Pham-Duc
+. 2022. Impacts of the Fourth Industrial Revolution on Human Resource Development in Vietnam. In Book
+Educational Innovation in Vietnam Opportunities and Challenges of the Fourth Industrial Revolution
+(1st ed.). Routledge.
+https://doi.org/10.4324/9781003202424
+Pham-Duc, Binh*
+, Frederic Frappart, Quan Tran-Anh, Son Tong Si, Hien Phan, Son Nguyen Quoc, Anh Pham Le, and Bach Do Viet. 2022. Monitoring Lake Volume Variation from Space Using Satellite Observations—A Case Study in Thac Mo Reservoir (Vietnam).
+Remote Sensing
+14, no. 16: 4023.
+https://doi.org/10.3390/rs14164023
+Pham-Duc, B.
+, Tran, T., Huu Hoang, D. and Bao Do, C. (2022), Global scientific literature on human resource development: a bibliometric analysis using Scopus database,
+European Journal of Training and Development
+, Vol. ahead-of-print No. ahead-of-print.
+https://doi.org/10.1108/EJTD-01-2022-0004
+[Book chapter] Tangang, F., J.X. Chung, F. Cruz, Supari, J. Santisirisomboon,
+T. Ngo-Duc
+, L. Juneng, E. Salimun, G. Narisma, J. Dado, T. Phan-Van, M.S.F. Mohd, P. Singhruck, J.L. McGregor, E. Aldrian, D. Gunawan, & A. Spaheluwakan (2022). CORDEX Southeast Asia: Providing Regional Climate Change Information for Enabling Adaptation. In: Unnikrishnan, A., Tangang, F., Durrheim, R.J. (eds) Extreme Natural Events. Springer, Singapore, 3–21.
+https://doi.org/10.1007/978-981-19-2511-5_1
+[Book chapter] Tran-Anh, Q.,
+T. Ngo-Duc*
+, E. Espagne, 2022: Statistical downscaling and probabilistic projections for climate risk analysis in Viet Nam. In: National Climate Change Impacts and Adaptation, Final Report. Final Report GEMMES Viet Nam project [E. Espagne, G. Magacho (eds.)]. Paris. Agence Française de Développement. 70pp.
+Espagne, E., Y.B. Ha, K. Houngbedji,
+T. Ngo-Duc
+, 2022: Effect of typhoons on economic activities in Vietnam: Evidence using satellite imagery. AFD Research Papers (ISSN: 2492 – 2846), no 263, 13pp.
+https://www.afd.fr/en/ressources/effect-typhoons-economic-activities-vietnam-evidence-using-satellite-imagery
+Espagne, E., Y. Ha Boi, K. Houngbedji,
+T. Ngo-Duc
+, 2022: Typhoons and urbanisation in Vietnam, Revue d’Economie du Développement, accepted.
+Kreibich, H., Van Loon, A.F., Schröter, K., ….,
+T. Ngo-Duc
+, et al., 2022: The challenge of unprecedented floods and droughts in risk management. Nature 608, 80–86.
+https://doi.org/10.1038/s41586-022-04917-5
+Tran-Anh, Q.,
+T. Ngo-Duc*
+, E. Espagne, L. Trinh-Tuan, 2022: A High-Resolution Projected Climate Dataset for Vietnam: construction and preliminary application in assessing future change.
+Journal of Water and Climate Change
+, jwc2022144,
+https://doi.org/10.2166/wcc.2022.144
+.
+Ngai, S.T., L. Juneng, F. Tangang, J.X. Chung, Supari, E. Salimun, F. Cruz,
+T. Ngo-Duc
+, T. Phan-Van, J. Santisirisomboon, D. Gunawan, 2022: Projected Mean and Extreme Precipitation Based on Bias-Corrected Simulation Outputs of CORDEX Southeast Asia.
+Weather and Climate Extremes
+, 100484.
+https://doi.org/10.1016/j.wace.2022.100484
+Phan-Van, T., P. Nguyen-Ngoc-Bich,
+T. Ngo-Duc
+, T. Vu-Minh, P. V.V. Le, L. Trinh-Tuan, T. Nguyen-Thi, H. Pham-Thanh, D. Tran-Quang, 2022: Drought over Southeast Asia and its association with large-scale drivers.
+Journal of Climate
+,
+https://doi.org/10.1175/JCLI-D-21-0770.1
+..
+Hoang-Cong, H. .,
+T. Ngo-Duc *
+, T. Nguyen-Thi, L. Trinh-Tuan, C. Jing Xiang, F. Tangang, S. Jerasorn, T. Phan-Van, 2022: A high-resolution climate experiment over part of Vietnam and the Lower Mekong Basin: performance evaluation and projection for rainfall.
+Vietnam Journal of Earth Sciences
+.
+https://doi.org/10.15625/2615-9783/16942
+Nguyen, P-L., M. Bador, L. V. Alexander, T. P. Lane,
+T. Ngo-Duc
+, 2022: More intense daily precipitation in CORDEX-SEA regional climate models than their forcing global climate models over Southeast Asia.
+International Journal of Climatology
+,
+https://doi.org/10.1002/joc.7619
+.
+Vu, D.Q., Q.V. Doan,
+T. Ngo-Duc
+, N. Dinh, D.D. Nguyen, 2022: Offshore wind resource in the context of global climate change: a case study of a tropical sea.
+Applied Energy
+, 308, 118369,
+https://doi.org/10.1016/j.apenergy.2021.118369
+.
+Herrmann, M., T. Nguyen-Duy,
+T. Ngo-Duc
+, F. Tangang, 2022: Climate change impact on sea surface winds in Southeast Asia.
+International Journal of Climatology
+, 42, 3571-3595.
+https://doi.org/10.1002/joc.7433
+Magnaye, A. M. T., Narisma, G. T., Cruz, F. T., Dado, J. M. B., Tangang, F., Juneng, L.,
+Ngo-Duc, T.
+, Phan-Van, T., Santisirisomboon, J., Singhruck, P., Gunawan, D., & Aldrian, E., 2022: Potential influence of sea surface temperature representation in climate model simulations over CORDEX-SEA domain. International Journal of Climatology, 42, 3702–2725.
+https://doi.org/10.1002/joc.7440
+Binh Pham-Duc
+, Ho Nguyen, 2022: A bibliometric analysis on the visibility of the Sentinel-1 mission in the scientific literature.
+Arabian Journal of Geosciences
+, 15 (829),
+https://doi.org/10.1007/s12517-022-10089-3
+.
+Nguyen-Xuan T.
+, Lam S.L., Giorgi F., Coppola E., Giuliani G., Gao X., Im E.-S. (2022) Evaluation of the performance of non-hydrostatic RegCM4 (RegCM4-NH) over Southeastern China. Climate Dynamics, 58:1419-1437.
+https://doi.org/10.1007/s00382-021-05969-5
+. ISSN: 09307575, 14320894.
+Hoang, T.D., Ngoc, N.B., Diep, P.N., Hoang, T., Pattle, K., Lim, W., Le, N., Nguyen, D.D., Phuong, N.T., Fuda, N., Van Bui, T., Le, G.B.T.,
+Phan, H.
+and Giang, N.C., 2022. Studying magnetic fields and dust in M17 using polarized thermal dust emission observed by SOFIA/HAWC+. The Astrophysical Journal, 929(1), p.27.
+https://doi.org/10.3847/1538-4357/ac5abf
+Truong, B., Tram, L.N., Hoang, T., Chau Giang, N., Diep, P.N., Nguyen, D., Phuong, N.T., Hoang, T.D., Bich Ngoc, N., Fuda, N. and
+Phan, H.
+, 2021. Modeling extinction and reddening effects by circumstellar dust in the Betelgeuse envelope in the presence of radiative torque disruption. The Astrophysical Journal, 936(2). P.101.
+https://doi.org/10.3847/1538-4357/ac86d9
+The QUBIC collaboration, M. Piat, G. Stankowiak, E.S. Battistelli, P. de Bernardis, G. D’Alessandro, M. De Petris, L. Grandsire, J.-Ch. Hamilton,
+T.D. Hoang
+, S. Marnieros, S. Masi, A. Mennella, …, JCAP(2022), 037, QUBIC IV: Performance of TES bolometers and readout electronics, (Work during PhD period),
+https://iopscience.iop.org/article/10.1088/1475-7516/2022/04/037
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2021

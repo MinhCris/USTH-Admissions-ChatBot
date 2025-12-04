@@ -4,17 +4,28 @@ from dotenv import load_dotenv
 import PyPDF2
 import numpy as np
 # Import the search function
-from search_embeddings import search_milvus
+from search_embeddings import search_vector_store, seed_vector_store
 from langchain_openai import OpenAIEmbeddings
-
+from langchain.schema import Document
+from langchain.text_splitter import RecursiveCharacterTextSplitter
+import uuid
+import nest_asyncio
 from chat_interface import generate_answer, generate_answer_stream
 import asyncio 
+from newspaper import Article
+import requests
+from bs4 import BeautifulSoup
+import re
+
+# Apply nest_asyncio to allow nested event loops
+nest_asyncio.apply()
+
 # === THIẾT LẬP GIAO DIỆN TRANG WEB ===
 
 
 def setup_page():
     st.set_page_config(
-        page_title="AI Assistant",
+        page_title="USTH AI Assistant",
         page_icon="💬",
         layout="wide"
     )
@@ -29,40 +40,154 @@ def initialize_app():
 # === THANH CÔNG CỤ BÊN TRÁI ===
 
 
+def extract_text_from_url(url):
+    try:
+        # Initialize Article object
+        article = Article(url)
+        article.download()
+        article.parse()
+        
+        # Get the main content
+        text = article.text
+        
+        # If no text was extracted, try using BeautifulSoup
+        if not text:
+            response = requests.get(url)
+            soup = BeautifulSoup(response.text, 'html.parser')
+            
+            # Remove script and style elements
+            for script in soup(["script", "style"]):
+                script.decompose()
+            
+            # Get text
+            text = soup.get_text()
+            
+            # Break into lines and remove leading and trailing space on each
+            lines = (line.strip() for line in text.splitlines())
+            # Break multi-headlines into a line each
+            chunks = (phrase.strip() for line in lines for phrase in line.split("  "))
+            # Drop blank lines
+            text = '\n'.join(chunk for chunk in chunks if chunk)
+        
+        return text, article.title if article.title else url
+    except Exception as e:
+        st.error(f"Error extracting text from URL: {str(e)}")
+        return None, None
+
 def setup_sidebar():
     with st.sidebar:
         st.title("⚙️ Cấu hình")
 
         st.header("📚 Nguồn dữ liệu")
         data_source = st.radio("Chọn nguồn dữ liệu:", [
-                               "Câu hỏi", "Tải lên PDF"])
-
-        return data_source
-
-# === XỬ LÝ TẢI LÊN PDF ===
-
-
-def handle_pdf_upload():
-    uploaded_file = st.file_uploader("Chọn file PDF", type="pdf")
-    if uploaded_file is not None:
-        with st.spinner("Đang xử lý file PDF..."):
-            try:
-                pdf_reader = PyPDF2.PdfReader(uploaded_file)
-                text = ""
-                for page in pdf_reader.pages:
-                    text += page.extract_text()
-                st.success("Đã tải và xử lý file PDF thành công!")
-                return text
-            except Exception as e:
-                st.error(f"Lỗi khi xử lý file PDF: {str(e)}")
-    return None
+                               "URLs", "Tải lên PDF"])
+        
+        # Initialize session state for current source if not exists
+        if "current_source" not in st.session_state:
+            st.session_state.current_source = None
+        
+        if data_source == "URLs":
+            url = st.text_input("Nhập URL website:", placeholder="https://example.com")
+            if url and st.button("Crawl dữ liệu"):
+                if st.session_state.current_source != url:
+                    with st.spinner("🔍 Đang lấy dữ liệu từ website..."):
+                        try:
+                            # Extract text from URL
+                            text, title = extract_text_from_url(url)
+                            if text:
+                                # Split text into chunks
+                                text_splitter = RecursiveCharacterTextSplitter(
+                                    chunk_size=1000,
+                                    chunk_overlap=200,
+                                    length_function=len,
+                                    separators=["\n\n", "\n", " ", ""]
+                                )
+                                chunks = text_splitter.split_text(text)
+                                
+                                # Create documents for vector database
+                                documents = []
+                                for i, chunk in enumerate(chunks):
+                                    doc = Document(
+                                        page_content=chunk,
+                                        metadata={
+                                            "source": url,
+                                            "title": title,
+                                            "description": f"Website content from: {url}",
+                                            "chunk_number": i + 1
+                                        }
+                                    )
+                                    documents.append(doc)
+                                
+                                # Insert into vector store
+                                vectorstore = seed_vector_store(
+                                    documents=documents,
+                                    db_type="chroma",  # Default to Chroma
+                                    collection_name="school_data"
+                                )
+                                
+                                st.session_state.current_source = url
+                                st.success(f"Đã crawl và xử lý website thành công! ({len(chunks)} chunks)")
+                        except Exception as e:
+                            st.error(f"Lỗi khi xử lý website: {str(e)}")
+                            st.session_state.current_source = None
+            return data_source, None
+            
+        elif data_source == "Tải lên PDF":
+            uploaded_file = st.file_uploader("Chọn file PDF", type="pdf")
+            if uploaded_file is not None:
+                # Check if this is a new file
+                if st.session_state.current_source != uploaded_file.name:
+                    with st.spinner("Đang xử lý file PDF..."):
+                        try:
+                            pdf_reader = PyPDF2.PdfReader(uploaded_file)
+                            text = ""
+                            for page in pdf_reader.pages:
+                                text += page.extract_text()
+                            
+                            # Split text into chunks
+                            text_splitter = RecursiveCharacterTextSplitter(
+                                chunk_size=1000,
+                                chunk_overlap=200,
+                                length_function=len,
+                                separators=["\n\n", "\n", " ", ""]
+                            )
+                            chunks = text_splitter.split_text(text)
+                            
+                            # Create documents for vector database
+                            documents = []
+                            for i, chunk in enumerate(chunks):
+                                doc = Document(
+                                    page_content=chunk,
+                                    metadata={
+                                        "source": uploaded_file.name,
+                                        "title": uploaded_file.name,
+                                        "description": f"PDF document: {uploaded_file.name}",
+                                        "chunk_number": i + 1
+                                    }
+                                )
+                                documents.append(doc)
+                            
+                            # Insert into vector store
+                            vectorstore = seed_vector_store(
+                                documents=documents,
+                                db_type="chroma",  # Default to Chroma
+                                collection_name="school_data"
+                            )
+                            
+                            st.session_state.current_source = uploaded_file.name
+                            st.success(f"Đã tải và xử lý file PDF thành công! ({len(chunks)} chunks)")
+                        except Exception as e:
+                            st.error(f"Lỗi khi xử lý file PDF: {str(e)}")
+                            st.session_state.current_source = None
+            return data_source, None
+        return data_source, None
 
 # === GIAO DIỆN CHAT CHÍNH ===
 
 
 def setup_chat_interface():
-    st.title("💬 AI Assistant")
-    st.caption("🚀 Trợ lý AI được hỗ trợ bởi LangChain và OpenAI GPT-4")
+    st.title("💬 USTH AI Assistant")
+    st.caption("🚀 Trợ lý AI cho sinh viên USTH")
 
     if "messages" not in st.session_state:
         st.session_state.messages = [
@@ -75,18 +200,19 @@ def setup_chat_interface():
 # === XỬ LÝ TIN NHẮN NGƯỜI DÙNG ===
 
 
-def handle_user_input(data_source):
-    if data_source == "Câu hỏi":
-        prompt = st.chat_input("Hãy hỏi tôi bất cứ điều gì!")
-        if prompt:
-            st.session_state.messages.append(
-                {"role": "human", "content": prompt})
-            st.chat_message("human").write(prompt)
+async def handle_user_input():
+    prompt = st.chat_input("Hãy hỏi tôi bất cứ điều gì!")
+    if prompt:
+        st.session_state.messages.append(
+            {"role": "human", "content": prompt})
+        st.chat_message("human").write(prompt)
 
+        # Create a placeholder for the assistant's response
+        with st.spinner("🔍 Đang tìm kiếm thông tin liên quan..."):
             # Search using the text directly
-            results = search_milvus(prompt)
-            print("PROMT: ", prompt)
-            # print("RESULTS: ", results)
+            results = search_vector_store(prompt)
+            print("PROMPT: ", prompt)
+            print("RESULTS: ", results)
 
             # Format results
             formatted_results = []
@@ -97,63 +223,29 @@ def handle_user_input(data_source):
                     "chunk_number": doc.metadata.get("chunk_number", "Unknown")
                 })
 
-            # Display results
-            response = "Kết quả tìm kiếm:\n\n"
-            for idx, result in enumerate(formatted_results, 1):
-                response += f"{idx}. Nguồn: {result['source']}\n"
-                response += f"   Đoạn số: {result['chunk_number']}\n"
-                response += f"   Nội dung: {result['content'][:200]}...\n\n"
-
-            st.session_state.messages.append(
-                    {"role": "assistant", "content": response})
-            st.chat_message("assistant").write(response)
-            ai_response = generate_answer(prompt, result)
+        # Generate AI response with a different spinner
+        with st.spinner("🤖 Đang tạo câu trả lời..."):
+            ai_response = await generate_answer(prompt, results)
             print("AI response: ", ai_response)
             st.session_state.messages.append(
                     {"role": "assistant", "content": ai_response})
             st.chat_message("assistant").write(ai_response)
-            # ai_response = generate_answer_stream(prompt)
-            # print("AI response: ", ai_response)
 
-            # # Use asyncio to gather the results from the async generator
-            # async def gather_ai_response():
-            #     responses = []
-            #     async for res in ai_response:  # Use async for to iterate over the async generator
-            #         responses.append(res)
-            #     return responses
-
-            # # Run the async function and get the results
-            # results = asyncio.run(gather_ai_response())
-
-            # for res in results:
-            #     print("Response results: ", res)
-            #     st.session_state.messages.append(
-            #         {"role": "assistant", "content": res})
-            #     st.chat_message("assistant").write(res)
-    elif data_source == "Tải lên PDF":
-        pdf_text = handle_pdf_upload()
-        if pdf_text:
-            st.session_state.messages.append(
-                {"role": "human", "content": pdf_text})
-            st.chat_message("human").write(pdf_text)
-
-            # Search using the PDF text directly
-            results = search_milvus(pdf_text)
-
-            # Display results
-            response = f"Top results: {results}"
-            st.session_state.messages.append(
-                {"role": "assistant", "content": response})
-            st.chat_message("assistant").write(response)
+    
 
 # === HÀM CHÍNH ===
 
 
 def main():
     initialize_app()
-    data_source = setup_sidebar()
+    data_source, pdf_text = setup_sidebar()
     setup_chat_interface()
-    handle_user_input(data_source)
+    
+    # Create event loop and run async function
+    loop = asyncio.new_event_loop()
+    asyncio.set_event_loop(loop)
+    loop.run_until_complete(handle_user_input())
+    loop.close()
 
 
 # Chạy ứng dụng

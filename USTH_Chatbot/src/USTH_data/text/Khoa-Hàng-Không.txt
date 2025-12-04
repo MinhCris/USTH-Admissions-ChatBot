@@ -1,0 +1,154 @@
+URL: https://usth.edu.vn/tong-quan-khoa-hang-khong-10139/
+Title: Khoa Hàng Không
+================================================================================
+## Faculty of Aerospace Engineering
+
+**Overview**
+
+The Faculty of Aerospace Engineering was established based on an intergovernmental agreement between the Republic of France and Vietnam on space and aerospace technology, signed on November 12, 2009. In the spirit of this agreement, other cooperation agreements have also been signed, specifically:
+
+*   **Cooperation Agreement:** Between the French Ministry of Education, USTH, and Airbus, signed on December 15, 2016, regarding the development of a training program in aerospace engineering for faculty and students of USTH.
+*   **Cooperation Agreement:** Between USTH, Vietnam Airlines, and VAECO, signed on December 15, 2017, to implement an aerospace engineering training program at USTH.
+*   **Agreement for Program Development:** Agreement on the development of an aerospace engineering training program in Vietnam, signed on August 15, 2018, between USTH, the Airbus Group, the consortium of French universities for the development of USTH: Consortium and the French Institute of Aerospace - Bricks, along with a cooperation agreement between USTH, Airbus, and the French Civil Aviation School, ENAC.
+
+**1. Faculty Members**
+
+The Faculty of Aerospace Engineering comprises 10 members, including 01 Vice Dean, 08 lecturers, and 01 faculty assistant.
+
+| STT | Name             | Title   | Position       |
+|-----|------------------|---------|----------------|
+| 1   | Ngo Quang Minh    | PhD     | Vice Dean      |
+| 2   | Pham Duy An      | PhD     | Lecturer       |
+| 3   | Nguyen Van Tang   | PhD     | Lecturer       |
+| 4   | Bui Van Tuan     | PhD     | Lecturer       |
+| 5   | Nguyen Xuan Bach  | PhD     | Lecturer       |
+| 6   | Bui Quang Thanh  | PhD     | Lecturer       |
+| 7   | Nguyen Duc Hung   | PhD     | Lecturer       |
+| 8   | Nguyen Le Ky Anh | Msc     | Lecturer       |
+| 9   | Tran Anh Tu      | Msc     | Lecturer       |
+| 10  | Le Thanh Hang    | Msc     | Faculty Assistant |
+
+**2. Training Objectives**
+
+*   **Specialized Training:** A specialized training program designed to equip students with the knowledge and skills to become aircraft maintenance and operations engineers.
+*   **Collaboration with Businesses:** Close cooperation with VAECO and Vietnam Airlines to provide practical opportunities and access to real-world technology in the industry.
+*   **English-Based Learning:** The program is taught in English to help students become familiar with international standards and materials in the field of aviation.
+*   **Reduced Training Time:** Students can complete the program in 3-4 years instead of the traditional 4-7 years.
+
+**3. Partners**
+
+**Foreign Partners:**
+
+*   **Airbus Group:** Partner providing funding for the Bachelor of Aerospace Engineering and Master of International Air Transport Operations Management (IATOM) programs.
+*   **Institute of Aerospace (Institut Aéronautique et Spatial – IAS):** Coordinates foreign lecturers, plans and implements the transfer of the Bachelor of Aerospace Engineering program content to Vietnamese lecturers.
+*   **French National Civil Aviation School (Ecole Nationale de l’Aviation Civile – ENAC):** Cooperation agreement for the training of the IATOM master's program for one semester at USTH.
+
+**Domestic Partners:**
+
+*   **Vietnam Airlines Corporation, Vietnam Airlines (VNA) / Vietnam Airlines Engineering Company (VAECO):** Accepts USTH students for internships, participates in the USTH bachelor admissions council; VNA staff participate in the IATOM master's training program.
+*   **Aerospace Engineering Services Joint Stock Company (AESC):** Memorandum of understanding on cooperation, accepting students for internships and other activities.
+
+**4. Bachelor's Program**
+
+*   **Job Opportunities at VAECO:** With priority given to USTH students.
+*   **VAECO's Involvement in Teaching and Internships:** Helps students gain practical experience in the aviation industry.
+*   **Practical Equipment Invested by USTH:** With a total value of approximately $1 million USD.
+*   **Technology and Knowledge Transfer:** Designed by IAS/Bricks.
+*   **Financial Support from Airbus:** To develop the program and invite lecturers.
+*   **Support from Vietnam Airlines:** Including 90 round-trip tickets Hanoi – Paris to support the program.
+
+**Two Career Paths:**
+
+*   Aircraft Maintenance Engineering
+*   Aircraft Operations Engineering
+
+**Program Highlights:**
+
+*   Taught in English
+*   Based on EASA Part-66 standards
+*   Taught by USTH faculty and aerospace experts from Vietnam, France, and other countries.
+*   Training Duration: 3-4 years
+*   Total Credits: 180-240 ECTS
+
+**B1+B2 Supplementary Training at VAECO:**
+
+After graduating with a Bachelor's degree from USTH, students pursuing a career in Aircraft Maintenance Engineering will continue to participate in a 10-month supplementary training program at VAECO to obtain the B1+B2 certification.
+
+**5. Facilities and Practical Equipment**
+
+The Faculty of Aerospace Engineering is equipped with modern practical equipment to support teaching and research in aerospace engineering. Some notable equipment includes:
+
+*   Liquid Friction Experiment System: Helps students understand flow characteristics and pressure losses in the piping system.
+*   Gas Turbine Engine Simulation (at Hoa Lac): Provides a practical environment for the operating principles of a jet engine.
+*   Airflow Experiment System: Supports research on aerodynamics and its applications in aviation.
+*   Metal Corrosion Testing Equipment: Helps students assess the impact of the environment on aviation materials.
+*   Machine Diagnostic System: Supports the detection and analysis of technical issues in engines and mechanical equipment.
+*   Practical Support Tools: Directly serve the training process for aircraft maintenance and operations engineering.
+
+This equipment helps students gain practical experience, enhance their practical skills, and prepare well for work in the aviation industry.
+
+**6. Career Opportunities After Graduation**
+
+Graduates with a Bachelor of Aerospace Engineering degree have many career opportunities in aircraft maintenance, operations, and further studies.
+
+*   **Aerospace Engineer:** Working in areas related to aircraft maintenance and repair, including:
+    *   Line & Base Maintenance
+    *   Repair & Overhaul of engines and components
+    *   Cabin & Avionics Modification
+    *   Maintenance Documentation
+    *   Reliability Analysis
+*   **Flight Operation Officer:** Working in the following fields:
+    *   Flight Planning & Operation
+    *   Airlines Management
+    *   Maintenance Management
+    *   Safety/Airworthiness Officer
+    *   Logistics Support
+*   **Master's Degree Programs:** Students can continue to pursue specialized master's programs in aviation at prestigious universities:
+    *   Master's in IATOM at ENAC
+    *   Master's at ISAE-Supaero
+
+**7. Training Programs Aligned with Recruitment Needs in Vietnam**
+
+*   **Training to International Standards (EASA Part-66):** Ensures that students have the knowledge and skills to work at airlines, maintenance centers, and aviation regulatory authorities.
+*   **Close Collaboration with Vietnam Airlines, VAECO, and Domestic Aviation Enterprises:** Provides internship, practical training, and employment opportunities after graduation.
+*   **Meeting the Demand for High-Quality Human Resources:** Helps students easily find jobs in the rapidly growing aviation industry in Vietnam.
+
+**Program Structure:**
+
+| Semester   | Operation Engineering                     | Maintenance Engineering (without B1+B2)     | Maintenance Engineering* (with B1+B2)       |
+| :--------- | :---------------------------------------- | :------------------------------------------ | :------------------------------------------- |
+| 1st semester (~30 ECTS)   | Fundamental Math, Physics and Engineering Subjects       |                                             |                                              |
+| 2nd semester (~30 ECTS)   |                                             |                                             |                                              |
+| 3rd semester (~30 ECTS)   | Fundamental Aeronautical Engineering Subjects           |                                             |                                              |
+| 4th semester (~30 ECTS)   | Operation Engineering Subjects              | Maintenance Engineering Subjects              | Maintenance Engineering Subjects              |
+| 5th semester (~30 ECTS)   |                                             |                                             |  and B1+B2 Training                        |
+| 6th semester (~30 ECTS)   |                                             |                                             |                                              |
+| 7th semester (~30 ECTS)   |                                             |                                             |                                              |
+| Graduated  |                                             |                                             |                                              |
+| 8th semester (~30 ECTS)  |                                             |                                             |                                              |
+| Total ECTS | 180                                         | 180                                         | 240                                          |
+
+**8. Achievements & Future Directions**
+
+**Achievements**
+
+*   **Alumni:**
+    *   20 students working at VAECO.
+    *   5 students working at Vietnam Airlines.
+    *   5 students working at Bamboo Airways.
+    *   2 students working at Vietjet.
+    *   11 students completed a Master's program at ENAC, including 1 who became a lecturer at USTH.
+    *   1 student graduated with a Master's degree from ISAE-Supaero.
+*   **Outstanding Students:**
+    *   Dao Hoai Nam (2000) – Maintenance Engineer at VAECO.
+    *   Tang The Thinh (2000) – Airworthiness Engineer at Ascendance Flight Technologies, France.
+    *   Nguyen Duc Hoang (2001) – Avionics Engineer at Bamboo Airways, received a scholarship to study for a Master's in IATOM at ENAC (09/2024).
+    *   Ha Ngoc Duc (2002) – Honored in the "Top Outstanding Graduates of Hanoi," currently working at Vietnam Airlines.
+    *   Nguyen Phuc Minh Khue (2003) – Received an Eiffel scholarship to study for a Master's in IATOM at ENAC (09/2024).
+    *   Dao Dinh Thien (2001) – Received a GIFAS scholarship, interned at ISAE-Supméca, France (02/2025).
+
+**Future Directions**
+
+*   Developing the FAA-147 training pathway for Vietnamese students interested in aircraft maintenance engineering in the United States, with the potential for funding from Boeing Vietnam.
+*   Collaborating with partners such as ENAC, Vietnam Airlines, etc., to improve the quality of the Aircraft Operations Engineering program, ensuring it meets domestic and international human resource needs.
+*   Establish a Master's program in Aerospace Engineering at USTH to strengthen research and development capacity in the field of aviation.

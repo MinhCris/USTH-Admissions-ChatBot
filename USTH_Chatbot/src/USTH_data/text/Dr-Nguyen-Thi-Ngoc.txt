@@ -1,0 +1,35 @@
+URL: https://usth.edu.vn/en/dr-nguyen-thi-ngoc-4912/
+Title: Dr. Nguyen Thi Ngoc
+================================================================================
+**Qualifications**
+
+*   **2009:** Bachelor of Engineering in Physics and Technology, University of Engineering and Technology, Vietnam National University, Vietnam.
+*   **2012:** Master of Science in Nano Materials and Devices, University of Engineering and Technology, Vietnam National University, Vietnam.
+*   **2019:** Doctorate in Electronics and Optoelectronics, Nano- and Microtechnologies, Characterizations and Modelling of Magneto-Electric Micro-Sensors, Paris Sud University, France
+
+**Teaching Interests**
+
+*   Electromagnetism
+*   Integrated Computing
+*   General Physics
+*   Fundamentals of Materials
+*   Magnetic Properties of Materials
+
+**Research Interests**
+
+*   Magnetic materials, electrical materials, and miniaturization technologies for micro-nano component fabrication towards magnetic field sensing applications, including:
+    *   Magnetostrictive thin films
+    *   Magnetic thin films for Spintronics
+    *   Multiferroics structures of Magnetostriction/piezoelectric and sensor applications
+    *   Multiferroics structures of Magnetoresistance/piezoelectric and novel MERAM memory applications
+    *   Micro-Nano devices
+
+**Selected Publications**
+
+*   Vu Nguyen Thuc, Ho Anh Tam, Do Thi Huong Giang, Nguyen Huu Duc, Nguyen Thi Ngoc, Vu Thi Ngoc Khanh, Le Van Lich, and Van-Hai Dinh, "Hierarchical geometric designs for Fe-based amorphous materials with tunable soft magnetic properties," *Journal of Alloys and Compounds*, (2021).
+*   N. T. Ngoc, G. Agnus, S. Matzen, T. Maroutian, D. T. Huong Giang, and P. Lecoeur, "Cantilever magnetoelectric PZT/Tb-Fe-Co resonators for magnetic sensing applications," *APL Materials* 9, 041103 (2021).
+*   Do Thi Huong Giang, Ho Anh Tam, Vu Thi Ngoc Khanh, Nguyen Trong Vinh, Phung Anh Tuan, Nguyen Van Tuan, Nguyen Thi Ngoc, and Nguyen Huu Duc, "Magnetoelectric Vortex Magnetic Field Sensors Based on the Metglas/PZT Laminates," *Sensors* (2020).
+*   N. H. Duc, B. D. Tu, N. T. Ngoc, and D. T. Huong Giang, "Metglas/PZT-magnetoelectric 2-D geomagnetic device for computing precise angular position," *IEEE Transactions on Magnetics* (2013).
+*   D T Huong Giang, P A Duc, N T Ngoc, N T Hien, and N H Duc, "Enhancement of the magnetic flux in Metglas/PZT-magnetoelectric integrated 2D geomagnetic device," *Journal of Magnetics*, The Korean Magnetics Society/Korea (2012).
+*   D.T. Huong Giang, P.A. Duc, N.T. Ngoc, N.T. Hien, and N.H. Duc, "Spatial angular positioning device with three-dimensional magnetoelectric sensors," *Review of Scientific Instrument*, AIP Publishing/America, (2012).
+*   D.T. Huong Giang, P.A. Duc, N.T. Ngoc, and N.H. Duc, "Geomagnetic sensors based on Metglas/PZT laminates," *Sensor and Actuator A: Physics*, Elsevier, B.V/Netherlands, 2012.

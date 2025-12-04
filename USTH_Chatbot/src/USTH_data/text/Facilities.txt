@@ -1,0 +1,34 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-information-and-communication-technology-ict/research-ict/facilities-ict/
+Title: Facilities
+================================================================================
+## ICTLab High Performance Computing Cluster
+
+**Facilities:**
+
+*   **Description:** A small-scale, GPU-based High Performance Computing (HPC) cluster.
+*   **Total Nodes:** 9
+
+**Hardware Specifications:**
+
+*   **Computing Nodes:**
+    *   **CPUs:** Single/Dual socket Intel Xeon CPUs (6-core configuration)
+    *   **RAM:** Minimum 24GB
+    *   **Storage:** 1TB (HDD or SSD)
+    *   **GPUs:**
+        *   GTX 690 (2 x 1536 cores)
+        *   GTX Titan Black (2880 cores)
+        *   Tesla K40c (2880 cores)
+        *   Tesla K80 (2 x 2496 cores)
+    *   **GPU Memory:** 4GB - 12GB per card
+    *   **Interconnect:**
+        *   1 Gbps Ethernet
+        *   FDR 56 Gbps Infiniband
+    *   **Shared Storage:** 15TB RAID storage (shared among all nodes)
+
+**Applications:**
+
+*   Currently used for research in various areas, including:
+    *   Deep learning
+    *   Computer vision
+    *   Speech synthesis
+    *   Speech recognition

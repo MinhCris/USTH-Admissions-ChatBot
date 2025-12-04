@@ -5,6 +5,7 @@ from database import delete_embedding, collection
 from chat_interface import generate_answer_stream
 import uvicorn
 import json
+from vector_store import get_vector_store
 
 app = FastAPI()
 
@@ -34,10 +35,15 @@ async def upload_document(file: UploadFile = File(...)):
 
 @app.get("/list_documents")
 def list_documents():
-    # Lấy tất cả document_id từ Milvus
-    all_entities = collection.query(expr="id != ''", output_fields=["id"])
-    documents = [entity["id"] for entity in all_entities]
-    return {"documents": documents}
+    # Get vector store instance
+    vectorstore = get_vector_store(
+        db_type="chroma",  # Default to Chroma
+        collection_name="school_data"
+    )
+    
+    # Get all documents from the vector store
+    documents = vectorstore.get()
+    return {"documents": [doc.metadata.get("source", "") for doc in documents]}
 
 
 @app.delete("/delete_document/{doc_id}")

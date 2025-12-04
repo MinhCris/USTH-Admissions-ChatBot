@@ -1,0 +1,41 @@
+URL: https://usth.edu.vn/en/dr-phan-anh-tuan-5049/
+Title: Dr. Phan Anh Tuan
+================================================================================
+## Qualifications and Research Summary
+
+**Education:**
+
+*   Bachelor's Degree, Hanoi University of Science and Technology
+*   PhD, Université de Haute Alsace
+
+**Teaching Interests:**
+
+*   Practical Basic Programming
+*   Signal Processing
+*   Control Engineering
+*   Power Electronics
+
+**Research Interests:**
+
+*   Efficient energy management of microgrids with photovoltaic (PV) distributed generation integration
+*   Smart microgrids with renewable energy integration. This is a key research area due to its importance in utilizing renewable energy sources for developing dynamic, low-carbon power systems. The rapid expansion of distributed renewable resources, particularly solar power, in both Vietnam and globally, poses significant challenges for grid utilities in effectively integrating these resources. Research in this area is essential to providing optimal solutions for reliable operation, efficient energy management, and CO2 reduction.
+*   Power Quality Estimation
+
+**Selected Publications:**
+
+**International Publications:**
+
+*   Phan, A. T., Wira, P., & Hermann, G. (2017). A dedicated state space for power system modeling and frequency and unbalance estimation. *Evolving Systems*.
+*   VU, T. T. H., DELINCHANT, B., PHAN, A. T., BUI, V. C., & NGUYEN, D. Q. (2022). A Practical Approach to Launch the Low-Cost Monitoring Platforms for Nearly Net-Zero Energy Buildings in Vietnam. *Energies, 15*(13), 4924. [https://doi.org/10.3390/en15134924](https://doi.org/10.3390/en15134924)
+
+**National Publications:**
+
+*   Phan Anh Tuấn, Vũ Thị Tuyết Hồng, Nguyễn Đình Quang, Nguyễn Thị Diệu Linh. Mô hình trạng thái mới của hệ thống điện ba pha: Ứng dụng trong ước lượng thành phần thứ tự thuận và thành phần thứ tự nghịch (New state model of three-phase power system: Application in estimating positive and negative sequence components). *Tạp chí Khoa học và Công nghệ (Journal of Science and Technology)*, số 50 (Issue 50), 2019.
+
+**Conferences:**
+
+*   Anh Tuan Phan, Gilles Hermann, and Patrice Wira. A new state-space for unbalanced three-phase systems: Application to fundamental frequency tracking with kalman filtering. In 18th IEEE Mediterranean Electrotechnical Conference (MELECON 2016), Limassol Cyprus, 2016.
+*   Anh Tuan Phan, Duc Du Ho, Gilles Hermann, and Patrice Wira. A new state-space model for three-phase systems for kalman filtering with application to power quality estimation. In 11th International Conference of Computational Methods in Sciences and Engineering (ICCMSE 2015), Athens-Greece, 2015.
+*   Anh Tuan Phan, Gilles Hermann, and Patrice Wira. Kalman filtering with a new state-space model for three-phase systems: Application to the identification of symmetrical components. In IEEE Conference on Evolving and Adaptive Intelligent Systems (EAIS 2015), Douai-France, pages 216–221, 2015.
+*   Anh Tuan Phan, Gilles Hermann, and Patrice Wira. “Online Frequency Estimation in Power Systems: A Comparative Study of Adaptive Methods”. In: 40th Annual Conference of the IEEE Industrial Electronics Society (IECON 2014), Dallas, TX – USA, pages 4352–4357, 2014.
+*   Le Anh Tuan, Phan Anh Tuan, Nguyen Viet Truong, Nguyen Phung Quang: Modeling of directly generated linear motions and a proposal control structure. Vietnam International Conference and Exhibition on Control and Automation, VCCA-2011, Hanoi-Vietnam, 2011.

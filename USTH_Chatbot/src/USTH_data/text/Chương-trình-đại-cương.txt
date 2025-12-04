@@ -1,0 +1,56 @@
+URL: https://usth.edu.vn/chuong-trinh-dai-cuong-152/
+Title: Chương trình đại cương
+================================================================================
+## USTH Foundation Program
+
+The USTH Foundation Program provides students with foundational scientific knowledge and essential skills to thrive in any university model. This is achieved through the implementation of an advanced curriculum.
+
+With the comprehensive knowledge gained in the Foundation Year, students will be well-prepared to pursue any major offered at the university in subsequent years.
+
+The Foundation Training Faculty is responsible for organizing 50 credits of basic science courses out of the total 60 credits in the Foundation Year for all students across all majors at the university.
+
+### COURSE INFORMATION
+
+**Common Courses:**
+
+Required for all students across all majors.
+
+| Module | Course                               | Credits |
+| -------- | ------------------------------------ | ------- |
+| Informatics | Fundamentals of Programming          | 4       |
+|           | Basic Informatics                   | 3       |
+| Mathematics | Linear Algebra                       | 4       |
+|           | Calculus I                           | 4       |
+| Physics     | General Physics I                    | 4       |
+|           | General Physics II                   | 4       |
+| Biology     | Cell Biology                         | 4       |
+|           | Genetics                             | 3       |
+| Chemistry   | General Chemistry I                  | 4       |
+|           | General Chemistry II                 | 4       |
+| **TOTAL** |                                      | **38**   |
+
+**Major-Specific Science Courses:**
+
+Students take 12 credits corresponding to their registered major.
+
+| Module | Course                               | Credits |
+| -------- | ------------------------------------ | ------- |
+| Informatics | Introduction to Algorithms           | 3       |
+|           | Computer Architecture              | 3       |
+| Mathematics | Calculus II                          | 3       |
+|           | Discrete Mathematics               | 3       |
+| Physics     | Electromagnetic Field             | 4       |
+|           | Physics Laboratory                   | 2       |
+| Biology     | Biochemistry                         | 3       |
+|           | General Microbiology                 | 3       |
+| Chemistry   | Organic Chemistry                    | 4       |
+|           | Chemistry Laboratory                   | 2       |
+
+**Click [here](link to full program) to view the complete curriculum for each major.** (Note: This link will need to be updated with the actual link)
+
+### SUPPORT
+
+Students can quickly access support tools through the following links:
+
+*   **Timetable:** [https://usth.edu.vn/en/timetable-of-foundation-year-5951/](https://usth.edu.vn/en/timetable-of-foundation-year-5951/)
+*   **Moodle Learning Management System:** [https://moodle.usth.edu.vn/course/index.php?categoryid=30](https://moodle.usth.edu.vn/course/index.php?categoryid=30)

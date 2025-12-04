@@ -1,0 +1,54 @@
+URL: https://usth.edu.vn/hplc-system-16553/
+Title: HPLC system
+================================================================================
+HPLC system
+Model: Vanquish Core
+Nhà sản xuất: Thermo scientific
+Năm sản xuất: 2021
+Chức năng
+– Dùng để phân tích định tính hoặc định lượng các chất hữu cơ có độ phân cực từ thấp tới trung bình.
+– Phát triển các phương pháp phân tích theo nhu cầu. Sử dụng các cột sắc ký pha đảo C18, có kích thước hạt nhồi từ 1,7 – 5.0µm của các hãng Thermo, Waters. Áp suất tối đa của thiết bị có thể chịu được lên tới 700bar
+– Sử dụng đầu dò DAD/FLD cho các ứng dụng khác nhau
+Ứng dụng
+– Phân tích định lượng hàm lượng các hoạt chất trong các sản phẩm dược
+– Phân tích định lượng một số các hợp chất hữu cơ truyền thống như PAHs, thuốc bảo vệ thực vật trong các mẫu có hàm lượng vết tới trung bình
+Thông số kỹ thuật
+Bơm:
+– Bơm 4 kênh dung môi
+– Tốc độ dòng: 0.001-10 mL/phút, với bước tăng 1L/phút
+– Áp suất tối đa 700 bar
+– Độ chính xác tốc độ dòng 0.1%
+– Độ lặp lại tốc độ dòng: < 0.05% RSD hay SD < 0.01 min
+– Độ lặp lại tỷ lệ trộn: < 0.15% SD
+– Bộ phận khử khí dung môi: tích hợp trong bơm, 4 kênh
+Bơm mẫu tự động
+– Thang thể tích tiêm: mặc định 0.01 đến 100 L, bước tăng tối thiểu 0.01 L
+– Độ chính xác thể tích tiêm: thông thường 0.5% tại 50 L và 1% tại 10 L
+– Độ lặp lại: < 0.25%RSD ở thể tích 3L, 0.5 % ở thể tích 1 L
+– Nhiễm chéo (UV): <0.002% với caffeine (điển hình: <0.0004%)
+– Khoảng áp suất: 20-700 bar
+– Khả năng chứa mẫu: 4 khay mẫu (24x12mm OD vial mỗi khay)
+– Điều khiển khay mẫu 4-40oC
+Buồng điều nhiệt cột:
+– Khả năng chứa cột: 2 cột chiều dài tối đa 300mm và tiền cột hoặc cột bảo vệ đường kính trong tối đa 10mm
+– Khoảng nhiệt độ: 5-85 oC, bước tăng 0.1 oC
+– Khoảng áp suất: 20-700 bả
+Đầu dò chuỗi diode quang DAD:
+– Nguồn sáng: sử dụng đèn Deuterium
+– Thang bước sóng 190-680nm, số diode của detector 1024
+– Khe phổ với độ phân giải Pixel 0.5nm
+– Lựa chọn các khe phổ: 1nm, 2nm, 4nm, 8nm
+Đầu dò huỳnh quang với bộ nhân tạo quang khép (Dual-PMT)
+– Nguồn sáng sử dụng đèn Xenon
+– Thang bước sóng kích thích: 200-880nm
+– Thang bước sóng phát xạ: 265-900nm
+– Độ rộng vạch phổ: 20nm
+– Bộ lọc phát xạ cố định tại 280nm
+– Buồng đo được ổn nhiệt từ môi trường +15°C đến 50°C
+Thông tin liên hệ
+Phòng Quản trị thiết bị
+Tel: (+84-24) 37 91 8510
+Email: emd@usth.edu.vn
+Địa chỉ: Phòng 718, tầng 7, tòa A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0

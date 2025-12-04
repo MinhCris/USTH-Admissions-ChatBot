@@ -1,0 +1,17 @@
+URL: https://usth.edu.vn/en/msc-tran-anh-tu-6513/
+Title: Mr. Tran Anh Tu
+================================================================================
+**Education**
+
+*   **2017:** Engineer in Mechatronics Engineering, Hanoi University of Science and Technology, Vietnam.
+*   **2021:** Master in Satellite Technology, University of Science and Technology of Hanoi, Vietnam.
+
+**Research Interests**
+
+*   Satellite Attitude and Orbit Control System
+*   Space Surveillance and Tracking System
+*   Aerospace Structure & Materials, Fracture Mechanics
+
+**Publications**
+
+*   Tran, T. A., Nguyen Van, T., & Le Xuan, H. (2022). Developing a network time server for LEO optical tracking. *Bulletin of Electrical Engineering and Informatics*, *11*(3). DOI: https://doi.org/10.11591/eei.v11i3.3636

@@ -1,0 +1,32 @@
+URL: https://usth.edu.vn/en/dr-nguyen-quoc-son-5039/
+Title: Dr. Nguyen Quoc Son
+================================================================================
+**Qualifications**
+
+*   2008 – 2012: Bachelor of Science in Environmental Science, Hanoi University of Science, Vietnam National University
+*   2012 – 2014: Master of Science in Water-Environment-Oceanography, University of Science and Technology of Hanoi
+*   2016 – 2019: Ph.D. Program, University of Montpellier, France
+
+**Teaching Interests**
+
+*   **Bachelor Program:**
+    *   Hydrology
+*   **Master Program:**
+    *   Hydrology & Hydrogeology
+    *   Hydrological Modeling
+
+**Research Interests**
+
+*   Applying modeling in flood simulation and forecasting
+
+**Publications**
+
+*   **2021**
+    *   Le Phuong Thu, Bui Huyen Thuong, Le Duy Ngoc, Nguyen Thi Hue, Pham Le Anh, Nguyen Hong Nam, Nguyen Quoc Son, Nguyen Thu Phuong, Bich Trinh Ngọc, Duong Thi Thuy, Herrmann M., Ouillon S., Le Thi Phuong Quynh, 2021. Preparation and characterization of biochar derived from agricultural by-products for dyes removal, *Adsorption Science and Technology*, vol. 2021, Article ID 9161904, 14 pages. [https://doi.org/10.1155/2021/9161904](https://doi.org/10.1155/2021/9161904)
+    *   Le Phuong Thu, Le Duy Ngoc, Nguyen Thi Hue, Bui Huyen Thuong, Pham Le Anh, Nguyen Luong Lam, Nguyen Quoc Son, Nguyen Thu Phuong, Dang Thu Hien, Duong Thi Thuy, Herrmann M., Ouillon S., Le Thi Phuong Quynh, Vo Dieu Linh, Mai Huong, Dinh Thi Mai Thanh, 2021. On the degradation of glyphosate by photocatalysis using TiO2/biochar composite obtained from the pyrolysis of rice husk, *Water*, 13, 3326. [https://doi.org/10.3390/w13233326](https://doi.org/10.3390/w13233326)
+*   **2019**
+    *   Son Nguyen & Christophe Bouvier, 2019. Flood modelling using the distributed event- based SCS-LR model in the Mediterranean Real Collobrier catchment, *Hydrological Sciences Journal*. [https://doi.org/10.1080/02626667.2019.1639715](https://doi.org/10.1080/02626667.2019.1639715)
+*   **2018**
+    *   Son Nguyen & Christophe Bouvier, 2018. A distributed parsimonious event-based model for Mediterranean floods: efficiency of the model and the variabilities of the parameters in Real Collobrier catchments. Poster at 16th Plinius conference, October 9th- 11th 2018, Montpellier, France.
+*   **2015**
+    *   Bouvier, Christophe; Brunet, Pascal; Le Bourgeois, Olivier; Nguyen, Son; Borrell, Valérie; Ayral, Pierre-Alain; Didon-Lescot, Jean-François; Domergue, Jean-Marc; Grard, Nadine, 2015. Hydrological processes generating flash floods at hillslope scale in a small mountainous Mediterranean catchment. European Geophysical Union (EGU) Conference, April 13th- 17th 2015, Vienna, Austria. EGU 2015 10936.

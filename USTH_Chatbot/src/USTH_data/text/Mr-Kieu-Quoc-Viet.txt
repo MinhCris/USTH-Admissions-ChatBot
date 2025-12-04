@@ -1,0 +1,21 @@
+URL: https://usth.edu.vn/en/mr-kieu-quoc-viet-6243/
+Title: Mr. Kieu Quoc Viet
+================================================================================
+**Qualifications**
+
+*   **Time:** 2015
+    *   **University:** University of Science and Technology of Hanoi
+    *   **Major:** Information and communication technology
+    *   **Degree:** Bachelor
+*   **Time:** 2018
+    *   **University:** University of Science and Technology of Hanoi
+    *   **Major:** Data mining
+    *   **Degree:** Master
+
+**Research Interests**
+
+*   Artificial intelligence, machine learning, deep learning in natural image processing, medical image processing, and computer vision. (Trí tuệ nhân tạo, học máy, học sâu trong xử lý ảnh tự nhiên, xử lý ảnh y tế và thị giác máy tính)
+
+**Publications**
+
+*   Giang Son Tran, Kieu Quoc Viet, Thi Phuong Nghiem, “Convolutional Neural Network for Classification of Skin Cancer Images”, in the book series “Machine Learning and Deep Learning Techniques for Medical Science”, CRC Press | Taylor & Francis Group, USA, 2022.

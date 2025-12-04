@@ -1,0 +1,19 @@
+URL: https://usth.edu.vn/khoa-trung-tam/khoa-vu-tru-va-ung-dung/nghien-cuu-khoa-vu-tru-va-ung-dung/cong-bo-khoa-hoc-khoa-vu-tru-va-ung-dung/cong-bo-khoa-hoc-noi-bat-khoa-hoc-vu-tru/
+Title: Công bố khoa học nổi bật (KHVT)
+================================================================================
+**Notable Scientific Publications:**
+
+*   **Ranking CORDEX-SEA multi-experiment performance: guiding optimal physical scheme selections for RegCM modeling over Southeast Asia**
+    *   Southeast Asia, home to approximately 8.6% of the world's population, is frequently exposed to extreme climate and weather events. To enable detailed [more details]
+
+*   **Comparison of Sentinel-1 and ALOS-2 SAR satellite imagery in monitoring surface water resource variations in reservoirs**
+    *   This study focuses on assessing the effectiveness of C-band (5.405 GHz) radar sensors on Sentinel-1 satellites and L-band (1.2 [more details]
+
+*   **Identifying and analyzing the trend of compound meteorological hazards along the Vietnamese coastline**
+    *   The concept of compound hazards refers to the simultaneous or sequential occurrence of multiple individual hazards in a specific area. [more details]
+
+*   **Comparison of the effectiveness of remote sensing satellite imagery sources in monitoring small lake variations: A case study of Dai Lai Lake, Vinh Phuc**
+    *   This study compares the capabilities of radar (Sentinel-1) and optical (Sentinel-2 and PlanetScope (PS)) satellite imagery in monitoring variations [more details]
+
+*   **Characteristics of the influence of temperature and humidity on extreme heat stress phenomena under the impact of global warming and urban development in the Yangtze and Yellow River plains of China**
+    *   Article Title: Characteristics of the influence of temperature and humidity on extreme heat stress phenomena under the impact of global warming and [more details]

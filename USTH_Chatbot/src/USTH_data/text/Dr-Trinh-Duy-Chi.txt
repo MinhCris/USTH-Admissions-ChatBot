@@ -1,0 +1,27 @@
+URL: https://usth.edu.vn/en/dr-trinh-duy-chi-8806/
+Title: Dr. Trinh Duy Chi
+================================================================================
+**Qualifications**
+
+*   **2011:** Bachelor of Biotechnology, Hanoi University of Agriculture
+*   **2014:** Master of Biotechnology, University of Science and Technology of Hanoi
+*   **2019:** Ph.D. in Plant Development, University of Montpellier, France
+*   **2019 - 2023:** Post-doctoral Researcher, Laboratoire Reproduction et DÉveloppement des Plantes, ENS Lyon, France
+*   **2023 - Present:** Lecturer, Department of Life Science, University of Science and Technology of Hanoi, Vietnam
+
+**Research Interests**
+
+*   Genetic control of plant development in normal conditions and in response to abiotic stresses
+*   Mechanisms of organogenesis and morphogenesis
+
+**Selected Publications**
+
+*   Chu, T. T. H., Hoang, T. G., Trinh, D. C., Bureau, C., Meynard, D., Vernet, A., Ingouff, M., Do, N. V., Périn, C., Guiderdoni, E., Gantet, P., Maurel, C., & Luu, D. T. (2018). Sub-cellular markers highlight intracellular dynamics of membrane proteins in response to abiotic treatments in rice. *Rice*, *11*(1). https://doi.org/10.1186/s12284-018-0209-2
+*   Trinh, C. D., Laplaze, L., & Guyomarc’h, S. (2018). Lateral Root Formation: Building a Meristem de novo. In *Annual Plant Reviews online* (Vol. 1, pp. 1–44). John Wiley & Sons, Ltd. https://doi.org/10.1002/9781119312994.apr0650
+*   Trinh, D.-C., Lavenus, J., Goh, T., Boutté, Y., Drogue, Q., Vaissayre, V., Tellier, F., Lucas, M., Voß, U., Gantet, P., Faure, J.-D., Dussert, S., Fukaki, H., Bennett, M. J., Laplaze, L., & Guyomarc’h, S. (2019). PUCHI regulates very long chain fatty acid biosynthesis during lateral root and callus formation. *Proceedings of the National Academy of Sciences*, *201906300*. https://doi.org/10.1073/pnas.1906300116
+*   Trinh, D. C., Alonso-Serra, J., Asaoka, M., Colin, L., Cortes, M., Malivert, A., Takatani, S., Zhao, F., Traas, J., Trehin, C., & Hamant, O. (2021). How Mechanical Forces Shape Plant Organs. *Current Biology* (Vol. 31, Issue 3, pp. R143–R159). https://doi.org/10.1016/j.cub.2020.12.001
+*   Bellande, K., Trinh, D. C., Gonzalez, A. A., Dubois, E., Petitot, A. S., Lucas, M., Champion, A., Gantet, P., Laplaze, L., & Guyomarc’H, S. (2022). PUCHI represses early meristem formation in developing lateral roots of Arabidopsis thaliana. *Journal of Experimental Botany*, *73*(11), 3496–3510. https://doi.org/10.1093/jxb/erac079
+*   Trinh, D.-C., Martin, M., Bald, L., Maizel, A., Trehin, C., & Hamant, O. (2023). Increased gene expression variability hinders the formation of regional mechanical conflicts leading to reduced organ shape robustness. *Proceedings of the National Academy of Sciences*, *120*(30), 2017. https://doi.org/10.1073/pnas.2302441120
+*   Trinh, D.-C., Lionnet, C., Trehin, C., & Hamant, O. (2024). Sepal shape variability is robust to cell size heterogeneity in Arabidopsis. *Biology Letters*, *20*(5). https://doi.org/10.1098/rsbl.2024.0099
+*   Trinh, D.-C., Melogno, I., Martin, M., Trehin, C., Smith, R. S., & Hamant, O. (2024). Arabidopsis floral buds are locked through stress-induced sepal tip curving. *Nature Plants*. https://doi.org/10.1038/s41477-024-01760-6
+*   Xu, S., He, X., Trinh, D.-C., Zhang, X., Wu, X., Qiu, D., Zhou, M., Xiang, D., Roeder, A. H. K., Hamant, O., & Hong, L. (2024). A 3-component module maintains sepal flatness in Arabidopsis. *Current Biology*. (in press)

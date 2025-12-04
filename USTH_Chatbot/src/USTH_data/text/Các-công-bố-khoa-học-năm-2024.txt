@@ -1,0 +1,99 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2024-20452/
+Title: Các công bố khoa học năm 2024
+================================================================================
+Các công bố khoa học năm 2024
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2024 của Khoa.
+Cassandra Normandin, Frédéric Frappart, Luc Bourrel, Fabien Blarel, Sylvain Biancamaria, Léonie Galenon, Emilie Bernard, Ludovic Coulon, Bertrand Lubac, Vincent Marieu, Vincent Vantrepotte,
+Binh Pham-Duc
+, Huy Toan Do, Catherine Prigent, Filipe Aires, Dai Yamazaki, Yadu Pokhrel, Jean-Pierre Wigneron, 2024: Sharp decline in surface water resources for agriculture and fisheries in the Lower Mekong Basin (LMB) over 2000-2020.
+Science of the Total Environment
+,
+https://doi.org/10.1016/j.scitotenv.2024.175259
+Chitra Nagarajan, Janani Vivekananda,
+Binh Pham-Duc
+, Florence Sylvestre, Benjamin Pohl, Hector Morales-Muñoz, 2024. How climate-related security risks affect prospects for stability in Lake Chad.
+PLOS Climate, https://doi.org/10.1371/journal.pclm.0000314
+Ngo-Duc, T.
+*, T. Nguyen-Duy, Q. Desmet, L. Trinh-Tuan, L. Ramu, F. Cruz, J.M. Dado, J.X. Chung, T. Phan-Van, H. Pham-Thanh, K. Truong-Ba, F.T. Tangang, L. Juneng, J. Santisirisomboon, R. Srisawadwong, D. Permana, U.A. Linarka, D. Gunawan, 2024: Performance Ranking of Multiple CORDEX-SEA Sensitivity Experiments: Towards an Optimum Choice of Physical Schemes for RegCM over Southeast Asia.
+Climate Dynamics
+,
+https://doi.org/10.1007/s00382-024-07353-5
+Tran-Anh, Q.,
+T. Ngo-Duc*
+, 2024: Probabilistic projections of temperature and rainfall for climate risk assessment in Vietnam.
+Journal of Water and Climate Change
+, 15 (5): 2015–2032,
+https://doi.org/10.2166/wcc.2024.461
+Binh Pham-Duc
+, Ho Nguyen, 2024: Remote sensing assessment of wildfire using high-resolution PlanetScope satellite observations: A case study on Co Tien Mountain, Nha Trang City, Vietnam.
+Journal of Degraded and Mining Lands Management
+. Voume 12, Issue 1, https://doi.org/10.15243/jdmlm.2024.121.6491
+Binh Pham-Duc
+, 2024: Comparison of Synthetic Aperture Radar Sentinel-1 and ALOS-2 observations for lake monitoring.
+Vietnam Journal of Earth Sciences
+.
+https://doi.org/10.15625/2615-9783/20639
+Nguyen-Le, D.
+,
+T. Ngo-Duc
+, J. Matsumoto, 2024: The teleconnection of the two types of ENSO and Indian Ocean Dipole on Southeast Asian autumn rainfall anomalies.
+Climate Dynamics
+, 1-23,
+https://doi.org/10.1007/s00382-024-07163-9
+Nguyen-Le, D.
+, 2024: Projected ENSO teleconnection on the Southeast Asian climate under global warming.
+Environmental Research Letter
+, 19, 014001,
+https://doi.org/10.1088/1748-9326/ad0d3e
+Kusaka, H., Y. Imai, H. Kobayashi, Q.-V. Doan,
+T. Ngo-Duc
+, 2024: Influence of foehn winds of Truong Son Mountains on the high temperatures observed in North-Central Vietnam during May 31-June 5, 2017.
+Journal of Applied Meteorology and Climatology
+,
+https://doi.org/10.1175/JAMC-D-23-0010.1
+Nguyen-Duy, T.,
+T. Ngo-Duc*
+, D. Nguyen-Le, T. Nguyen-Xuan, T. Phan-Van, 2024: Identification and Trend Analysis of Compound Meteorological Hazards along Vietnam’s Coastline.
+Natural Hazards
+,
+https://doi.org/10.1007/s11069-024-06486-4
+Le, H.H., N. Hall,
+T. Ngo-Duc
+, 2024: Remote influence on regional scale intraseasonal rainfall variability over Vietnam.
+International Journal of Climatology
+, 44, 1171–1189,
+https://doi.org/10.1002/joc.8377
+Vu, N.,
+T. Ngo-Duc*
+, 2024: Spatial Distribution and Trends of Heat Stress in Vietnam.
+Environment and Natural Resources Journal
+, 22(2), 93–104, doi: 10.32526/ennrj/22/20230227
+Pham, M.K., P. L. Nguyen, V.H. Vu, T. N. Truong, H. Vo-Van,
+T. Ngo-Duc
+, 2024: A Data-driven Approach for High Accurate Spatiotemporal Precipitation Estimation.
+Neural Computing and Applications
+,
+https://doi.org/10.1007/s00521-023-09397-w
+Nguyen, Q. S, C.L. Nguyen,
+T. Ngo-Duc
+, S. Ouillon, 2024: Applying a machine learning-based method for the prediction of suspended sediment concentration in the Red River basin.
+Modeling Earth Systems and Environment
+,
+https://doi.org/10.1007/s40808-023-01915-y
+Luong, M. K.,
+T. S. Son*
+, H. Mai, H. T. M. To, G. S. Tran, B. Pham-Duc, H. Phan, L. V. Canh, T. L. Pham and T. T. H. Ai (2024). “UAV hyperspectral image acquisition and processing, an application for nutrient estimation of rice in Vietnam.”
+Vietnam Journal of Earth Sciences
+46(4): 533-552. https://doi.org/10.15625/2615-9783/21306
+Nguyen-Le, D.*, Ngo-Duc, T.
+& Matsumoto, J. The teleconnection of the two types of ENSO and Indian Ocean Dipole on Southeast Asian autumn rainfall anomalies.
+Clim Dyn
+62
+, 1–23 (2024). https://doi.org/10.1007/s00382-024-07163-9
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022
+Các công bố khoa học năm 2021

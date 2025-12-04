@@ -3,7 +3,7 @@ from app import add_embedding, delete_embedding, get_all_embeddings
 
 
 def display_sidebar():
-    model_options = ["gpt-4o", "gpt-4o-mini", "gpt-3.5-turbo"]
+    model_options = ["gemini-2.0-flash-lite", "gemini-2.0-flash"]
     st.sidebar.selectbox("Select Model", options=model_options, key="model")
 
     # Document upload

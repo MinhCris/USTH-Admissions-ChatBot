@@ -1,0 +1,28 @@
+URL: https://usth.edu.vn/may-do-nhiet-luong-quet-vi-sai-simultaneous-thermal-analyser-16593/
+Title: Máy đo nhiệt lượng quét vi sai/Simultaneous Thermal Analyser
+================================================================================
+Máy đo nhiệt lượng quét vi sai/Simultaneous Thermal Analyser
+Model: STA 449 F3
+Nhà sản xuất: Netzsch
+Xuất xứ: Đức
+Năm sản xuất: 2022
+Tính năng
+–
+Cho phép đo đồng thời DSC, TGA
+–
+So sánh và đánh giá STA, DSC, TG, DIL, TMA, DMA đo lường trên cùng 1 giản đồ
+Thông số kỹ thuật
+– Lò nung Silicon Carbide: chạy từ nhiệt độ phòng đến 1550°C
+– Độ chính xác nhiệt độ (Precision): ±0.3°C
+– Độ phân giải nhiệt độ: 0.001°C
+– Tốc độ gia nhiệt: 0.001 đến 50°C/phút
+– Tốc độ làm nguội từ 1550°C đến 100°C: <60 phút
+– Độ nhạy cân: < 1 μg, độ chính xác cân: 0.1%, độ lập lại: < 10 μg, độ trôi: <5 μg/h
+– Yêu cầu chuẩn bị mẫu: Lượng mẩu cân tối đa: 35g
+Thông tin liên hệ
+Phòng Quản trị thiết bị
+Tel: (+84-24) 37 91 8510
+Email: emd@usth.edu.vn
+Địa chỉ: Phòng 718, tầng 7, tòa A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0

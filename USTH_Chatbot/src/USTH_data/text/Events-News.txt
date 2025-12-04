@@ -1,0 +1,12 @@
+URL: https://usth.edu.vn/en/news/events-news/
+Title: Events News
+================================================================================
+Here's the cleaned and formatted text, preserving the important information:
+
+**Events & News**
+
+*   **USTH Signs Two Collaboration Agreements with INSA Lyon**
+*   **Dao Dinh Thien – Golden Student of Aeronautical Engineering and His Journey to ISAE-Supméca, France**
+*   **Meeting between USTH and Heriot-Watt University, United Kingdom, on the Cooperation Plan**
+*   **90 Scientists Gather at the Second International Conference on Chemical Sciences (ICCS 2024)**
+*   **Training on "Introduction to R and Data Visualisation"**

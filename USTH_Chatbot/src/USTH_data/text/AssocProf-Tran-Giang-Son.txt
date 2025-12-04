@@ -1,0 +1,31 @@
+URL: https://usth.edu.vn/en/dr-tran-giang-son-6293/
+Title: Assoc.Prof Tran Giang Son
+================================================================================
+## Giang Son Tran
+
+**Qualifications:**
+
+*   **2008:** Engineer degree in Information Technology, Hanoi University of Science and Technology (HUST), Vietnam.
+*   **2014:** Ph.D. in Computer Science, IRIT laboratory, Institute National Polytechnique de Toulouse, France.
+
+**Research Interests:**
+
+*   Artificial Intelligence
+*   Machine Learning
+*   Deep Learning
+*   High Performance Computing for Image Processing, Computer Vision, and Bioinformatics.
+
+**Publications:**
+
+*   Dinh Vu Anh, Quang Nhat Minh Pham, and **Giang Son Tran***, “A Novel Pretrained General-purpose Vision Language Model for the Vietnamese Language,” *ACM Transactions on Asian and Low-Resource Language Information Processing*, 2024.
+*   Xuan Tung Nguyen and **Giang Son Tran***, “Hyperspectral Image Classification using an Encoder-Decoder Model with Depthwise Separable Convolution, Squeeze and Excitation Blocks,” *Earth Science Informatics*, 2023.
+*   Oanh Cuong Do, Chi Mai Luong, Phu Hung Dinh, and **Giang Son Tran***, “An efficient approach to medical image fusion based on optimization and transfer learning with VGG19,” *Biomedical Signal Processing and Control*, 2023.
+*   **Giang Son Tran**, Kieu Quoc Viet, Thi Phuong Nghiem, “Convolutional Neural Network for Classification of Skin Cancer Images,” in the book series “Machine Learning and Deep Learning Techniques for Medical Science”, CRC Press | Taylor & Francis Group, USA, 2022.
+*   Chi Cuong Nguyen, Giang Son Tran, Van Thi Nguyen, Jean-Christophe Burie, Thi Phuong Nghiem, “Pulmonary Nodule Detection based on Faster R-CNN with Adaptive Anchor Box,” in *IEEE Access*, 2021.
+*   Huy Duc Le, **Giang Son Tran***, “Free-size accelerated Kuwahara filter,” in *Journal of Real-Time Image Processing*, 2021.
+*   B. Teabe, A. Kocharya, B. Ekane, Giang Son Tran, A. Hrach, and D. Hagimont, “A remote memory sharing system for virtualized computing infrastructures,” in *IEEE Transactions on Cloud Computing*, 2020.
+*   **Giang Son Tran**, Thi Phuong Nghiem, and Jean-Christophe Burie, “Fast parallel blur detection on GPU,” in *Journal of Real-Time Image Processing*, 2020.
+*   **Giang Son Tran**, Thi Phuong Nghiem, Van Thi Nguyen, Chi Mai Luong, and Jean-Christophe Burie, “Improving Accuracy of Lung Nodule Classification Using Deep Learning with Focal Loss,” in *Journal of HealthCare Engineering*, 2019.
+*   Wapet, Lavoisier, Alain Tchana, Giang Son Tran, and Daniel Hagimont, “Preventing the propagation of a new kind of illegitimate apps,” in *Future Generation Computer Systems, the International Journal of Grid Computing and eSciences*, 2019.
+
+***Note:** indicates corresponding author.*

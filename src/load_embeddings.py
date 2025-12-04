@@ -1,10 +1,10 @@
 import os
 import json
 from langchain_openai import OpenAIEmbeddings
-from langchain_milvus import Milvus
 from langchain.schema import Document
 from dotenv import load_dotenv
 from uuid import uuid4
+from search_embeddings import seed_vector_store
 
 load_dotenv()
 
@@ -17,11 +17,18 @@ def load_data_from_local(filename: str, directory: str) -> list:
     return data
 
 
-def seed_milvus(URI_link: str, collection_name: str, documents: list) -> Milvus:
-    embeddings = OpenAIEmbeddings(model="text-embedding-3-large")
-
+def seed_documents(documents: list, db_type: str = "chroma", collection_name: str = "school_data", URI_link: str = None):
+    """
+    Seed documents into the specified vector database.
+    
+    Args:
+        documents: List of documents to seed
+        db_type: Type of vector database to use ("milvus", "faiss", or "chroma")
+        collection_name: Name of the collection/namespace
+        URI_link: Connection URI for Milvus (only needed for Milvus)
+    """
     # Convert documents to the required format
-    documents = [
+    docs = [
         Document(
             page_content=doc.get('page_content', ''),
             metadata={
@@ -33,18 +40,16 @@ def seed_milvus(URI_link: str, collection_name: str, documents: list) -> Milvus:
         for doc in documents
     ]
 
-    print('documents: ', documents)
+    print('documents: ', docs)
 
-    uuids = [str(uuid4()) for _ in range(len(documents))]
-
-    vectorstore = Milvus(
-        embedding_function=embeddings,
-        connection_args={"uri": URI_link},
+    # Seed the documents into the vector store
+    vectorstore = seed_vector_store(
+        documents=docs,
+        db_type=db_type,
         collection_name=collection_name,
-        drop_old=True
+        URI_link=URI_link
     )
-    vectorstore.add_documents(documents=documents, ids=uuids)
-    print('vector: ', vectorstore)
+    print('vector store: ', vectorstore)
     return vectorstore
 
 
@@ -52,8 +57,8 @@ def main():
     # Load data from local JSON file
     all_documents = load_data_from_local('ctu_data.json', 'data')
 
-    # Seed Milvus with the loaded documents
-    seed_milvus('http://localhost:19530', 'school_data', all_documents)
+    # Seed documents into the vector store (default to Chroma)
+    seed_documents(all_documents)
 
 
 if __name__ == "__main__":

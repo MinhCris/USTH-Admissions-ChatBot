@@ -1,0 +1,36 @@
+URL: https://usth.edu.vn/en/dr-pham-hoang-nam-6842/
+Title: Dr. Pham Hoang Nam
+================================================================================
+**Qualifications**
+
+*   **2010:** Engineer, Food Technology, Hanoi University of Science and Technology
+*   **2011:** Master, Microbiology, Aix-Marseille 2 University, France
+*   **2017:** PhD, Chemistry, Biology, Health, University Toulouse 3, France
+
+**Research Interests**
+
+*   Microbiology
+*   Microbial Ecology
+*   Natural Product Chemistry
+*   Food Technology
+*   Microbial Ecotoxicology: Effect of environmental pollutants on associated microbial communities; investigation of microbial adaptation (emergence of multidrug resistance…) to different chemical stresses (metals, antibiotics…) using culture-dependent and independent approaches.
+*   Adaptative response of plants under metal pollution: Modification of secondary metabolites production under metal stress using metabolomics approach.
+*   Plants secondary metabolites – sources of antimicrobial agents and efflux pump inhibitors
+*   Application of microbial enzymes in biotechnology, food technology, agriculture, and the environment.
+
+**Selected Publications**
+
+1.  Pham, H.N., Michalet, S., Bodilis, J., Nguyen, T.D., Nguyen, T.K.O., Le, T.P.Q., Haddad, M., Nazaret, S., & Dijoux-Franca, M.G. (2017). Impact of metal stress on the production of secondary metabolites in *Pteris vittata* and associated rhizosphere bacterial communities. *Environmental Science and Pollution Research*, *24*(20), 16735-16750.
+2.  Pham, H.N., Pham, P.A., Nguyen, T.T.H., Meiffren, G., Lamy, I., Michalet, S., Dijoux-Franca, M.G., & Nazaret, S. (2018). Influence of metal pollution in soil on metabolic profiles of *Miscanthus x giganteus* belowground parts and associated bacterial communities. *Applied Soil Ecology*, (125), 240-249.
+3.  Hoang, K.C., Pham, H.N., Le, C.H., Tran, H.T.N., Dang, H.T.C., Chu, H.H., Brouwer, B., & Le, H.M. (2019). Impact of nitrogen fertilizer on the mycorrhizal inoculating potential and fungal community structure in rhizome of medicinal plant *Curcuma longa*. *Geomicrobiology*, DOI: 10.1080/01490451.2018.1556751.
+4.  Nguyen, N.L., Vu, C.T., To, H.M., Pham, H.N., Nguyen, H.D., Nguyen, T.D., & Nguyen, K.O. (2020). The interactions among heavy metals in soils and in weeds and their antioxidant capacity under the mining activities in Thai Nguyen province, Vietnam. *Vietnam Journal of Chemistry*, 2090-9071.
+5.  Nguyen, K.O., Nguyen, N.L., Pham, H.N., Sawada, Y., Hirai, M., Dauwe, R., & Dijoux-Franca, M.G. (n.d.). Development of a *Pteris vittata* L. compound database by widely targeted metabolomics profiling. *Biomedical Chromatography*. DOI: 10.1002/bmc.5110
+6.  Dang, N.N., Pham, H.N., Kleiner, I., Schwell, M., Grabow, J.U., & Nguyen, H.V.L. (2022). Methyl Internal Rotation in Fruit Esters: Chain-Length Effect Observed in the Microwave Spectrum of Methyl Hexanoate. *Molecules*, *27*, 2639. https://doi.org/10.3390/molecules27092639
+7.  Nguyen, N.L., Bui, V.H., Pham, H.N., et al. (2022). Ionomics and metabolomics analysis reveal the molecular mechanism of metal tolerance of *Pteris vittata* L. dominating in a mining site in Thai Nguyen province, Vietnam. *Environ Sci Pollut Res*. https://doi.org/10.1007/s11356-022-21820-8
+8.  Pham, H.N., Pham, K.D., Nguyen, K.D., Pham, T.A., Nguyen, T.X.S., Pham, K.D., & To, K.A. (n.d.). Thermostable endo-glucanase from C20R22 fungus for cellulose intercleavage. *The 5th AUN/SEED-Net Regional Conference on New/Renewable Energy*, Hanoi, Vietnam.
+9.  Nguyen, N.L., Do, H.G., Bui, T.M.A., Do, C.V., Nguyen, V.T., Pham, H.N., Dijoux-Franca, M.G., Nguyen, T.D., & Nguyen, T.K.O. (2018). Antioxidant and cytotoxic activity of Cinnamtanin b1 – an overexpressed compound of *Pteris vittata* l. under heavy metal stress. *Journal of Medicinal Materials*, *23*(3), 179-184.
+10. Le, T.T.H., Tran, K.L., Le, Q.H., Nguyen, T.H.M., Pham, H.N., Nguyen, Q.H., & Dong, V.Q. (2019). Synthesis and expression of NS1 protein of a Zika virus strain isolated in vietnam in *Escherichia coli*. *Journal of Biotechnology*, *17*(2), 369-375.
+11. Pham, H.N., Nguyen, Q.H., Lê, T.T.H., et al. (2022). Impact of metal contamination to the emergence of (multi) antibiotic resistant bacteria in Thai Nguyen, Vietnam. *Journal of Biotechnology*.
+12. Bui Thi Hai Hoa, Mai Thi Minh Ngoc, Nguyen Thi Thu Hien, Pham Hoang Nam, & Vu Thi Bich Huyen. (2021). Study the antibacterial and antiinflammatory activity of wormwood (*Globba pendula* Roxb.) extracts. *Science and Technology Journal of Agriculture and rural development journal* (ISSN 1859 – 4581), (5), 44-52.
+13. Nguyen Thi Thu Hien, Trinh Thi Thu Hang, Man Hong Phuoc, & Pham Hoang Nam. (2021). Study the anti-inflamatory and analgesic activity of (*Polygonatumkingianum* Coll. Et Hemsl). Extract on experimental animal models. *Science and Technology Journal of Agriculture and rural development journal* (ISSN 1859 – 4581), (3,4), 55-61.
+14. Nguyen Ngoc Lien, Bui Van Hoi, Pham Hoang Nam, & Nguyen Thi Kieu Oanh. (2021). Evaluation of the heavy metals accumulation capacity through the bioaccumulation and translocation factors of *P. vittata* L. collected in Thai Nguyen. *Journal of Analytical Science*, *26*(2), 222-226.

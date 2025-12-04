@@ -1,0 +1,33 @@
+URL: https://usth.edu.vn/nhin-lai-uccs-seminar2-discord-music-bot-using-javascript-13394/
+Title: Nhìn lại UCC’s Seminar#2: Discord Music Bot using JavaScript
+================================================================================
+Nhìn lại UCC’s Seminar#2: Discord Music Bot using JavaScript
+Seminar#2: Discord Music Bot using JavaScript
+, tổ chức vào 17h ngày 26/04/2022, là hoạt động thứ hai của UCC sau
+Webinar
+đầu tiên collab cùng câu lạc bộ học tập –
+Learning Support
+.
+Discord
+là một ứng dụng chat và gọi điện phổ biến với giới trẻ hiện nay và các bạn sinh viên của USTH cũng không phải là ngoại lệ. Một trong những tiện ích nổi bật của ứng dụng này là
+Discord Chat Bot –
+một con bot tự động thực thi các hành động dựa trên cài đặt có sẵn. Có rất nhiều chat bot được lập trình sẵn dựa trên các nhu cầu của người dùng hiện nay. Tuy nhiên có những dịch vụ chat bot không sẵn có mà đòi hỏi người dùng phải tự cài đặt. Nắm bắt được điều này, UCC đã tổ chức buổi
+Seminar#2: Discord Music Bot using JavaScript
+nhằm giúp giải quyết vấn đề này.
+Trong buổi
+Seminar
+này, các bạn sinh viên đã được hướng dẫn các bước để tạo ra một con bot
+Discord
+cho riêng mình bằng việc sử dụng ngôn ngữ lập trình
+JavaScript
+– một trong những ngôn ngữ lập trình phổ biến nhất hiện nay. Các thành viên UCC trực tiếp đồng hành cùng các bạn sinh viên qua tất cả các bước từ tải và cài đặt môi trường tới lập trình từng file
+JavaScript
+để cài đặt và thiết lập được một con bot.
+Một số hình ảnh trong
+Seminar#2
+:
+Buổi
+Seminar
+kết thúc thành công và nhận được sự hưởng ứng và tham gia nhiệt tình của nhiều bạn sinh viên.
+Chia sẻ
+1

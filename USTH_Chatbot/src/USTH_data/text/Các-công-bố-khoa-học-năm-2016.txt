@@ -1,0 +1,39 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2016-20427/
+Title: Các công bố khoa học năm 2016
+================================================================================
+Các công bố khoa học năm 2016
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2016 của Khoa.
+Nguyen-Xuan, T.,
+T. Ngo-Duc
+*, H. Kamimera, L. Trinh-Tuan, T. Phan-Van, 2016: The Vietnam Gridded Precipitation (VnGP) Dataset: construction and validation,
+SOLA
+, 12, 291-296,
+https://doi.org/10.2151/sola.2016-057
+Katzfey, J, K. Nguyen, J. McGregor, P. Hoffmann, S. Ramasamy, H.V. Nguyen, V.K. Mai, V.T. Nguyen, B.K. Truong, V.T. Vu, H.T. Nguyen, V.T. Phan, Q.T. Nguyen,
+T. Ngo-Duc
+, T.L. Trinh, 2016: High-resolution projections for Vietnam – Methodology and evaluation of current climate simulations,
+APJAS
+, 52(2), 91-106.
+https://doi.org/10.1007/s13143-016-0011-2
+Juneng, L., F. Tangang, J. X. Chung, S. T. Ngai, T. W. The, G. Narisma, F. Cruz, T. Phan-Van,
+T. Ngo-Duc
+, J. Santisirisomboon, P. Singhruck, D. Gunawan, E. Aldrian, 2016: Sensitivity of the Southeast Asia Rainfall Simulations to Cumulus and Ocean Flux Parameterization in RegCM4.
+Climate Research
+, 69, 59-77.
+https://doi.org/10.3354/cr01386
+[in Vietnamese] Dư Đức Tiến,
+Ngô Đức Thành
+, Kiều Quốc Chánh, 2016: Sử dụng đồng thời quan trắc quy mô lớn và quy mô bão trong việc tăng cường thông tin ban đầu cho bài toán dự báo xoáy thuận nhiệt đới bằng mô hình số trị. Tạp chí Khoa học ĐHQGHN: Các Khoa học Trái đất và Môi trường, 32(3S), 224-235.
+[in Vietnamese] Phan Văn Tân, Phạm Thanh Hà, Nguyễn Đăng Quang, Nguyễn Văn Hiệp,
+Ngô Đức Thành
+, 2016: Sự biến đổi của ngày bắt đầu mùa mưa ở Tây nguyên và khả năng dự báo. Tạp chí Khoa học ĐHQGHN: Các Khoa học Trái đất và Môi trường, 32(3S), 190-200.
+[in Vietnamese] Dư Đức Tiến,
+Ngô Đức Thành
+, Kiều Quốc Chánh, Nguyễn Thu Hằng, 2016: Khảo sát sai số dự báo và kĩ năng dự báo quỹ đạo và cường độ bão của các trung tâm dự báo và các mô hình động lực trên khu vực biển Đông. Tạp chí Khí tượng thủy văn, tháng 1/2016, tr. 17-23.
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

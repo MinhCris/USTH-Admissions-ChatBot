@@ -1,0 +1,25 @@
+URL: https://usth.edu.vn/en/dr-nguyen-cam-linh-6826/
+Title: Dr. Nguyen Cam Linh
+================================================================================
+**Qualifications**
+
+*   **2012:** Bachelor of Biology, Hanoi University of Science – Vietnam National University
+*   **2014:** Master of Biotechnology and Pharmacology (specialized in Biomedicine), University of Science and Technology of Hanoi
+*   **2020:** PhD in Biology and Health (specialized in Genomics and Bioinformatics), University of Aix-Marseille
+
+**Research Interests**
+
+Applying Machine Learning and other Bioinformatic tools in analyzing data, including:
+
+*   Multi-omics and Pharmacogenomics data in human diseases
+*   Bacterial genomic data and antibiotic resistance profiles
+*   Ecological and environmental data
+
+**Selected Publications**
+
+1.  Nguyen, L.C., Naulaerts, S., Bruna, A., Ghislat, G., & Ballester, P.J. (2021). Predicting Cancer Drug Response *In Vivo* by Learning an Optimal Feature Selection of Tumour Molecular Profiles. *Biomedicines*, *9*, 1319. https://doi.org/10.3390/biomedicines9101319
+2.  Piyawajanusorn, C., Nguyen, L.C., Ghislat, G., & Ballester, P.J. (2021). A gentle introduction to understanding preclinical data for cancer pharmaco-omic modeling. *Briefings in Bioinformatics*, *22*(6), bbab312. https://doi.org/10.1093/bib/bbab312
+3.  Nguyen, L., Dang, C.C., & Ballester, P.J. (2017). Systematic assessment of multi-gene predictors of pan-cancer cell line sensitivity to drugs exploiting gene expression data [version 2; peer review: 2 approved]. *F1000Research*, *5*(ISCB Comm J):2927. https://doi.org/10.12688/f1000research.10529.2
+4.  Nguyen, Q.S., Nguyen, C.L., Le, T.P.Q., & Le, P.T. (2023). Application of Machine Learning Algorithms in Studying Water Quality in the Red River System. *VNU Journal of Science: Earth and Environmental Sciences*, *39*(2). https://doi.org/10.25073/2588-1094/vnuees.4936
+5.  Nguyen, S.Q., Nguyen, L.C., Ngo-Duc, T., & Ouillon, S. (2024). Applying a machine learning-based method for the prediction of suspended sediment concentration in the Red river basin. *Model. Earth Syst. Environ.*, *10*, 2675–2692. https://doi.org/10.1007/s40808-023-01915-y
+6.  Nguyen, Q.H., Nguyen, C.L., Nguyen, T.S., Do, B.N., Tran, T.T.T., Le, T.T.H., Bui, T.T., Le, H.S., Quyen, D.V., Hayer, J., Bañuls, A.L., & Bui, T.S. (2024). Genomic insights into an extensively drug-resistant and hypervirulent Burkholderia dolosa N149 isolate of a novel sequence type (ST2237) from a Vietnamese patient hospitalised for stroke. *Journal of Global Antimicrobial Resistance*, *37*, 44-47. https://doi.org/10.1016/j.jgar.2024.02.009.

@@ -1,0 +1,93 @@
+URL: https://usth.edu.vn/nganh-vu-tru-va-ung-dung-hoc-gi-ra-truong-lam-gi-7527/
+Title: Ngành Khoa học Vũ trụ và Công nghệ Vệ tinh học gì? Ra trường làm gì?
+================================================================================
+## Exploring the Field of Space Science and Satellite Technology in Vietnam
+
+Vietnam is making strides in mastering space technology, positioning itself as a regional leader in Southeast Asia. This article explores the **field of Space Science and Satellite Technology**, covering what it entails, the curriculum, and potential career paths.
+
+**1. What is Space Science and Satellite Technology?**
+
+The universe encompasses everything from stars and galaxies to the planets within our solar system, including Earth. Research in this vast field is broadly categorized into three main areas:
+
+*   **Remote Sensing:** Observing Earth from space.
+*   **Satellite Technology:** Designing, building, and operating satellites.
+*   **Astrophysics:** The study of celestial objects and phenomena.
+
+**Remote Sensing:**
+
+Remote sensing is crucial for:
+
+*   Monitoring climate change impacts and rising sea levels.
+*   Managing agricultural and forestry resources.
+*   Forecasting, monitoring, and assessing natural disasters like floods.
+
+Remote sensing is also vital in various other fields, including traffic monitoring, broadcasting, and national security.
+
+Vietnam is particularly vulnerable to climate change, with natural disasters costing approximately 1.5% of its GDP annually (around $3 billion USD). Satellite data plays a key role in early warning and mitigation of damage.  Developing remote sensing technology has been declared a national strategy, with targets set for 2030 and a vision for 2040.
+
+**Satellite Technology:**
+
+This involves the research, design, manufacture, and operation of satellites launched into space. Besides telecommunication satellites like Vinasat 1 and Vinasat 2 (used for broadcasting and communication), the country requires more Earth observation satellites.
+
+Successful launches like VNREDSat-1A (2013) and MicroDragon (2019) – designed for monitoring natural resources, the environment, disasters, and climate change, as well as ensuring national security – demonstrate Vietnam's growing ability to develop and control satellites.
+
+**Astrophysics:**
+
+Astrophysical techniques are applied in various fields, including:
+
+*   **Medicine:** Diagnostic imaging (CAT scans, PET scans, X-rays).
+*   **Industry:** Photography, image processing, programming, modeling in manufacturing, and multimedia communications.
+*   **National Defense:**
+
+**2. Curriculum for Space Science and Satellite Technology**
+
+The **University of Science and Technology of Hanoi (USTH)** is a pioneering institution in Vietnam offering programs in Space Science and Satellite Technology, ranging from undergraduate to doctoral levels. The program focuses on three applications: Remote Sensing, Astrophysics, and Satellite Technology.
+
+The curriculum is developed in partnership with experienced collaborators in the space sector from France and Vietnam, including the Paris Observatory, the Universities of Montpellier, Paris, and Paris Est-Créteil, and the Vietnam National Space Center.
+
+Students benefit from instruction and guidance from leading domestic and international professors and PhD holders. The programs are conducted entirely in English, ensuring students gain the latest knowledge in space science and technology.
+
+The Faculty of Space and Applications frequently organizes seminars and scientific conferences, inviting experts from Vietnam and abroad. Students have the opportunity to learn about the latest research trends and engage in direct academic discussions with the speakers.
+
+Annually, approximately 60% of undergraduate students and 100% of master's students have the opportunity to participate in 3-6 month internships at leading institutions in the space field, such as:
+
+*   Institut de Physique du Globe de Paris (France)
+*   French National Center for Space Studies (France)
+*   NASA Ames Research Center (USA)
+*   Cornell University (USA)
+*   Korea Astronomy and Space Science Institute (KASI) (South Korea)
+*   Viettel Group (Vietnam)
+
+**3. Career Opportunities in Space Science and Satellite Technology**
+
+Graduates can pursue careers in the following roles and organizations:
+
+*   **Satellite Design, Control, and Assembly Specialists:**
+    *   Telecommunication companies (Vinaphone, Mobifone, Viettel)
+    *   Television service providers (K+, VTC, AVG, HTV, VTV, VOV, VOH, etc.)
+*   **Satellite Development Agencies:**
+    *   Vietnam National Space Center
+    *   Institute of Space Technology
+*   **Remote Sensing Application and Research Institutions:**
+    *   Government ministries and departments (Ministry of Natural Resources and Environment, Ministry of Agriculture and Rural Development, Ministry of Science and Technology, Ministry of Transport)
+    *   Vietnam Academy of Science and Technology
+*   **Organizations involved in monitoring, forecasting, and managing natural resources, the environment, and natural disasters:**
+    *   National and international organizations.
+*   **Research and Project Involvement:**
+    *   Environmental and climate change research at non-governmental organizations such as GIZ, the Food and Agriculture Organization (FAO), Winrock International, and the Wildlife Conservation Society (WCS).
+*   **Research and Teaching:**
+    *   Universities and research institutes with specialties in Physics, Astrophysics, Earth Science, etc.
+*   **Further Education:**
+    *   Master's and doctoral programs in Space Science and Satellite Technology at USTH or other universities nationally and internationally.
+
+**Related Resources:**
+
+*   [Link to a USTH-related article, likely a student or program feature]
+*   [Link to a relevant article]
+*   [Link to an event - USTH Space Day 2020]
+*   [Link to an academic talk at USTH]
+
+**Article Author Credits:**
+
+*   Trương Tuấn Ngọc
+*   Lê Ngọc Trẫm

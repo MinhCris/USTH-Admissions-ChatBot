@@ -1,0 +1,26 @@
+URL: https://usth.edu.vn/en/dr-nguyen-dinh-vu-9198/
+Title: Dr. Nguyen Dinh Vu
+================================================================================
+**Qualifications**
+
+*   **2013 – 2017:** Bachelor of Mathematics Teacher Education, University of Science and Education – The University of Da Nang, Viet Nam
+*   **2017 – 2018:** Master 1 (International Master program of Mathematics), Institute of Mathematics, Vietnam Academy of Science and Technology
+*   **2018 – 2019:** Master 2 in Fundamental Mathematics, Université Paris 13 (Université Sorbonne Paris Nord) & Université Paris 7 (Université Paris Cité), France
+*   **2020 – 2023:** Doctor of Mathematics and Computer Science, Université Paris 13 (Université Sorbonne Paris Nord), France
+
+**Teaching Interests**
+
+*   Calculus 1
+*   Numerical Methods
+
+**Research Interests**
+
+*   Combinatorial Hopf algebras
+*   Free Lie algebras and their interactions with theoretical computer science and combinatorial Physics
+
+**Selected Publications**
+
+*   Bui Van Chien, Gerard Duchamp, Ngo Quoc Hoan, Vincel Hoang Ngoc Minh, Nguyen Dinh Vu, “Towards a Theory of Domains for Harmonic Functions and its Symbolic Counterpart”, *Mathematics in Computer Science* 17, 4 (2023), https://doi.org/10.1007/s11786-022-00552-5
+*   Bui Van Chien, Ngo Quoc Hoan, Vincel Hoang Ngoc Minh, Nguyen Dinh Vu, “Families of eulerian functions involved in regularization of divergent polyzetas”, *Publications Mathématiques de Besançon: Algèbre et Théorie des Nombres*, 2023, p. 5-28, DOI: 10.5802/pmb.47
+*   Bui Van Chien, Ngo Quoc Hoan, Vincel Hoang Ngoc Minh, Nguyen Dinh Vu, “On the solutions of universal differential equation”, *Journal of Physics: Conference Series*, Volume 2667, XII International Symposium on Quantum Theory and Symmetries 2023 (QTS12), DOI 10.1088/1742-6596/2667/1/012021
+*   Bui Van Chien, Ngo Quoc Hoan, Vincel Hoang Ngoc Minh, Nguyen Dinh Vu, “On the Kernels of the Zeta Polymorphism”, In: Dobrev, V. (eds) *Lie Theory and Its Applications in Physics*. LT 2023. Springer Proceedings in Mathematics & Statistics, vol 473. Springer, Singapore. https://doi.org/10.1007/978-981-97-6453-2_37

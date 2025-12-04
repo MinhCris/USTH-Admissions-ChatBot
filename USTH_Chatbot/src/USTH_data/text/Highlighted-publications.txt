@@ -1,0 +1,19 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-space-and-applications-sa/research-sa/publications-sa/highlighted-publications/
+Title: Highlighted publications
+================================================================================
+Highlighted publications
+Performance ranking of multiple CORDEX-SEA sensitivity experiments: towards an optimum choice of physical schemes for RegCM over Southeast Asia
+This study conducted and evaluated 44 experiments using the non-hydrostatic version of the regional climate model RegCM4 (RegCM4-NH) and an additional
+see more
+Comparison of Synthetic Aperture Radar Sentinel-1 and ALOS-2 observations for lake monitoring
+This work investigates the efficacy of L-band and C-band Synthetic Aperture Radar (SAR) sensors onboard ALOS-2 and Sentinel-1 satellites, as compared
+see more
+Identification and trend analysis of compound meteorological hazards along Vietnam’s coastline
+The concept of compound hazards refers to the simultaneous occurrence or rapid succession of multiple hazards within a specific area. In this study,
+see more
+Comparison of multi-source satellite remote sensing observations for monitoring the variations of small lakes: a case study of Dai Lai Lake (Vietnam)
+This study compares the capability of Sentinel-1, Sentinel-2, and PlanetScope (PS) satellites in monitoring the variations of surface water of Dai Lai
+see more
+Characterization of temperature and humidity effects on extreme heat stress under global warming and urban growth in the Pearl and Yangtze River Deltas of China
+With global warming accelerating, the heavily populated and rapidly urbanized coastal regions of the Pearl River Delta (PRD) and the Yangtze River
+see more

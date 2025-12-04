@@ -1,0 +1,51 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2017-20430/
+Title: Các công bố khoa học năm 2017
+================================================================================
+Các công bố khoa học năm 2017
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2017 của Khoa.
+Duc Thuong Hoang
+, Guillaume Patanchon, Martin Bucher, Tomotake Matsumura, Ranajoy Banerji, Hirokazu Ishino, Masashi Hazumi, Jacques Delabrouille, 2017: Bandpass mismatch error for satellite CMB experiments I: Estimating the spurious signal, Journal of Cosmology and Astroparticle Physics.
+http://iopscience.iop.org/article/10.1088/1475-7516/2017/12/015/meta
+Pham-Duc, B.
+, C. Prigent, and F. Aires, 2017: Surface water monitoring within Cambodia and the Vietnamese Mekong Delta over a year, with Sentinel-1 SAR observations. Water,
+https://doi.org/10.3390/w9060366
+Pham-Duc, B.
+, C. Prigent, F. Aires, and F. Papa, 2017: Comparisons of Global Terrestrial Surface Water Datasets over 15 Years. J. Hydrometeor., 18, 993–1007,
+https://doi.org/10.1175/JHM-D-16-0206.1
+F. Aires, L. Miolane, C. Prigent,
+Pham-Duc, B.
+, E. Fluet-Chouinard, B. Lehner, and F. Papa: A global dynamic long-term inundation extent dataset at high spatial resolution derived through downscaling of satellite observations,
+https://doi.org/10.1175/JHM-D-16-0155.1
+L. N. Tram
+, P. Lesaffre, S. Cabrit, A. Gusdorf, P. T. Nhung, 2017: H2 emission from non-stationary magnetized bow shocks, Monthly Notices of the Royal Astronomical Society, 473 (2), 1472–1488,
+https://doi.org/10.1093/mnras/stx2334
+Ngo-Thanh, H.,
+T. Ngo-Duc
+*, H. Nguyen-Hong, P. Baker, T. Phan-Van, 2017: A distinction between rainy season and summer season over the Central Highlands of Vietnam,
+Theoretical and Applied Climatology
+,
+https://doi.org/10.1007/s00704-017-2178-6
+Du-Duc, T., C. Kieu,
+T. Ngo-Duc
+, 2017: Initializing the WRF Model with Tropical Cyclone Vital Records based on the Ensemble Kalman Filter Algorithm for Real-Time Forecasts, ,
+Pure and Applied Geophysics
+,
+https://doi.org/10.1007/s00024-017-1568-0
+Cruz, F. T., G. T. Narisma, J. B. Dado, P. Singhruck, U. A. Linarka, T. Wati, F. Tangang, L. Juneng, T. Phan-Van,
+T. Ngo-Duc
+, J. Santisirisomboon, D. Gunawan, E. Aldrian, 2017: Sensitivity of Temperature to Physical Parameterization Schemes of RegCM4 over the CORDEX-Southeast Asia Region,
+International Journal of Climatology
+, 37: 5139-5153,
+https://doi.org/10.1002/joc.5151
+Ngo-Duc, T.
+, F.T. Tangang, J. Santisirisomboon, F. Cruz, L. Trinh-Tuan, T. Nguyen-Xuan, T. Phan-Van, L. Juneng, G. Narisma, P. Singhruck, D. Gunawan, E. Aldrian, 2017: Performance evaluation of RegCM4 in simulating Extreme Rainfall and Temperature Indices over the CORDEX-Southeast Asia Region,
+International Journal of Climatology
+, 37, 1634-1647,
+https://doi.org/10.1002/joc.4803
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

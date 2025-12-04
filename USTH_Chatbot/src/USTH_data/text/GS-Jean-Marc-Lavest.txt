@@ -1,0 +1,36 @@
+URL: https://usth.edu.vn/jean-marc-lavest-10898/
+Title: GS. Jean-Marc Lavest
+================================================================================
+**Education:**
+
+*   1988: Bachelor of Electrical Engineering - Bách khoa CUST - University of Blaise Pascal (now University of Clermont Auvergne), France
+*   1992: PhD in Computer Vision - University of Blaise Pascal (now University of Clermont Auvergne), France
+*   1993: Postdoctoral Researcher - Royal Institute of Technology KTH, Stockholm, Sweden
+
+**Management Experience:**
+
+*   2021 - Present: Principal Rector - University of Science and Technology of Hanoi (USTH), Vietnam (Starting October 2021)
+*   2020 - 2021: Regional Director for Asia-Pacific - Agence Universitaire de la Francophonie (AUF), Hanoi, Vietnam (September 2020 - September 2021)
+*   2015 - 2020: Rector - French University in Armenia (UFAR), Yerevan, Armenia (October 2015 - September 2020)
+*   2014 - 2015: Executive Director - Institut de Mécanique Avancée (IFMA), Clermont-Ferrand, France (September 2014 - September 2015)
+*   2009 - 2014: Executive Director - Institut Universitaire de Technologie (IUT), University of Clermont Auvergne, Clermont-Ferrand, Aurillac, Le Puy en Velay, France (July 2009 - June 2014)
+*   2007 - 2009: Vice President - University of Auvergne (UDA), Clermont-Ferrand, France (July 2007 - June 2009)
+
+**Awards and Honors:**
+
+*   Knight of the National Order of Merit (France)
+*   Knight of the Order of Academic Palms (France)
+*   Honorary Medal of the Prime Minister of the Republic of Armenia
+*   Honorary Medal of the Minister of Education of the Republic of Armenia
+
+**Research Interests:**
+
+Expert in computer science and robotics. Authored hundreds of scientific articles, supervised 8 PhD theses, holds 6 patents, and co-founded 2 startups.
+
+**Selected Publications:**
+
+*   Fahima Djelil, Benjamin Albouy-Kissi, Adelaide Albouy-Kissi, Eric Sanchez, Jean-Marc Lavest: *Towards a 3D Virtual Game for Learning Object-Oriented Programming Fundamentals and C++ Language – Theoretical Considerations and Empirical Results.* CSEDU (2) 2015: 289-294
+*   Gaspard Duchamp, Omar Ait-Aider, Eric Royer, Jean-Marc Lavest: *Multiple View 3D Reconstruction with Rolling Shutter Cameras.* VISIGRAPP (Selected Papers) 2015: 227-239
+*   Constant Guillot, Quoc Cuong Pham, Patrick Sayd, Christophe Tilmant, Jean-Marc Lavest: *Detection and Localisation of Stationary Objects with a Pair of PTZ Cameras.* VISAPP (1) 2012: 591-596
+*   Omar Ait-Aider, Nicolas Andreff, Philippe Martinet, Jean-Marc Lavest: *Simultaneous Pose and Velocity Measurement by Vision for High-speed Robots.* ICRA 2006: 3742-3747
+*   Jean-Marc Lavest, Marc Viala, Michel Dhome: *Do We Really Need an Accurate Calibration Pattern to Achieve a Reliable Camera Calibration?* ECCV (1) 1998: 158-174

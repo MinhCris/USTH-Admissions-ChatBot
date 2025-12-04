@@ -1,0 +1,177 @@
+URL: https://usth.edu.vn/nganh-cong-nghe-ky-thuat-co-dien-tu-757/#5
+Title: Ngành Công nghệ Kỹ thuật Cơ điện tử
+================================================================================
+Ngành Công nghệ Kỹ thuật Cơ điện tử
+Chương trình cử nhân Công nghệ kỹ thuật cơ điện tử tại USTH giảng dạy 100% bằng tiếng Anh, theo 2 định hướng chính: Cơ điện tử và robot; hệ thống sản xuất và logistics.
+Mã ngành
+7510203
+Thời gian đào tạo
+3 năm
+Ngôn ngữ đào tạo
+Tiếng Anh
+Học bổng
+Học bổng lên tới 100% học phí.
+Chi tiết xem
+TẠI ĐÂY
+Học phí
+Chi tiết xem
+TẠI ĐÂY
+Mục lục
+1. Giới thiệu chung
+2. Chương trình đào tạo
+3. Đầu ra của chương trình
+4. Cơ hội nghề nghiệp
+5. Liên hệ
+1. Giới thiệu chung
+Tự động hóa dây chuyền sản xuất làm tăng sản lượng và năng suất lao động, sử dụng robot với sự điều khiển chính xác hỗ trợ đắc lực cho quá trình phẫu thuật trong y tế nhằm giảm thiểu rủi ro và rút ngắn thời gian, sử dụng các tàu vũ trụ được thiết kế tối ưu về động lực học và điều khiển thông minh giúp con người khám phá không gian, các công nghệ tiên tiến tích hợp vào điện thoại thông minh giúp xử lý ảnh đạt chất lượng cao, v.v. Tất cả các ứng dụng đó đều yêu cầu tích hợp ở mức rất cao các công nghệ tiên tiến về Cơ điện tử. Có thể nói, tất cả những khái niệm về thiết bị thông minh (smart-phone, smart-home, smart-city, smart-grid,v.v.) hay như thuật ngữ “công nghiệp 4.0” đều không thể tách rời với khái niệm Cơ điện tử (mechatronics).
+Công nghệ kỹ thuật cơ điện tử là một lĩnh vực rộng với sự kết hợp của điện-điện tử, cơ khí và các thuật toán điều khiển. Mỗi ứng dụng cơ điện tử đều được tích hợp một cách linh hoạt các yếu tố trên nhằm thực hiện các hoạt động tự động hoặc bán tự động. Robotics, cơ khí chính xác, dây chuyền sản xuất tự động là một trong những ví dụ điển hình của Công nghệ kỹ thuật cơ điện tử.
+Nhu cầu thiết yếu và ngày càng cao của lĩnh vực Công nghệ kỹ thuật cơ điện tử đòi hỏi nguồn nhân lực lớn với hiểu biết chuyên sâu và kỹ năng vững vàng trong lĩnh vực này. Chương trình đào tạo sẽ trang bị cho sinh viên nền tảng vững chắc về lĩnh vực Công nghệ kỹ thuật cơ điện tử cùng với sự tự tin, năng động, trình độ tiếng Anh thành thạo, đủ khả năng làm việc trong môi trường công nghiệp năng động hoặc theo đuổi con đường nghiên cứu sau khi tốt nghiệp.
+2. Chương trình đào tạo
+Chương trình cử nhân ngành Công nghệ kỹ thuật cơ điện tử bao gồm
+1 năm đại cương
+và 2 năm chuyên ngành với 180 tín chỉ, trong đó bao gồm 3-6 tháng thực tập tốt nghiệp tại các viện, trung tâm nghiên cứu, doanh nghiệp tại Việt Nam, Pháp và nhiều quốc gia khác.
+Theo học chương trình cử nhân Công nghệ kỹ thuật cơ điện tử, sinh viên trước hết được trang bị những kiến thức cơ sở về Khoa học và Công nghệ trong nhiều lĩnh vực khác nhau, để từ đó tạo nền tảng vững chắc cho việc nắm bắt tốt kiến thức chuyên ngành trong lĩnh vực Công nghệ kỹ thuật cơ điện tử như: điện tử, thiết kế, lập trình, điều khiển, hệ thống đo lường, robotics, vật liệu, v.v.
+Chương trình đào tạo được xây dựng bám sát nhu cầu thực tiễn của thị trường lao động, thông qua mối liên kết chặt chẽ với các trung tâm nghiên cứu và doanh nghiệp. Sinh viên được học lý thuyết kết hợp chặt chẽ với thực hành trong phòng thí nghiệm hiện đại chuẩn quốc tế với hệ thống trang thiết bị tân tiến. Bên cạnh đó, sinh viên còn được rèn luyện về tư duy phản biện, tính sáng tạo, tác phong làm việc chuyên nghiệp và các kỹ năng mềm như thuyết trình khoa học, phương pháp viết báo cáo khoa học, giao tiếp, làm việc nhóm, kỹ năng lãnh đạo.
+Năm
+Môn học
+TC
+Môn học
+TC
+Tổng
+Năm đại cương
+Tiếng Anh
+8
+Các môn Khoa học cơ bản
+38
+60 tín chỉ
+Khoa học quản lý
+2
+Các môn Khoa học định hướng
+12
+Năm 2
+Tiếng Pháp
+8
+Kỹ thuật điện 1
+4
+60 tín chỉ
+Điện tử số
+4
+Nhập môn cơ điện tử
+2
+Lập trình hướng đối tượng
+4
+Đại cương cơ học chất rắn
+3
+Xác xuất thống kê
+3
+Vật liệu 1
+3
+Phương pháp số
+3
+Thiết kế 1
+4
+Toán cho cơ kỹ thuật
+3
+Kỹ thuật thủy khí
+3
+Chế tạo 1
+3
+Điện tử tương tự
+4
+Bộ cảm biến và thiết bị phân tích
+4
+Vi xử lý và vi điều khiển
+3
+Học phần khoa học quản lý tự chọn (chọn 1 trong 2 môn)
+Luật sở hữu trí tuệ
+2
+Quản lý dự án
+2
+Năm 3
+Robotics
+4
+Vật liệu phi kim loại
+3
+60 tín chỉ
+Tiếng Pháp
+7
+Điều khiển tự động 2
+3
+Chế tạo 2
+3
+Dự án nhóm
+3
+Công nghiệp hóa
+3
+Lập trình PLC
+4
+Thiết kế 2
+4
+Hệ thống nhúng
+3
+Điều khiển tự động 1
+3
+Thực tập tốt nghiệp
+9
+Xử lý tín hiệu
+3
+Học phần tự chọn (chọn 6 tín chỉ)
+Điện tử công suất và ứng dụng
+3
+Vật liệu 2
+3
+Kỹ thuật điện 2
+3
+Quản lý sản xuất
+3
+Học phần khoa học quản lý tự chọn (chọn 1 trong 2 môn)
+Khởi nghiệp
+2
+Kỹ năng viết báo cáo khoa học
+2
+3. Đầu ra của chương trình
+Ban hành theo Điều 5 – Chương II tại Quyết định số 1292/QĐ-ĐHKHCNHN ngày 22 tháng 12 năm 2022 của Hiệu trưởng Trường Đại học Khoa học và Công nghệ Hà Nội, xem tại
+đây
+.
+Sinh viên hoàn thành chương trình đào tạo Công nghệ kỹ thuật cơ điện tử sẽ có khả năng:
+Ứng dụng các phương pháp trong vật lý, toán và khoa học máy tính để mô hình hoá các hệ thống cơ điện tử
+Sử dụng các công cụ và phương pháp toán học trong việc phân tích và phát triển hệ thống kỹ thuật cơ điện tử.
+Kết hợp các công cụ toán và máy tính để xây dựng và phát triển các cảm biến và cơ cấu chấp hành thông minh cho hệ thống điện tử.
+Thiết kế các mô hình thực nghiệm, thu thập và phân tích dữ liệu từ mô hình mô phỏng
+Thiết kế hệ thống cơ điện tử đáp ứng các yêu cầu đặt ra
+Lập trình khối xử lý trung tâm sử dụng ngôn ngữ assembly và các trình biên dịch bậc thấp
+Phân tích và thiết kế các hệ thống điều khiển tự động
+Có kỹ năng giao tiếp hiệu quả
+Xác định và giải quyết các vấn đề mở một cách hiệu quả với tư duy sáng tạo
+Đưa ra các giải pháp kỹ thuật dựa trên các tiêu chuẩn khoa học
+Phát triển và làm việc hiệu quả trong mạng lưới các chuyên gia
+4. Cơ hội nghề nghiệp
+Tiếp tục học lên bậc Cao học và phát triển sự nghiệp nghiên cứu
+Sinh viên ngành Công nghệ kỹ thuật cơ điện tử sẽ được cung cấp nhiều cơ hội thực tập hoặc học cao học tại các địa điểm nằm trong mạng lưới hơn 30 trường đại học và viện nghiên cứu ở Pháp. Sinh viên tốt nghiệp sẽ có cơ hội tuyệt vời để trở thành cố vấn, giáo viên hay nhà nghiên cứu.
+Kinh doanh và nghề nghiệp lĩnh vực công nghiệp
+Hiện nay, ngày càng nhiều doanh nghiệp và cơ sở sản xuất trang bị các dây chuyền thiết bị hiện đại ứng dụng công nghệ cao. Sinh viên tốt nghiệp ngành Công nghệ kỹ thuật cơ điện tử sẽ có rất nhiều cơ hội việc làm hấp dẫn như:
+– Thiết kế, vận hành, bảo trì thiết bị và hệ thống phần cứng cũng như phần mềm cho công ty, nhà máy xí nghiệp có trang bị các hệ thống máy móc, dây chuyền tự động.
+– Chuyên viên tư vấn về: công nghệ, thiết kế, lập trình, thi công và chuyển giao các dây chuyền, hệ thống tự động.
+5. Liên hệ
+– Về chương trình đào tạo
+Khoa Công nghệ và Kỹ thuật ứng dụng
+Tel: (+84-24) 37 91 87 19
+Email:
+en_dept@usth.edu.vn
+Địa chỉ: Phòng 302, tầng 3, tòa A21, trường ĐH Khoa học và Công nghệ Hà Nội
+– Về tuyển sinh
+Phòng Tuyển sinh và Truyền thông
+Điện thoại:
+024 77 74 77 48/ 024 77 72 77 48
+Email:
+admission@usth.edu.vn
+Website:
+tuyensinh.usth.edu.vn
+Địa chỉ:
+Phòng 102, tầng 1, tòa nhà A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0
+Thông tin liên quan
+Hội thảo: “Cơ điện tử và Robot” quy tụ nhiều chuyên gia đến từ các trường đại học, viện nghiên cứu và doanh nghiệp
+Ngành Công nghệ kỹ thuật cơ điện tử học gì? Ra trường làm gì?
+Nguyễn Việt Dũng: “Lựa chọn USTH là một quyết định đúng đắn”

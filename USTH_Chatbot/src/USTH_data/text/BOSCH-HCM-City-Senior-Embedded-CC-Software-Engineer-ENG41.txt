@@ -1,0 +1,46 @@
+URL: https://usth.edu.vn/en/bosch-hcm-city-senior-embedded-c-c-software-engineer-eng41-3799/
+Title: [BOSCH HCM City] Senior Embedded C/C++ Software Engineer (ENG41)
+================================================================================
+[BOSCH HCM City] Senior Embedded C/C++ Software Engineer (ENG41)
+Company Description
+The Bosch Group is a leading global supplier of technology and services. In 2013, its roughly 281,000 associates generated sales of 46.4 billion Euros. Since the beginning of 2013, its operations have been divided into four business sectors: Automotive Technology, Industrial Technology, Consumer Goods, and Energy and Building Technology.
+The Bosch Group comprises Robert Bosch GmbH and its roughly 360 subsidiaries and regional companies in some 50 countries. If its sales and service partners are included, then Bosch is represented in roughly 150 countries. This worldwide development, manufacturing, and sales network is the foundation for further growth
+RBVH – Robert Bosch Engineering and Business Solutions Vietnam Company Limited is 100% owned subsidiary of Robert Bosch GmbH.
+RBVH has started its operations from 19th October, 2010 at e-Town2 in HCMC. This engineering development center will be engaged in developing embedded systems and software, mechanical design and simulation, and will provide IT (SAP Consulting, JAVA Development….) and Business Services (Finance and accounting, Economics, Purchasing, Logistics, Translations Japanese-English-Japanese, Information Security ) solutions to the Bosch group of companies globally.
+Job Description
+We are looking for
+Senior Embedded Software Engineer
+who has interest in Automotive Industry.
+More details, we have a team working in Base Software development project, where we provide solutions for Life Cycle Management (LCM) system services, typically for Car Multimedia products, majoring in Infotainment systems.
+As a part of team, you will be working as Technical Leader for team with size from 5 to 7 members, where you focus on:
+Solving complicated logical problem, especially in system states switching, as part of different use-cases of a feature.
+Proposing solutions with systematic approach (requires strong architecture knowledge about Car Multimedia system, which needs intensive self-studying & researching effort)
+Conference with parties to discuss & propose solutions for cross-domains requirements.
+The knowledge of Autosar architecture, RTOS environment, complete system life-cycle managment, system services communication, are pillars of this job.
+Qualifications
+* A good match must have:
+Bachelor degree in Software Engineering, Computer Science, Embedded System development
+Good at C/C++ programming language – Advanced level (3+ years continuously working with C/C++)
+Familiar with Git/Gerrit/Gitlab revision management tool
+Familiar with UML modeling language, modeling tools such as Enterprise Architect, StartUML, IBM Rhapsody, etc.,
+Good at self-study, critical thinking, problem solving, requirement analysis, software development process.
+Familiar with build system/ toolchains/ architect such Jenkins, gcc, make, cmake, cross-compile, arm, etc.
+Familiar with RTOS service/application development, Linux development environment.
+Proficient in English communicating
+* Nice to have
+Have Autosar application/CDD development experience
+Familiar with Agile working model
+Knowing Shell, Python, Perl language
+Familiar with debugger such as Lauterbach, gnu gdb
+Leadership skill
+Additional Information
+Committed 13-month bonus
+Collaboratively yearly performance bonus
+Meal & Parking allowances
+Premium insurance (PVI) for employee and 2 family members
+Overseas training programs and working onsite opportunity
+Good benefits of Trade Union activities, team building and company trip.
+Opportunity to work in global projects of fast developing company and being a part of innovation team contributing initiative ideas to the hi-tech world.
+Engage in our diverse training programs which surely help strengthen both your personal and professional skills
+Chia sẻ
+0

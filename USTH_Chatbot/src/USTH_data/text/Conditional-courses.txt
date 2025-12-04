@@ -1,0 +1,18 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/general-education-department-ged/training-ged/conditional-courses/
+Title: Conditional courses
+================================================================================
+Here's the cleaned and formatted text:
+
+**Conditional Courses**
+
+**National Defense and Security Education**
+
+| Subject Code | Subject                                    | No. of Hours |
+|--------------|--------------------------------------------|-------------|
+| QP1.001      | National Defense and Security Education | 165          |
+
+---
+
+**Additional Notes:**
+
+*   **Philosophy:** At USTH, Philosophy is the only conditional subject taught in Vietnamese. Philosophy plays an important role in the formation of worldview. (Note: The original provided text excerpt does not provide the "see more" content, only that there is additional information.)

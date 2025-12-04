@@ -1,0 +1,185 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-life-sciences/training-ls/bachelor-ls/medical-science-and-technology-mst/
+Title: Bachelor in Medical Science and Technology
+================================================================================
+# Bachelor in Medical Science and Technology (MST)
+
+## 1. GENERAL PROGRAMS
+
+**Overview:** Biomedical technologists are in high demand in Vietnamese healthcare. The MST Bachelor Program at USTH addresses this need by training highly qualified biomedical scientists and technologists.
+
+**Program Structure:**
+
+*   **Educational Orientations:**
+    *   Biomedical Sciences
+    *   Biomedical Engineering
+*   **Graduates:** Technologists, experts, and product developers in the biomedical field. They will be able to research and develop biomedical solutions for disease detection, treatment, and the integration of biological principles, biomedical engineering, biomedical electronics, regenerative medicine, computer science, and artificial intelligence. This includes research and development of rehabilitation products, biomedical instruments, and devices.
+*   **Training:** Follows the European standard (LMD).
+    *   Duration: 3 academic years (6 semesters).
+    *   Credits: 180 ECTS.
+    *   Internship: 4-6 months in clinical/research laboratories.
+
+## 2. PROGRAM CURRICULUM
+
+### II.1. Biomedical Sciences
+
+**A/ Educational Contents and Objectives**
+
+*   **Focus:** Understanding the fundamental processes of life, the human body (structure and function), and how this knowledge can be applied to medicine.
+*   **Goal:** Provide students with knowledge on disease mechanisms and factors for diagnosis, detection, and treatment.
+*   **Emphasis:** Human health from a molecular to organismal level. How cells, organs, and systems function in health and disease.
+*   **Curriculum:** Focuses on biological and clinical phenomena (facts, theories, and models).
+*   **Core Courses:** Cell biology, immunology, hematology, biochemistry, physiology, molecular biology, medical microbiology, cancer biology, stem cells, molecular markers, and molecular medicine.
+*   **Career Preparation:** Equips students to work in areas contributing to the development of new therapies.
+
+**B/ Outcomes and skills**
+
+*   Integrate key subject knowledge to understand disease pathogenesis, effects on the human body, and health maintenance.
+*   Basic understanding of disease investigation, diagnosis, prevention, treatment, and monitoring. Also, understanding product development made possible by biomedical research.
+*   Explain biomedical phenomena at various levels (molecule to organ system) in health and disease.
+*   Practical techniques and professional skills relevant to biomedical sciences.
+*   Awareness of current laboratory methods for disease investigation, detection, and treatment. Understand therapeutic strategies.
+*   Ethical and professional responsibilities in technical situations.
+*   Work effectively as part of a professional team.
+
+    **Levels of Learning Outcomes Evaluation:**
+
+    *   Level 1: Describe – Aware
+    *   Level 2: Understand – Explain
+    *   Level 3: Apply – Analyze
+    *   Level 4: Design, Develop, Create and Evaluate
+
+**C/ Career opportunities**
+
+*   **Potential Employment:**
+    *   Research and development of biomedical products (medical biotechnology, biopharmaceuticals, drug development)
+    *   Clinical, biomedical, genetics, and forensic laboratories
+    *   Biomedical research institutes/universities
+    *   Business, public health services, or consulting roles.
+    *   Consultant in biomedical policy-making organizations, managers/consultants in biomedical companies, NGOs, or intellectual law companies in the biomedical field.
+*   **Further Education:** Pursue graduate study programs in biomedical sciences.
+
+### II.2. Biomedical Engineering
+
+**A/ Educational Contents and Objectives**
+
+*   **Focus:** Improving human health and healthcare systems through innovative technologies.
+*   **Importance:** Development of high-technology medical instruments and devices for diagnosis, treatment, management, and rehabilitation. (e.g., defibrillators, endoscopes, imaging technologies, robotics).
+*   **Curriculum:** Provides broad and flexible subjects in engineering and biological science.
+*   **Interdisciplinary Approach:** Combines knowledge from Biology, Physics, Chemistry, Electronics, Robotics, Material Science, Signal and Image Processing, and Computer Science.
+*   **Goal:** Prepare students to analyze, synthesize, and link knowledge in multi-disciplinary fields, with an emphasis on quantitative approaches and methods.
+*   **Overall Aim:** Improve the understanding and control of biological processes to enhance human health.
+
+**B/ Outcomes and skills**
+
+*   Professional skills in high-tech biomedical instruments.
+*   Knowledge in medical instrumentation and devices, medical image technology, biomedical signal and image processing, biomechanics, biomaterials and bionanotechnology, AI in medicine, and rehabilitation engineering.
+*   Ability to repair, maintain, improve, and develop biomedical instrumentations and devices.
+*   Integrate biological processes and engineering knowledge.
+*   Leadership in biomedical imaging and signal processing, medical devices and rehabilitation, AI and machine learning in medicine, or patient-specific treatments.
+*   Ethical and professional responsibilities in engineering situations.
+*   Work successfully as a member of a professional team.
+
+    **Levels of Learning Outcomes Evaluation:**
+
+    *   Level 1: Identify and explain technical problems
+    *   Level 2: Formulate the process to solve the technical problems
+    *   Level 3: Apply engineering design to produce solutions and technical improvements
+    *   Level 4: Acquire and apply new knowledge in BME, evaluate new products
+
+**C/ Career opportunities**
+
+*   **Potential Employment:**
+    *   Research and development of biomedical instrumentation and devices.
+    *   Repair, maintenance, consultancy, and management in enterprises, factories, and biomedical research institutes.
+*   **Further Education:** Master's and doctoral programs in BME.
+
+**D/ Curriculum program**
+
+*   *(See the table in the original text for detailed subject and ECTS information.  This table is preserved in the final version. Note:  Optional courses are indicated in parentheses.)*
+
+    | Semester | Subject                                 | ECTS | Subject                                            | ECTS | Note                    |
+    | :------- | :-------------------------------------- | :--- | :------------------------------------------------- | :--- | :----------------------- |
+    | Semester 3 | Scientific management                   | 2    | Human Anatomy and Physiology                       | 4    | Common courses           |
+    |          | French                                   | 8    | Histology and Cytology                           | 3    |                          |
+    |          | Advanced Cellular Biology                | 3    | Basic Biochemistry II                          | 3    | Biomedical Sciences      |
+    |          | Hematology                              | 4    | Bioanlytical chemistry                           | 3    |                          |
+    |          | Principles of Immunology                | 4    | Biomolecules and Cellular Engineering              | 4    |                          |
+    |          | Numerical methods                         | 3    | Electronics                                      | 3    | Biomedical Engineering |
+    |          | Probability and Statistics              | 3    |                                                  |      |                          |
+    | Semester 4 | Molecular Biology                       | 4    | Bio-statistics                                   | 3    |                          |
+    |          | Bacteriology                              | 3    | Bioinformatics                                   | 3    | Biomedical Sciences      |
+    |          | Virology                                  | 3    | Animal Cell Biotechnology                        | 3    |                          |
+    |          | Mycology and Parasitology                 | 3    | Cancer Biology and Diagnostics                   | 4    |                          |
+    |          | Signals and Systems                       | 3    | Digital Electronics                                | 3    | Biomedical Engineering |
+    |          | Algorithm and Data Structure            | 3    | Biomedical Signals and electronic Circuits       | 4    |                          |
+    |          | Digital Signal Processing                 | 3    | Biomedical Signal Processing                     | 3    |                          |
+    |          | Programming with Python                   | 2    | Medical instrumentations I                       | 3    |                          |
+    |          | Medical Physics                           | 3    |                                                  |      |                          |
+    | Semester 5 | French                                   | 7    | Introduction to NeuroScience                     | 2    | Common courses           |
+    |          | Scientific Writing                        | 2    | Bionanotechnology                               | 3    |                          |
+    |          | Introduction to Stem Cell                 | 3    | Group project                                    | 3    |                          |
+    |          | Tissue engineering                        | 3    | Biomedical Ethics                               | 2    |                          |
+    |          | Pharmacology & Toxicology                 | 4    | Human Genetic and Diseases                     | 3    | Biomedical Sciences      |
+    |          | Introduction to Medical Biotechnology   | 3    | Basic Pathology                                  | 3    |                          |
+    |          | Biomaterials                              | 3    | Microprocessor System                          | 3    | Biomedical Engineering |
+    |          | Bio-MEMS                                  | 3    | Medical instrumentations II                      | 2    |                          |
+    | Semester 6 | Protein Engineering                       | 4    | Molecular markers for Diagnostics (Optional)     | 3    | Biomedical Sciences      |
+    |          | Molecular Medicine                        | 3    | Computational Biology (Optional)                 | 3    |                          |
+    |          | Advanced Biochemistry                     | 3    | Introduction to Medical Chemistry (Optional)     | 3    |                          |
+    |          | Biosensors                                | 3    | Computational Vision and Biological Perception (Optional) | 3    |                          |
+    |          | Artificial Intelligence and Machine Learning in Medicine | 3    | Medical Robotics and Rehabilitation (Optional)     | 3    | Biomedical Engineering |
+    |          | Biomedical signal processing and modelling | 3    | Biomechanics (Optional)                          | 3    |                          |
+    |          | Internship                                | 9    |                                                  |      |                          |
+
+## 3. MAIN PARTNERS INVOLVED IN THE MST PROGRAM
+
+**National Partners:**
+
+*   Military Medical Academy
+*   Hanoi Medical University
+*   Hanoi University of Science and Technology
+*   Military Technical Academy
+*   College of Medical Instrument and Technology
+*   National Institute of Hygiene and Epidemiology
+*   National Institute of Hematology and Blood Transfusion
+*   Saint Paul General Hospital
+*   Bach Mai General Hospital
+*   K Cancer Hospital
+*   Institute of Biotechnology – VAST
+*   Institute of Genome Research – VAST
+*   Institute of Natural Products Chemistry – VAST
+*   Institute of Marine Biochemistry – VAST
+*   Institute of Material Science – VAST
+*   Institute of Physic – VAST
+
+**International Partners:**
+
+*   Henri Mondor General Hospital, Paris, France
+*   Saint Antoine General Hospital, Paris, France
+*   Sorbonne Medical University, Paris, France
+*   UPEC University, Paris, France
+*   School of Polytechnique, Angers University, France
+*   Angers General Hospital, Angers, France
+*   Lille University, Lille, France
+*   Toulouse University, Toulouse, France
+*   Lyon 1 University, Lyon, France
+*   Montpellier University, Montpellier, France
+*   Aix-Marseille University, Marseille, France
+*   National Tsing Hua University, Taiwan
+*   National Yang-Ming University, Taiwan
+*   National Chung Cheng University, Taiwan
+*   National Cheng Kung University, Taiwan
+*   Mahidol University, Thailand
+
+## 4. CONTACT
+
+*   **About the training program:**
+    *   Department of Life Sciences (LS)
+    *   Tel: (+84-24) 3212 1576
+    *   Email: ls\_dept@usth.edu.vn
+    *   Add: Room 307, 3rd floor, A21 building, University of Science and Technology of Hanoi
+*   **About Admission:**
+    *   Department of Academic Affairs (DAA)
+    *   Tel: ( + 84-24) 7772 7748
+    *   Email: admission@usth.edu.vn
+    *   Add: Room 102, 1st floor, A21 building, University of Science and Technology of Hanoi

@@ -1,0 +1,38 @@
+URL: https://usth.edu.vn/en/dr-vu-cam-tu-5036/
+Title: Dr. Vu Cam Tu
+================================================================================
+**Qualifications**
+
+*   **2005 – 2009:** Bachelor of Science in Analytical Chemistry, Hanoi University of Science
+*   **2010 – 2011:** Master of Science in Pharmaceutical Chemistry, University of Rennes I, France
+*   **2014 – 2017:** Ph.D. in Soil – Water and Environment, University of Limoges, France
+
+**Teaching Interests**
+
+*   **Bachelor Program:**
+    *   Environmental Analytical Chemistry
+    *   Chemical Engineering
+    *   Analytical Separation Methods
+    *   English in Chemistry
+*   **Master Program:**
+    *   Samplers & Sensors
+
+**Research Interests**
+
+*   Analytical Chemistry, Environmental Chemistry
+*   Evaluations of chemical toxicology in environments (heavy metals, pharmaceuticals, pesticides, herbicides, etc.) and treatment methods.
+
+**Publications**
+
+*   **2022**
+    *   Vu Cam Nhung, Nguyen Ngoc Tien, Dau Thi Ngoc Nga, Dau Thi Ngoc Nga, Nguyen Thi Thanh Ngan, Vu Cam Tu, Vu Thi Thu. (2022). Facile preparation of highly uniform and stable AuNPs/ rGO‑PEDOT:PSS hybrid film for electrochemical detection of pharmaceutical residue in water. *J Nanopart Res*, 24-34. [https://doi.org/10.1007/s11051-022-05416-4](https://doi.org/10.1007/s11051-022-05416-4)
+    *   Thi Mai Huong Nguyen, Thi Phuong Quynh Le, Vinh Van Hoang, Cam Tu Vu. (2022). Biodegradable and Seasonal Variation of Organic Carbon Affected by Anthropogenic Activity: A Case in Xuan Thuy Mangrove Forest, North Vietnam. *Water*, 14(773). [https://doi.org/10.3390/w14050773](https://doi.org/10.3390/w14050773)
+*   **2021**
+    *   Thi Mai Huong Nguyen, Thi Phuong Quynh Le, Vinh Van Hoang, Nhu Da Le, Cam Tu Vu & Thi Thuy Duong. (2021). Seasonal and spatial variation in biodegradability of organic carbon along the Red River, Vietnam. *Carbon Management*, 12(5). [https://doi.org/10.1080/17583004.2021.1980110](https://doi.org/10.1080/17583004.2021.1980110)
+    *   Cam Tu Vu; Phuong Thu Le; Dinh Binh Chu; Van Hoi Bui; Lan Anh Phung Thi; Hoang Yen Nguyen Le; Jérôme Labanowski; Leslie Mondamert; Marine Herrmann; Philippe Behra. (2021). One-step purification/extraction method to access glyphosate, glufosinate, and their metabolites in natural waters. *Journal of Chromatography A*, 462188. [https://doi.org/10.1016/j.chroma.2021.462188](https://doi.org/10.1016/j.chroma.2021.462188)
+    *   Cao Thi Thanh, Nguyen Hai Binh, Phan Nguyen Duc Duoc, Vu Thi Thu, Pham Van Trinh, Nguyen Ngoc Anh, Nguyen Van Tu, Nguyen Viet Tuyen, Nguyen Van Quynh, Vu Cam Tu, Bui Thi Phuong Thao, Pham Duc Thang, Hiroya Abe, Nguyen Van Chuc. (2021). Electrochemical Sensor Based on Reduced Graphene Oxide/Double-Walled Carbon Nanotubes/Octahedral Fe3O4/Chitosan Composite for Glyphosate Detection. *Bulletin of Environmental Contamination and Toxicology*, 3374. [https://doi.org/10.1007/s00128-021-03179-7](https://doi.org/10.1007/s00128-021-03179-7)
+    *   Bui Van Hoi, Cam-Tu Vu, Lan-Anh Phung-Thi, Thao Thi Nguyen, Phuong Thanh Nguyen, Huong Mai, Phuong-Thu Le, Thanh-Hien Nguyen, Dao Thanh Duong, Hue Nguyen Thi, Dung Le-Van, and Dinh Binh Chu. (2021). Determination of Pharmaceutical Residues by UPLC-MS/MS. Method: Validation and Application on Surface Water and Hospital Wastewater. *Journal of Analytical Methods in Chemistry*, Volume 2021, Article ID 6628285. [https://doi.org/10.1155/2021/6628285](https://doi.org/10.1155/2021/6628285)
+*   **2020**
+    *   Ngoc-Lien Nguyen, Cam-Tu Vu, Hien-Minh To, Hai-Dang Nguyen, Tien-Dat Nguyen, and Kieu-Oanh Nguyen Thi. (2020). The Interactions among the Heavy Metals in Soils and in Weeds and Their Antioxidant Capacity under the Mining Activities in Thai Nguyen Province, Vietnam. *Journal of Chemistry*, Volume 2020, Article ID 8010376. [https://doi.org/10.1155/2020/8010376](https://doi.org/10.1155/2020/8010376)
+*   **2019**
+    *   Nam Vu Duc, Trung Nguyen Quang, Thuy Le Minh, Xuyen Nguyen Thi, Tri Manh Tran, Hai Anh Vu, Lan Anh Nguyen, Tien Doan Duy, Bui Van Hoi, Cam Tu Vu, Dung Le Van, Lan Anh Phung Thi, Hong An Vu Thi, and Dinh Binh Chu. (2019). Multiresidue Pesticides Analysis of Vegetables in Vietnam by ultrahigh-performance liquid chromatography in combination with high-resolution mass spectrometry (UPLC-obitrap MS). *Journal of Analytical Methods in Chemistry*, Volume 2019, Article ID 3489634. [https://doi.org/10.1155/2019/3489634](https://doi.org/10.1155/2019/3489634)

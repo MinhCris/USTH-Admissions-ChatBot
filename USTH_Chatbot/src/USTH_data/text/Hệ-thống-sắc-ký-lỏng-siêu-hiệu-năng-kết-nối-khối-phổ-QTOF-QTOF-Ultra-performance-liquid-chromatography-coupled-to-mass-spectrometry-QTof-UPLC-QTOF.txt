@@ -1,0 +1,35 @@
+URL: https://usth.edu.vn/he-thong-sac-ky-long-sieu-hieu-nang-ket-noi-khoi-pho-qtof-qtof-ultra-performance-liquid-chromatography-coupled-to-mass-spectrometry-qtof-uplc-qtof-16614/
+Title: Hệ thống sắc ký lỏng siêu hiệu năng kết nối khối phổ QTOF / QTOF Ultra performance liquid chromatography coupled to mass spectrometry QTof UPLC-QTOF
+================================================================================
+Hệ thống sắc ký lỏng siêu hiệu năng kết nối khối phổ QTOF / QTOF Ultra performance liquid chromatography coupled to mass spectrometry QTof UPLC-QTOF
+Model: Xevo G3 QTof
+Hãng sản xuất: Waters Corporation
+Xuất xứ: UK, USA, Singapore
+Chức năng
+– Hệ thống chuẩn khối online trong khi chạy mẫu: Công cụ chuẩn khối với đầu ion hóa hai kênh (1 kênh cho mẫu và một kênh cho dung dịch chuẩn khối):
++ Chuẩn khối hoàn toàn tự động, lập trình trên phần mềm
++ Tích hợp sẵn dung dịch chuẩn khối trong hệ thống
+– Mang đến sự bền bỉ khi thực hiện phân tích các mẫu phức tạp với nguồn ion hóa Turbo V (nhiệt độ cao tới 7500C)
+– Hệ thống khối phổ phân giải cao được thiết kế để thực hiện phân tích xét nghiệm hàng ngày các ứng dụng trong thực phẩm, môi trường, pháp y, dược phẩm, hợp chất tự nhiên, y sinh, với 3 phương pháp phân tích đồng thời trên cùng một hệ thống và trong cùng một lần phân tích:
++ Phân tích định lượng (Quantitation)
++ Phân tích định lượng (Quantitation) và định danh (Targeted Identification)
++ Phân tích sàng lọc (Non-targeted Screening)
+Ứng dụng
+Các hướng ứng dụng chính bao gồm:
+– Phân tích định lượng tương tự hệ thống ba tứ cực.
+– Phân tích định lượng và định danh đồng thời
+– Phân tích sàng lọc phát hiện các độc chất, chất cấm, chất cần kiểm soát chưa biết trong mẫu (unknow screening).
+– Phân tích xác nhận các độc tố và chất cấm trong danh mục kiểm soát thường quy và các chất hiện không trong danh mục kiểm soát (chất chưa biết) dựa trên hệ thống QTOF cho kết quả số khối chính xác và so sánh với các thư viện phổ khối chính xác
+– Phân tích đồng thời định danh và định lượng các chất có định hướng (target compounds) và các chất không định hướng (non-target compounds).
+– Cho phép xây dựng và hoàn thiện cơ sở dữ liệu phân giải cao các độc tố cũng như các chất cần kiểm soát.
+– Cho phép xây dựng lưu mẫu dưới dạng dữ liệu điện tử dựa trên việc thu nhận phổ MSMS giảm thiểu việc lưu mẫu truyền thống và cho phép kiểm tra lại mẫu đối chiếu cho các mục đích khác nhau.
+– Kiểm soát các nhóm độc tố và chất cấm trong thực phẩm/ môi trường/ pháp y/ hình sự như: Chất gây nghiện, thuốc bảo vệ thực vật, kháng sinh, hormone tăng trưởng, độc tố vi nấm, chất cấm pháp y…
+– Cho phép xây dựng nhanh chóng phổ của dược liệu hay các nguyên liệu y học cổ truyền.
+– Cho phép phân loại, phân tích nguồn gốc dựa trên chỉ dấu hóa học.
+Thông tin liên hệ
+Phòng Quản trị thiết bị
+Tel: (+84-24) 37 91 8510
+Email: emd@usth.edu.vn
+Địa chỉ: Phòng 718, tầng 7, tòa A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0

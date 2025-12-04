@@ -9,6 +9,7 @@ COLLECTION_NAME = "chatbot_collection"
 def init_milvus():
     # Kết nối đến Milvus
     connections.connect(host=MILVUS_HOST, port=MILVUS_PORT)
+    # milvus_client = MilvusClient(uri="./milvus_demo.db")
 
     # Kiểm tra nếu collection đã tồn tại
     if utility.has_collection(COLLECTION_NAME):
@@ -34,7 +35,8 @@ def init_milvus():
     return collection
 
 
-collection = init_milvus()
+# collection = init_milvus()
+collection = None
 
 
 def insert_embeddings(doc_id, embedding):
@@ -70,13 +72,13 @@ def search_embeddings(query_embedding, top_k=5):
     )
     return results[0]
 
-client = MilvusClient(
-    uri="http://localhost:19530"
-)
-res = client.list_collections()
-res = client.describe_collection(
-    collection_name="langchain_milvus"
-)
+# client = MilvusClient(
+#     uri="http://localhost:19530"
+# )
+# res = client.list_collections()
+# res = client.describe_collection(
+#     collection_name="langchain_milvus"
+# )
 # res = client.get_load_state(
 #     collection_name=COLLECTION_NAME
 # )
@@ -84,7 +86,7 @@ res = client.describe_collection(
 #     collection_name=COLLECTION_NAME,
 #     ids=["7c6a663592f3d8434cd1f848dc45a9c6"]
 # )
-print(res)
+# print(res)
 
 # collection = init_milvus()
 # print(collection.schema)                # Return the schema.CollectionSchema of the collection.

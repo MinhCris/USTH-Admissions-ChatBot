@@ -1,0 +1,38 @@
+URL: https://usth.edu.vn/en/opus-match-mylong-manual-qa-engineers-7995/
+Title: OPUS MATCH - MyLong Manual QA Engineers
+================================================================================
+OPUS MATCH – MyLong Manual QA Engineers
+MyLong is at the forefront of creating innovative solutions in an ever-changing staffing marketplace. With mobile-first applications and seamless integrations, we provide companies with scalable tools designed to manage entire workforces. MyLong makes it easy for companies to post jobs, match supply/demand, and offer actionable analytics to expand in ways previously unattainable. Headquartered in Silicon Valley, with engineering talent worldwide, and funded by visionaries reshaping the future of work, we are a focused team looking to expand. We are hiring and would love to hear from you!
+Our engineering & product team focuses on hiring amazing people who seek high autonomy and ownership. As an early engineer at Mylong, you’ll be working on a wide variety of projects, from designing and optimizing the features our clients need to strategizing on product design that will contribute to the future of work!
+Job description
+Perform testing on different platforms: Website, Mobile, API services
+Perform functionality and regression test for each release and follow up with development team about bugs found
+Identify bugs, report bugs, prioritize and track issues; report test results and task progress to project/product managers
+Identify problems in the production environment and elevate issues as necessary
+Monitor release as well as play an active role in researching post-release issues
+Analyze Information / Requirement / User Stories
+Review and feedback on Design
+Create and execute test cases (Test plan, Test cases / Checklist, Test report)
+Job requirements
+At least 1+ year experience in Software testing
+Experience in relational database concepts and SQL queries
+Experience in testing mobile apps (iOS & Android) and web apps
+Be able to provide testing estimations for projects
+Good problem solving and communication skills
+Good team player who is adaptable, self-motivated and eager to learn
+Good at teamwork
+Major in Information Technology (University/College).
+Knowledge of web services/API.
+Experience in the performance test
+Logical thinking in Business requirement
+Benefits
+:
+Comparative Salary
+13th-month bonus
+Annual Leave: 12 days/per year
+Sick Leave: 6 days/per year
+Remote work
+Merit-based performance review
+For more information, please contact via link : https://mylong.io/contact-us
+Chia sẻ
+0

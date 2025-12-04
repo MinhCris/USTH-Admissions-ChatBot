@@ -1,0 +1,25 @@
+URL: https://usth.edu.vn/en/dr-tran-thi-thanh-tam-6830/
+Title: Dr. Tran Thi Thanh Tam
+================================================================================
+**Qualifications**
+
+*   **2010:** Bachelor in Biotechnology, Đại học Khoa học Tự nhiên Hà Nội
+*   **2012:** Master in Biotechnology – Pharmacology, University of Science and Technology of Hanoi
+*   **2016:** PhD in Bioinformatics/Genomics, University of Aix-Marseille
+
+**Research Interests**
+
+*   Investigating the association between the human gut microbiome and diseases, dietary supplements, and lifestyle using 16S rRNA gene sequencing.
+*   Performing whole-genome sequencing analysis and comparative genomics of antibiotic-resistant bacteria and bacteria with industrial interest.
+
+**Selected Publications**
+
+*   Tosti, E., Almeida, A.S., **Tran, T.T.**, e Silva, M.B., Broin, P.Ó., Dubin, R., Chen, K., Beck, A.P., Mclellan, A.S., and Vilar-Sanchez, E. (2022). Loss of MMR and TGFBR2 increases the susceptibility to microbiota-dependent inflammation-associated colon cancer. *Cellular and Molecular Gastroenterology and Hepatology*.
+*   Ralston, J.C., Mitchelson, K.A., Lynch, G.M., **Tran, T.T.**, Wang, H., Strain, C.R., Lenighan, Y.M., Kennedy, E.B., Stanton, C., and McGillicuddy, F.C. (2021). Microbiome Transfer Partly Overrides Lack of IL‐1RI Signaling to Alter Hepatic but not Adipose Tissue Phenotype and Lipid Handling following a High‐Fat Diet Challenge. *Molecular Nutrition & Food Research* 65, 2000202.
+*   Ntemiri, A., Ghosh, T.S., Gheller, M.E., **Tran, T.T.**, Blum, J.E., Pellanda, P., Vlckova, K., Neto, M.C., Howell, A., and Thalacker-Mercer, A. (2020). Whole Blueberry and Isolated Polyphenol-Rich Fractions Modulate Specific Gut Microbes in an In Vitro Colon Model and in a Pilot Study in Human Consumers. *Nutrients* 12, 2800.
+*   **Tran, T.T.**, Corsini, S., Kellingray, L., Hegarty, C., Le Gall, G., Narbad, A., Müller, M., Tejera, N., O’Toole, P.W., and Minihane, A.-M. (2019). APOE genotype influences the gut microbiome structure and function in humans and mice: relevance for Alzheimer’s disease pathophysiology. *The FASEB Journal* 33, 8221-8231.
+*   McCann, A., Jeffery, I.B., Ouliass, B., Ferland, G., Fu, X., Booth, S.L., **Tran, T.T.**, O’Toole, P.W., and O’Connor, E.M. (2019). Exploratory analysis of covariation of microbiota-derived vitamin K and cognition in older adults. *The American journal of clinical nutrition* 110, 1404-1415.
+*   **Tran, T.T.**, Cousin, F.J., Lynch, D.B., Menon, R., Brulc, J., Brown, J.R.-M., O’Herlihy, E., Butto, L.F., Power, K., and Jeffery, I.B. (2019). Prebiotic supplementation in frail older people affects specific gut microbiota taxa but not global diversity. *Microbiome* 7, 1-17.
+*   **Tran, T.T.**, Mangenot, S., Magdelenat, G., Payen, E., Rouy, Z., Belahbib, H., Grail, B.M., Johnson, D.B., Bonnefoy, V., and Talla, E. (2017). Comparative genome analysis provides insights into both the lifestyle of Acidithiobacillus ferrivorans strain cf27 and the chimeric nature of the iron-oxidizing Acidithiobacilli genomes. *Frontiers in microbiology* 8, 1009.
+*   Valette, O., **Tran, T.T.**, Cavazza, C., Caudeville, E., Brasseur, G., Dolla, A., Talla, E., and Pieulle, L. (2017). Biochemical function, molecular structure and evolution of an atypical thioredoxin reductase from Desulfovibrio vulgaris. *Frontiers in microbiology* 8, 1855.
+*   **Tran, T.T.**, Belahbib, H., Bonnefoy, V., and Talla, E. (2016). A comprehensive tRNA genomic survey unravels the evolutionary history of tRNA arrays in prokaryotes. *Genome biology and evolution* 8, 282-295.

@@ -1,0 +1,32 @@
+URL: https://usth.edu.vn/chuong-trinh-tieng-anh-khoa-hoc-1029/
+Title: Chương trình tiếng Anh khoa học
+================================================================================
+Chương trình tiếng Anh khoa học
+Mục đích chính của khóa học nhằm giúp sinh viên có thể làm quen với các thuật ngữ khoa học bằng tiếng Anh. Chương trình cũng giúp sinh viên có thể củng cố vững chắc các kiến thức của các môn khoa học (toán, vật lý, hóa học, sinh học và tin học) đã được dạy trong chương tình phổ thông. Hơn nữa, chương trình học cũng sẽ đưa thêm các kiến thức nền tảng của khoa học, nhằm giúp đỡ các bạn sinh viên có thể sẵn sàng theo học chương trình đại cương B1.
+Tùy thuộc vào đặc điểm của từng môn học, các môn học thường được chia làm ba phần chính: lý thuyết, bài tập và thực hành. Trong phần lý thuyết, các bạn sinh viên sẽ được củng cố và tóm tắt toàn bộ kiến thức đã được học tại chương trình cấp 3 bằng tiếng Anh. Ngoài ra, các bạn sinh viên cũng được học nâng cao một phần kiến thức khoa học nhằm giúp đỡ các bạn sinh viên có thể thu nhận kiến thức nhanh hơn với các chương trình học của năm thứ nhất. Đối với giờ bài tập, các bạn sinh viên có thời gian để làm bài và giải đáp các thắc mắc gặp phải trong giờ lý thuyết với sự giúp đỡ của các giảng viên. Phần thực hành, các bạn sinh viên sẽ được tìm hiểu kỹ hơn bằng trực quan về các kiến thức đã được học trong phần lý thuyết và bài tập. Ngoài ra với phần thực hành, sinh viên sẽ được trang bị sâu hơn các kỹ năng trong phòng thí nghiệm như kỹ năng an toàn, thực hành với các hợp chất hóa học, tìm hiểu về các quá trình vật lý, sinh học hay tin học.
+Mã môn học
+Môn học
+Số tín chỉ
+Thời lượng (giờ)
+MAT0.001
+Toán học
+4
+40
+PHY0.001
+Vật lý
+4
+40
+CHE0.001
+Hóa học
+4
+40
+BIO0.001
+Sinh học
+4
+40
+ICT0.001
+Tin học
+4
+40
+Chia sẻ
+0

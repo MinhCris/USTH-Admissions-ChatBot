@@ -1,0 +1,85 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2019-20436/
+Title: Các công bố khoa học năm 2019
+================================================================================
+Các công bố khoa học năm 2019
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2019 của Khoa.
+Thiem Hoang,
+Ngo Duy Tung
+, 2019: Chemistry on Rotating Grain Surfaces: Ro-thermal Desorption of Molecules from Ice Mantles. The Astrophysical Journal, 885, 125,
+https://doi.org/10.3847/1538-4357/ab4810
+.
+Pham-Thanh, H., R. van der Linden,
+T. Ngo-Duc
+, Q. Nguyen-Dang, A. H. Fink, T. Phan-Van, 2019: Predictability of the rainy season onset date in Central Highlands of Vietnam,
+International Journal of Climatology
+, doi: 10.1002/joc.6383.
+Thi Lan Anh, D.
+and F. Aires, 2019: River discharge estimation based on satellite water extent and topography – An application over the Amazon.
+J. Hydrometeor.
+, 0,
+https://doi.org/10.1175/JHM-D-18-0206.1
+Trinh-Tuan, L., J. Matsumoto,
+T. Ngo-Duc
+, M.I. Nodzu, T. Inoue, 2019: Evaluation of Satellite Precipitation Products over Central Vietnam.
+Progress in Earth and Planetary Science
+, 6:54.
+https://doi.org/10.1186/s40645-019-0297-7
+.
+Nodzu, M.I., J. Matsumoto, L. Trinh-Tuan,
+T. Ngo-Duc
+, 2019: Performance of Global Satellite Mapping of Precipitation estimate and its dependence on wind over Northern Vietnam.
+Progress in Earth and Planetary Science
+, 6:58.
+https://doi.org/10.1186/s40645-019-0296-8
+.
+David A. Neufeld, Curtis DeWitt, Pierre Lesaffre, Sylvie Cabrit, Antoine Gusdorf,
+Le Ngoc Tram
+, and Matthew Richter, 2019: SOFIA/EXES observations of warm H2 at high spectral resolution: Witnessing para-to-ortho conversion behind a molecular shock wave in HH7. “The Astrophysical Journal Letters, 878:L18”,
+https://doi.org/10.3847/2041-8213/ab2249
+Thiem Hoang,
+Le Ngoc Tram
+, Hyeseung Lee, and Sang-Hyeon Ahn, 2019: Rotational disruption of dust grains by radiative torques in strong radiation fields. “Nature Astronomy”,
+https://doi.org/10.1038/s41550-019-0763-6
+Thiem Hoang,
+Le Ngoc Tram
+, 2019: Dust rotational dynamics in C-shocks: Rotational disruption of nanoparticles by stochastic mechanical torques and spining dust emission. “The Astrophysical Journal”, 877:36,
+https://doi.org/10.3847/1538-4357/ab1845
+Tangang, F., Je. Santisirisomboon, L. Juneng, E. Salimun, J. Chung, Supari, F. Cruz,
+T. Ngo-Duc
+, P. Singhruck, Ja. Santisirisomboon, W. Wongsaree, K. Promjirapawat, Y. Sukamongkol, R. Srisawadwong, D. Setsirichok, G. Narisma, S. T. Ngai, T. Phan-Van, E. Aldrian, D. Gunawan, G. Nikulin, H. Yang, 2019: Projected future changes in mean precipitation over Thailand based on multi-model regional climate simulations of CORDEX Southeast Asia.
+International Journal of Climatology
+, 1-24.
+https://doi.org/10.1002/joc.6163
+De Laubier-Longuet Marx, N., E. Espagne and
+T. Ngo-Duc
+, 2019: Non-linear Impacts of Climate Change on Income and Inequality in Vietnam,
+AFD Research Paper Series
+, 101, 35 pp.. ISSN: 2492 – 2846.
+https://www.afd.fr/en/non-linear-impacts-climate-change-income-and-inequality-vietnam
+Trinh-Tuan, L., R.T. Konduru, T. Inoue,
+T. Ngo-Duc
+, J. Matsumoto, 2019: Autumn rainfall increasing trend in South Central Vietnam and its association with changes in Vietnam’s East Sea surface temperature.
+Geographical reports of Tokyo Metropolitan University
+, 54, 11-22. ISSN: 0386-8710.
+Pham-Duc, B.
+; Papa, F.; Prigent, C.; Aires, F.; Biancamaria, S.; Frappart, F., 2019: Variations of Surface and Subsurface Water Storage in the Lower Mekong Basin (Vietnam and Cambodia) from Multisatellite Observations. Water 2019, 11(1), 75,
+https://doi.org/10.3390/w11010075
+Trinh-Tuan, L.,
+T. Ngo-Duc
+*, J. Matsumoto, F.T. Tangang, L. Juneng, F. Cruz, G. Narisma, J. Santisirisomboon, T. Phan-Van, D. Gunawan, E. Aldrian, 2018: Application of Quantile Mapping Bias Correction for Mid-future Precipitation Projections over Vietnam, SOLA, 2019, Vol. 15, 1-4(TBA), doi:10.2151/sola.2019-001
+Nguyen-Thi, T.,
+T. Ngo-Duc
+, T. Phan-Van, 2019: Performance of SEACLID/CORDEX-SEA multi-model experiments in simulating temperature and rainfall in Vietnam. Vietnam Journal of Earth Sciences, 41(4), 374-387, doi: 10.15625/0866-7187/41/4/14259.
+[in Vietnamese] Nguyễn Thị Tuyết,
+Ngô Đức Thành
+, Phan Văn Tân, 2019: Biến đổi nhiệt độ và lượng mưa trong thế kỷ 21 trên khu vực Đông Nam Á theo dự tính đa mô hình SEACLID/CORDEX-SEA (Projected Temperature and Rainfall Changes in Southeast-Asia and Vietnam based on the SEACLID/CORDEX-SEA Multi-model Experiments). Tạp chí Khoa học Biến đổi Khí hậu (Journal of Climate Change Science, ISSN 2525-2496), 11, 49-59.
+[in Vietnamese] Đinh Bá Duy,
+Ngô Đức Thành
+, Trần Quang Đức, Phan Văn Tân, 2019: Dự báo hạn mùa số lượng xoáy thuận nhiệt đới trên Biển Đông bằng các mô hình thống kê. Tạp chí Khoa học ĐHQG HN, Chuyên san Các khoa khọc Trái đất và Môi trường. (Seasonal predictions ofthe number of tropical cyclones in the Vietnam East Sea using statistical models, VNU Journal of Science: Earth and Environmental Sciences), 35(2), 45-57.
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

@@ -1,0 +1,51 @@
+URL: https://usth.edu.vn/en/assoc-prof-ngo-quang-minh-6539/
+Title: Assoc. Prof. Ngo Quang Minh
+================================================================================
+**Qualifications**
+
+*   **2006 – 2011:** Ph.D. in Electrical and Computer Engineering, Ajou University, Suwon, Korea.
+*   **2003 – 2005:** Master's in Electronics and Telecommunications, University of Engineering and Technology, VNU, Vietnam.
+*   **1995 – 2000:** Engineer, School of Information & Communication Technology, Hanoi University of Science and Technology, Vietnam.
+
+**Research Interests**
+
+Understanding the theory, simulation, and experimental applications of micro- and nano-photonic/electronic structures in the visible and near-infrared spectral regions for optical/opto-electronic devices, specifically focusing on photonic crystals, plasmonics, and electronic nanostructures.
+
+**Publications**
+
+*   **Google Scholar:** [https://scholar.google.com/citations?user=bxFN6y0AAAAJ&hl=en](https://scholar.google.com/citations?user=bxFN6y0AAAAJ&hl=en)
+
+*   Van Tang Nguyen, Frédéric Mazaleyrat, Florent Calvayrac, Quang Minh Ngo, and Nirina Randrianantoandro, “Investigation on magnetic properties of mechanically alloyed τ-MnAlC with Fe addition,” *Journal of Magnetism and Magnetic Materials* 546, 168892 (2022).
+*   Thu Trang Hoang, Thanh Son Pham, Xuan Bach Nguyen, Huu Tu Nguyen, Khai Q. Le, and Quang Minh Ngo, “High contrast and sensitive near-infrared refractive index sensors based on metal-dielectric-metal plasmonic metasurfaces,” *Physica B: Condensed Matter* 631, 413469 (2022).
+*   Le Thi Hong Hiep, Thanh Son Pham, Bui Xuan Khuyen, Bui Son Tung, Quang Minh Ngo, Nguyen Thi Hien, Nguyen Thai Minh, and Vu Dinh Lam, “Enhanced transmission efficiency of magneto-inductive wave propagating in non-homogeneous 2-D magnetic metamaterial array,” *Physica Scripta* 97, 025504 (2022).
+*   Thu Trang Hoang, Thanh Son Pham, Xuan Bach Nguyen, Khai Q. Le, Quang Minh Ngo, “Effects of size and surrounding medium on whispering-gallery-mode lasers in Er3+-doped silica microspheres,” *Optical and Quantum Electronics* 54(3), 8345 (2022).
+*   Thanh Son Pham, Bui Xuan Khuyen, Bui Son Tung, Thu Trang Hoang, Van Dai Pham, Quang Minh Ngo, and Vu Dinh Lam, “Enhanced efficiency of asymmetric wireless power transmission using defects in 2D magnetic metamaterials,” *Journal of Electronic Materials* 50(2), 443-449 (2021).
+*   Thu Trang Hoang, Van Dai Pham, Van An Nguyen, Thanh Son Pham, Khai Q. Le, and Quang Minh Ngo, “Numerical investigation of comb-like optical filters based on guided-mode resonances enabled in thick slab waveguide gratings,” *Journal of the Optical Society of America B* 38(4), 1317-1324 (2021).
+*   Quang Minh Ngo, Thu Trang Hoang, Thanh Son Pham, and Khai Q. Le, “Refractive index biosensing using near UV metal-dielectric-metal nanostructured arrays: Fabrication and simulation,” *Journal of the Optical Society of America B* 38(6), 2075-2081 (2021).
+*   Thanh Son Pham, Thao Duy Nguyen, Bui Son Tung, Bui Xuan Khuyen, Thu Trang Hoang, Quang Minh Ngo, Le Thi Hong Hiep, Vu Dinh Lam, “Optimal frequency for magnetic resonant wireless power transfer in conducting medium,” *Scientific Reports* 8, 18690 (2021).
+*   Nguyen Van Sau, Quang Minh Ngo, Gauthier Eppe, Ngoc Quyen Tran, Nguyen Thi Phuong Anh, Tan Tai Nguyen, “Enhanced sensitivity and detection of near-Infrared refractive index sensor with plasmonic multilayers,” *Sensors* 2021(21), 7056 (2021).
+*   Tan Tai Nguyen, Quang Minh Ngo, Ngoc Quyen Tran, Dang Khoa Vo Nguyen, Thang Bach Phan, “Enhanced birefringence for refractometric optical fiber sensor with titanium oxide,” *Photonics and Nanostructures – Fundamentals and Applications* 47, 100973 (2021).
+*   Han-Wen Cheng, Shu-Yan Xue, Jing Li, Justine S. Gordon, Shan Wang, Nina R. Filippone, Quang Minh Ngo, and Chuan-Jian Zhong, “Assessing plasmonic nanoprobes in electromagnetic field enhancement for SERS detection of biomarkers,” *Sensors* 2021(21), 8345 (2021).
+*   Duong Thi Giang, Thanh Son Pham, Quang Minh Ngo, Van Tang Nguyen, Tran Quoc Tien, and Pham Hong Duong, “An alternative approach for high uniformity distribution of indoor lighting LED,” *IEEE Photonics Journal* 12(2), 7100810 (2020).
+*   Shobhit K. Patel, Shreyas Charola, Juveriya Parmar, Mayur Ladumor, Quang Minh Ngo, and Vigneswaran Dhasarathan, “Broadband and efficient graphene solar absorber using periodical array of C-shaped metasurface,” *Optical and Quantum Electronics* 52, 250 (2020).
+*   Sukhbir Singh, Surinder Singh, Quang Minh Ngo, and Amin Malek Mohammadi, “Analysis of all-optical wavelength converter based on FWM effect in HNLF for coherent 100 Gbps dual-polarized DQPSK signal,” *Optical Fiber Technology* 59, 102323 (2020).
+*   Nguyen Van Sau, Quang Minh Ngo, Thang Bach Phan, Ngoc Quyen Tran, and Tan Tai Nguyen, “Optical biosensor using near infrared laser for enhancement of detection accuracy,” *Journal of Electronic Materials* 49, 7420-7426 (2020).
+*   Thom Nguyen Thi, Thanh Dinh Thi Mai, Nam Pham Thi, Phuong Nguyen Thu, Van Vu Thi Hai, and Minh Ngo Quang, “Enhanced anti-corrosion protection of carbon steel with silica-polypyrrole-dodecyl sulfate incorporated into epoxy coating,” *Journal of Electronic Materials* 48(6), 3931-3938 (2019).
+*   Van An Nguyen, Van Dai Pham, Thi Hong Cam Hoang, Huu Thang Le, Thu Trang Hoang, Quang Minh Ngo, and Van Hoi Pham, “A quantitative analysis of the whispering-gallery-mode lasers in Er3+-doped silica glass microspheres towards integration in SOI slotted photonic crystal waveguides,” *Optics Communications* 440, 14-20 (2019).
+*   A. Esther Lidiya, R. Vasantha Jayakantha Raja, Van Dai Pham, Quang Minh Ngo, D. Vigneswaran, “Detecting hemoglobin content blood glucose using surface plasmon resonance in D-shaped photonic crystal fiber,” *Optical Fiber Technology* 50, 132-138 (2019).
+*   Bui Trung Thanh, Nguyen Van Sau, Heongkyu Ju, Mohammed J. K. Bashir, Hieng Kiat Jun, Thang Bach Phan, Quang Minh Ngo, Ngoc Quyen Tran, Tran Hoang Hai, Pham Hung Van, and Tan Tai Nguyen, “Immobilization of protein A on monodisperse magnetic nanoparticles for biomedical applications,” *Journal of Nanomaterials* 218471, 1-9 (2019).
+*   Sukhbir Singh, Surinder Singh, Quang Minh Ngo, and Amin Malek Mohammad, “340-Gb/s PolSK-DP-DQPSK optical orthogonal modulation format with coherent direct detection for high capacity WDM optical network,” *Optical Fiber Technology* 52, 101936 (2019).
+*   Tan Tai Nguyen, Hoa Thai Ma, Pramod Avti, Mohammed J.K. Bashir, Choon Aun Ng, Ling Yong Wong, Hien Kiat Jun, Quang Minh Ngo, and Ngoc Quyen Tran, “Adsorptive removal of iron using SiO2 nanoparticles extracted from rice husk ash,” *Journal of Analytical Methods in Chemistry* 2019, 6210240 (2019).
+*   Dilbag Singh, Surinder Singh, Vishal Sharma, Sukhbir Singh, and Quang Minh Ngo, “Design of XPM based all optical contention detection circuit at 120 Gbps,” *Optical and Quantum Electronics* 51(215), 1-9 (2019).
+*   Surinder Singh, Dilbag Singh, Vishal Sharma, Sukhbir Singh, and Quang Minh Ngo, “Design of all optical contention detection circuit based on HNLF at the data rate of 120 Gbps,” *Optical Fiber Technology* 52, 101958 (2019).
+*   Mohit Sharma, Vigneswaran Dhasarathan, Julia S. Skibina, Murugan Senthil Mani Rajan, S. Konar, Thu Trang Hoang, and Quang Minh Ngo, “Giant nonlinear AlGaAs-doped glass photonic crystal fibers for efficient soliton generation at femtojoule energy,” *IEEE Photonics Journal* 7102411, 1-11 (2019).
+*   Thu Trang Hoang, Quang Minh Ngo, Dinh Lam Vu, and Hieu P.T.Nguyen, “Controlling Fano resonances in multilayer dielectric gratings towards optical bistable devices,” *Scientific Reports* 8, 16404 (2018).
+*   Thu Trang Hoang, Quang Minh Ngo, Dinh Lam Vu, Khai Q. Le, Truong Khang Nguyen, and Hieu P. T. Nguyen, “Induced high-order resonance linewidth shrinking with multiple coupled resonators in silicon-organic hybrid slotted two-dimensional photonic crystals for reduced optical switching power in bistable devices,” *Journal of Nanophotonics* 12(1), 016014 (2018).
+*   Van An Nguyen, Quang Minh Ngo, and Khai Q. Le, “Efficient color filters based on Fano-like guided-mode resonances in photonic crystal slabs,” *IEEE Photonics Journal* 10(1), 2796566 (2018).
+*   Quang Minh Ngo, Ying-Lung D. Ho, Jon R. Pugh, Andrei Sarua, and Martin J. Cryan, “Enhanced UV/blue fluorescent sensing using metal-dielectric-metal aperture nanoantenna arrays,” *Current Applied Physics* 18(7), 793-798 (2018).
+*   Huy Bui, Van Hoi Pham, Van Dai Pham, Thi Hong Cam Hoang, Thanh Binh Pham, Thuy Chi Do, Quang Minh Ngo, and Thuy Van Nguyen, “Determination of low solvent concentration by nano-porous silicon photonic sensors using volatile organic compound method,” *Environment Technology* 1-9 (2018).
+*   Zakiya Skeete, Han-Wen Cheng, Jing Li, Christian Salazar, Winny Sun, Quang Minh Ngo, Liqin Lin, Jin Luo, and Chuan-Jian Zhong, “Assessing interparticle spatial characteristics of DNA-linked core-shell nanoparticles with or without magnetic cores in surface enhanced Raman scattering,” *The Journal of Physical Chemistry C* 121, 15767-15776 (2017).
+*   Thi Ngoc Tu Le, Dac Ngoc Son Luu, Quang Minh Ngo, and Thi Hanh Thu Vu, “Enhanced photocatalytic activity of TiO2 nanotubes with acid treatments,” *Journal of Nanoscience and Nanotechnology* 17(12) 9192-9197 (2017).
+*   Thi Thanh Kieu Nguyen, Quang Minh Ngo, and Truong Khang Nguyen, “Design, modeling, and numerical characteristics of the plasmonic dipole nano-antennas for maximum field enhancement,” *Applied Computational Electromagnetics Society* 32(7) 634-641 (2017).
+*   Khai Q. Le, Truong Khang Nguyen, and Quang Minh Ngo, “Nanostructured metal-insulator-metal metamaterials for refractive index biosensing applications: Design, fabrication, and characterization,” *IEEE Journal of Selected Topics in Quantum Electronics* 23(2) 6900506 (2017).
+*   Khai Q. Le, Jing Bai, Quang Minh Ngo, and Pai-Yen Chen, “Fabrication and numerical characterization of infrared metamaterial absorbers for refractometric biosensors,” *Journal of Electronic Materials* 46(1) 668-676 (2017)

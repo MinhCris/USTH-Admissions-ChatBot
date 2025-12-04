@@ -1,0 +1,52 @@
+URL: https://usth.edu.vn/en/foundation-year-program-b1-5179/
+Title: Foundation year program (B1)
+================================================================================
+**Foundation Year Program (B1)**
+
+**General Introduction**
+
+The Foundation Program, employing an innovative approach, provides USTH students with essential scientific knowledge and skills, ensuring success in any university environment. The knowledge gained in the first year facilitates a seamless transition into the specific training fields of the second and third years. The Department of General Education manages 50 credits of fundamental scientific courses within the total 60-credit Foundation Year for students across all university majors.
+
+**Courses Information**
+
+**Common Courses:** (Mandatory for all students)
+
+| Teaching Unit | Courses                  | ECTS |
+|---------------|--------------------------|------|
+| ICT           | Basic Programming        | 4    |
+|               | Introduction to Informatics | 3    |
+| MATHS         | Linear Algebra           | 4    |
+|               | Calculus I               | 4    |
+| PHYSICS       | Fundamental Physics I    | 4    |
+|               | Fundamental Physics II   | 4    |
+| BIOLOGY       | Cellular Biology         | 4    |
+|               | Genetics                 | 3    |
+| CHEMISTRY     | General Chemistry I      | 4    |
+|               | General Chemistry II     | 4    |
+| **TOTAL**     |                          | **38**|
+
+**Oriented Courses:** (12 credits selected by students based on their major)
+
+| Teaching Unit | Courses                | ECTS |
+|---------------|------------------------|------|
+| ICT           | Introduction to Algorithms | 3    |
+|               | Computer Architecture    | 3    |
+| MATHS         | Calculus II              | 3    |
+|               | Discrete Mathematics     | 3    |
+| PHYSICS       | Electromagnetism       | 4    |
+|               | Practical Physics        | 2    |
+| BIOLOGY       | Biochemistry           | 3    |
+|               | General Microbiology     | 3    |
+| CHEMISTRY     | Organic Chemistry        | 4    |
+|               | Practical Chemistry      | 2    |
+
+**Full Program Information:**
+
+*   Click [here]([insert link if available]) to view the complete program for each major. (If the link is not provided, replace with a note indicating where to find the full program information.)
+
+**Supporting Services**
+
+Access to resources to facilitate student learning:
+
+*   **Calendar:**  [https://usth.edu.vn/en/timetable-of-foundation-year-5951/](https://usth.edu.vn/en/timetable-of-foundation-year-5951/)
+*   **Moodle:**  [https://moodle.usth.edu.vn/course/index.php?categoryid=30](https://moodle.usth.edu.vn/course/index.php?categoryid=30)

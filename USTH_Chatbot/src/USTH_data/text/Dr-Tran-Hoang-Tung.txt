@@ -1,0 +1,34 @@
+URL: https://usth.edu.vn/en/dr-tran-hoang-tung-6274/
+Title: Dr. Tran Hoang Tung
+================================================================================
+**Qualifications**
+
+*   **PhD**
+    *   **Time:** 2010-2014
+    *   **University:** Jean Monnet University, France
+    *   **Major:** Computer Science
+*   **Master**
+    *   **Time:** 2007-2009
+    *   **University:** Universite Paris-Sud 11, Pôles Universitairs Francais, Hanoi
+    *   **Major:** System and Technology
+*   **Bachelor**
+    *   **Time:** 2003-2007
+    *   **University:** VNU University of Engineering and Technology
+    *   **Major:** Electronics and Telecommunications
+
+**Research Interests**
+
+*   Digital Image Processing
+*   Computer Vision
+*   Machine Learning
+*   Neural Networks
+
+**Publications**
+
+*   Accurate Visual Features for Automatic Tag Correction in Videos. Hoang-Tung Tran, Elisa Fromont, François Jacquenet, Baptiste Jeudy. *The Twelfth International Symposium on Intelligent Data Analysis (IDA) 2013*
+*   Development of High-performance and large-scale Vietnamese automatic speech recognition systems. Quoc Truong Do, PhamNgoc Phuong, Hoang-Tung Tran, Chi Mai Luong. *Journal of Computer Science and Cybernetics, 34(4), 335-348, 2018*
+*   Study of CNN Based Classification for Small Specific Datasets. Huu Ton Le, Thierry Urruty, Marie Beurton-Aimar, Thi Phuong Nghiem, Hoang Tung Tran, Romain Verset, Marie Ballere, Hien Phuong Lai and Muriel Visani. *10th Asian Conference on Intelligent Information and Database Systems 19-21 March 2018, Dong Hoi City, Vietnam*
+*   Efficient Type and Polarity Classification of Chromosome Images Using CNNs: A Primary Evaluation on Multiple Datasets. Le Quoc Anh, Vu Duy Thanh, Nguyen Huu Hoang Son, Doan Thi Kim Phuong, Luong Thi Lan Anh, Do Thi Ram, Nguyen Thanh Binh Minh, Hoang Tung Tran, Hong Thinh Nguyen, Ha Vu Le and Luu Manh Ha. *IEEE Ninth International Conference on Communications and Electronics (ICCE) 2022*
+*   A lightweight keypoint matching framework for insect wing morphometric landmark detection. Hoang Ha Nguyen, Bich Hai Ho, Hien Phuong Lai, Hoang Tung Tran, Anne Laure Bañuls, Jorian Prudhomme, Huu Ton Le. *Ecological Informatics Volume 70, September 2022*
+*   Egg pattern mimicry in avian brood parasitism using local image descriptors and human-eyes. Huu Ton LE, Doanh NGUYEN-NGOC, Hoang Tung TRAN, Anh Tuan GIANG, Edourd AMOUROUX, Antonio-Román MUÑOZ, Fugo TAKASU\*. *Ornithological Science Vol. 21 No. 2, 2022*
+*   Jamming Attack in Vehicular Networks: Adaptively Probabilistic Channel Surfing Scheme. Anh Tuan Giang, Hoang Tung Tran, Huu Ton Le, Nhat Quang Doan, Minh Huong Nguyen. *Wireless Communications and Mobile Computing, vol. 2022*

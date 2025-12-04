@@ -1,0 +1,33 @@
+URL: https://usth.edu.vn/hon-40-nha-khoa-hoc-tham-du-truong-hoc-viet-nam-ve-quan-sat-trai-dat-lan-thu-4-22172/
+Title: Hơn 40 nhà khoa học tham dự Trường học Việt Nam về Quan sát Trái đất lần thứ 4
+================================================================================
+**4th Vietnam School on Earth Observation Kicks Off in Quy Nhon**
+
+On September 9, 2024, the opening ceremony of the "4th Vietnam School on Earth Observation" (VSEO4) took place at the International Centre for Interdisciplinary Science and Education (ICISE) in Quy Nhon City, Binh Dinh Province. The theme of VSEO4 is "Using Remote Sensing Data to Create Digital Elevation Models (DEM)."
+
+The Vietnam School on Earth Observation (VSEO) is organized annually by the Meeting Vietnam Science Association, the ICISE Center; the Institut de Physique du Globe de Paris (IPGP), Université Paris Cité, France; and the Faculty of Space and Applications of the University of Science and Technology of Hanoi (USTH). The primary objective is to contribute to the training of young Vietnamese scientists in the field of Remote Sensing and Earth Observation.
+
+This year marks the 4th consecutive year the summer school has been held, attracting the participation of 40 young scientists, researchers, and PhD students from Vietnam, the Philippines, and France. The school runs for five days, from September 9-13, 2024.
+
+Professor Tran Thanh Van, President of the Meeting Vietnam Science Association, and Director of the ICISE Center, spoke at the event.
+
+This year, VSEO4 welcomed esteemed scientists in the field to deliver lectures, including:
+
+*   Professor Stéphane Jacquemoud, Institut de Physique du Globe de Paris (IPGP)
+*   Dr. Linda Tomasini, Centre National d'Études Spatiales (CNES), France
+*   Dr. Ho Tong Minh Dinh, French National Research Institute for Agriculture, Food and Environment, France, Université Paris Cité, France
+*   Professor Le Trung Chon, University of Natural Resources and Environment, Ho Chi Minh City
+*   Dr. Antoine Lucas, Institut de Physique du Globe de Paris (IPGP), Université Paris Cité, France
+*   Mr. Jean-Philippe Malet, École et Observatoire des Sciences de la Terre (EOST)-Institut de Physique du Globe de Strasbourg (IPGS), France
+
+In recent decades, the use of remote sensing data from satellites for Earth observation has become indispensable for numerous applications and research programs in Vietnam. Currently, a large amount of remote sensing data on the continental surface, oceans, and atmosphere of the Earth, including Vietnam and Southeast Asia, is being collected and analyzed.
+
+VSEO4 provides fundamental and in-depth knowledge on the collection, processing, and analysis of remote sensing data to build Digital Elevation Models (DEMs). DEMs are crucial topographic data essential for many scientific fields, including geomorphology (the science related to the Earth's surface forms), vegetation studies (agriculture, forestry), national defense, hydrology, natural disasters such as floods and landslides, as well as urban areas, and archeology, among others. Currently, three common remote sensing techniques are used to construct DEMs: Image correlation, topographic LiDAR, and InSAR (Interferometric synthetic-aperture radar).
+
+At VSEO4, the Faculty of Space and Applications, USTH, provided lectures and practical exercises on aerial photography using unmanned aerial vehicles (UAVs) to build and utilize DEMs. With the flexibility in photography time, capturing at multiple resolutions with different flight altitudes, and obtaining data from difficult-to-access locations, images from UAVs can build DEMs with very high accuracy (cm level), with diverse applications in many fields, from urban planning, water resource management, landslide assessment, search and rescue, natural disaster risk assessment, to climate change response.
+
+Speaking at the opening ceremony, Professor Tran Thanh Van, President of the Meeting Vietnam Science Association, and Director of the ICISE Center, emphasized the important role of observing and analyzing Earth data in many fields of science, economics, and society. Professor Tran Thanh Van expressed his hope that the specialized knowledge and practical skills provided at the summer school would become a solid foundation for young researchers to actively contribute to the sustainable development of the country.
+
+The VSEO was initiated and established in 2018 by French and Vietnamese scientists, with the main role played by Dr. Yannick Giraud-Héraud – former Dean of the Faculty of Space and Applications (USTH). Since then, the Faculty of Space and Applications of USTH has always been a co-organizer of the VSEO summer school.
+
+Through the VSEO, the Faculty of Space and Applications and USTH hope to create more opportunities for young researchers to learn and improve their knowledge and skills from experienced researchers in the field of Remote Sensing and Earth Observation, thereby contributing to the training of a generation of young scientists in Vietnam.

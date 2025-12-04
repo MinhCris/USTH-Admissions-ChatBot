@@ -1,0 +1,28 @@
+URL: https://usth.edu.vn/du-an-che-tao-thiet-bi-ho-tro-giao-tiep-cho-nguoi-khiem-thinh-cua-sinh-vien-usth-gianh-giai-nhat-tai-student-forum-2024-23350/
+Title: Dự án chế tạo thiết bị hỗ trợ giao tiếp cho người khiếm thính của sinh viên USTH giành giải Nhất tại Student Forum 2024
+================================================================================
+**USTH Student Wins First Prize at Student Forum 2024 for Communication Device for the Deaf**
+
+Trần Anh Phi, a third-year student in the Electrical Engineering and Renewable Energy program at the University of Science and Technology of Hanoi (USTH), won first prize at the 2024 Student Forum.  His research project, "Application of Hand Gesture Detection and ASL Sign Language Translation: Integration of Image Processing and Sensors," impressed the judges with its practical significance and high application potential.
+
+Phi's project focuses on designing and building a device that recognizes hand gestures and translates sign language for the deaf. The device uses advanced image processing technology combined with light sensors and servo motors.  It accurately recognizes 24 signs in the American Sign Language (ASL) alphabet and includes features such as automatic camera movement to follow the user and adjustable lighting. These features ensure the device functions effectively in various use conditions, providing convenience and practical application.
+
+The research idea originated from the need to support communication for the deaf community, who face many barriers in society. Initially, the idea was developed in a group project, based on a sensor glove model proposed by his classmate, Phạm Thị Hải Yến.  However, after the group project ended, recognizing the need for improvements in practicality and performance, Phi decided to transition from the sensor glove to an image processing-integrated system, increasing the accuracy and efficiency of the device.
+
+Phi hopes the device will provide an effective communication solution, translating sign language into text or voice, opening up better integration opportunities in society for the deaf.
+
+**Challenges and Development Process:**
+
+Sharing his experience, Phi explained that he initially only had a general idea but lacked details on how each part would function. He researched extensive literature related to sign language translation and image processing, finding optimal solutions and improving upon the limitations of existing models.
+
+He faced technical and creative challenges, particularly in developing gesture recognition software. This required high precision in image data processing and seamless integration with sensors and servo motors. Synchronizing the parts, from circuits to operational mechanisms, required programming skills and dexterity in designing the mechatronic system. Optimizing the device for compactness, ease of use, and aesthetics was also a challenge.  Continuous testing, checking, and improving each part consumed much time, but also brought valuable lessons.
+
+**Benefits and Impact:**
+
+For Phi, the Student Research Forum provided an opportunity to present his research and develop important skills. He initially struggled with time management, balancing studies and research.  He learned to manage his time and plan scientifically by dividing the project into specific stages, setting small goals, and focusing on completing each part.
+
+He received support from friends and faculty from the Faculty of Technology and Applied Engineering during his research project.  He is grateful to Dr. Phạm Xuân Tùng for guiding and accompanying him, offering direction and helpful advice.
+
+Winning first prize at the 2024 Student Research Forum was a great joy and surprise for Phi.  He stated, "I was very happy and surprised. Last year, I won third prize, so this year I hoped for second. I didn't expect my project to be so highly evaluated by the judges. This motivates me to continue striving in the future."
+
+**Congratulations to Anh Phi!**

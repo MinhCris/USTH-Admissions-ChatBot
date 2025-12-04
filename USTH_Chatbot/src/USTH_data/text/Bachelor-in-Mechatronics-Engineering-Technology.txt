@@ -1,0 +1,126 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-applied-engineering-and-technology/training-aet/bachelor-aet/mechatronics-engineering-technology/#5
+Title: Bachelor in Mechatronics Engineering Technology
+================================================================================
+## Bachelor in Mechatronics Engineering Technology
+
+This program aims to equip students with a strong foundation in Mechatronics Technology, fostering confidence, dynamism, English proficiency, and the skills to thrive in active industrial environments or pursue research careers.
+
+**1. PROGRAM MISSION**
+
+Mechatronics integrates advanced technologies across various fields. Examples of its applications include:
+
+*   Automated production lines for increased productivity.
+*   Robotic arms in surgical procedures for precision and reduced risks.
+*   Optimized spacecraft for space exploration.
+*   Advanced technologies in smartphones for high-quality image processing.
+
+The increasing prevalence of "smart" devices (smartphones, smart homes, smart cities, smart grids, etc.) and the concept of "Industry 4.0" are deeply intertwined with mechatronics. Mechatronics Engineering Technology is a broad field combining electrical, electronics, mechanical, and intelligent control algorithms. Each application involves integrating these sub-domains to perform tasks with or without human intervention. Robotics, precision engineering, and automated production lines exemplify mechatronics technology applications.
+The growing demand for mechatronics technology necessitates a skilled workforce with in-depth knowledge and strong expertise. The training program provides students with this essential foundation.
+
+**Table of Contents:**
+
+1.  PROGRAM MISSION
+2.  PROGRAM CURRICULUM
+3.  PROGRAM OUTCOMES
+4.  CAREER OPPORTUNITIES
+5.  CONTACT INFORMATION
+
+**2. PROGRAM CURRICULUM**
+
+The Bachelor's degree program encompasses a foundation year of general studies and two years of specialization, totaling 180 credits. A final internship of 3-6 months is conducted in the last semester at institutes, research centers, and companies in Vietnam, France, and other countries.
+The program begins with fundamental knowledge in Science and Technology, providing a base for specialization in mechatronics engineering technology, including electronics, design, algorithms & programming, automatic control, measurement and intelligent control systems, embedded control systems, robotics, and material strength.
+The curriculum is designed to meet the practical needs of the job market through close links with research centers and businesses. It combines theoretical learning with practical application in modern, internationally-equipped laboratories. Students are also trained in critical thinking, creativity, professional work styles, and soft skills such as presentations, scientific report writing, communication, teamwork, and leadership.
+
+**Course Breakdown:**
+
+| **Year** | **Course Category**         | **Course**                               | **ECTS** |
+| :------- | :-------------------------- | :--------------------------------------- | :------- |
+| **1st Year** | **General Education**       | English                                  | 8        |
+|          |                             | Basic Sciences                           | 38       |
+|          |                             | Management Sciences                      | 2        |
+|          |                             | Oriented Courses                         | 12       |
+| **2nd Year** | **Specialized Courses**    | French                                   | 8        |
+|          |                             | Electrical Engineering 1                 | 4        |
+|          |                             | Electronics                              | 4        |
+|          |                             | Introduction to Mechatronics             | 2        |
+|          |                             | Object-Oriented Programming              | 4        |
+|          |                             | General Mechanics of Rigid Solids        | 3        |
+|          |                             | Probability and Statistics                 | 3        |
+|          |                             | Material 1                               | 3        |
+|          |                             | Numerical Methods                        | 3        |
+|          |                             | Design 1                                 | 4        |
+|          |                             | Math for Mechanical Engineers           | 3        |
+|          |                             | Hydraulics and Pneumatics                | 3        |
+|          |                             | Manufacturing 1                          | 3        |
+|          |                             | Analog Electronics                         | 4        |
+|          |                             | Sensors and Analytical Devices           | 4        |
+|          |                             | Micro-processor and Micro-controller       | 3        |
+|          |                             | **Elective Management Science Courses**  |          |
+|          |                             | Law on Intellectual Property Rights        | 2        |
+|          |                             | Project Management                       | 2        |
+| **3rd Year** | **Specialized Courses**    | Robotics                                 | 4        |
+|          |                             | Non-metallic Materials                   | 3        |
+|          |                             | French                                   | 7        |
+|          |                             | Automatic Control 2                      | 3        |
+|          |                             | Manufacturing 2                          | 3        |
+|          |                             | Group Project                            | 3        |
+|          |                             | Industrialization                        | 3        |
+|          |                             | PLC Programming                          | 4        |
+|          |                             | Design 2                                 | 4        |
+|          |                             | Embedded System                          | 3        |
+|          |                             | Automatic Control 1                      | 3        |
+|          |                             | Internship                               | 9        |
+|          |                             | Signal Processing                        | 3        |
+|          |                             | **Elective Courses** (Choose 6 ECTS)       |          |
+|          |                             | Power Electronics and Applications         | 3        |
+|          |                             | Material 2                               | 3        |
+|          |                             | Electrical Engineering 2                 | 3        |
+|          |                             | Management of Manufacturing              | 3        |
+|          |                             | **Elective Management Science Courses**  |          |
+|          |                             | Startups                                 | 2        |
+|          |                             | Scientific Writing and Communication      | 2        |
+|          |                             | **Total ECTS**                            | **180**  |
+
+**3. PROGRAM OUTCOMES**
+
+Graduates of the Mechatronics Engineering Technology program will be able to:
+
+*   Apply physics, mathematics, and computer science methods to model electrical and electronic systems.
+*   Use mathematical methods and tools for analyzing and developing electrical and mechanical engineering systems.
+*   Utilize mathematical modeling and computer programming to develop intelligent sensors and actuators.
+*   Design lab experiments, collect and analyze data to solve technical problems.
+*   Design mechatronics systems to meet specifications.
+*   Program central processing units using assembly language and low-level translators.
+*   Analyze and design automatic control systems based on fundamental principles.
+*   Communicate effectively.
+*   Formulate and work on open-ended problems, including creative thinking.
+*   Apply scientific principles to develop engineering solutions.
+*   Recognize the limits of their expertise and seek specialist advice when needed.
+
+**4. CAREER OPPORTUNITIES**
+
+**Higher Studies and Research Careers:**
+
+*   Opportunities for internships and postgraduate studies are available through a network of over 40 universities and research institutes in France.
+*   Graduates may become mentors, teachers, or researchers at partner institutions.
+
+**Business and Industrial Careers:**
+
+*   With the increasing adoption of modern technology, graduates have attractive job opportunities, including:
+    *   Designing, operating, and maintaining equipment, hardware, and software for companies and factories using automated systems.
+    *   Working as expert consultants on technology, design, programming, construction, and transfer of automated systems.
+
+**5. CONTACT INFORMATION**
+
+*   **About the training program:**
+    *   Department of Applied Engineering and Technology
+    *   Tel: (+84-24) 3791 8719
+    *   Email: [en\_dept@usth.edu.vn](mailto:en_dept@usth.edu.vn)
+    *   Add: Room 302, 3rd floor, A21 building, University of Science and Technology of Hanoi
+
+*   **About Admission:**
+    *   Department of Admission
+    *   Tel:(+84) 24 77 74 77 48 / (+84) 24 77 72 77 48
+    *   Email: [admission@usth.edu.vn](mailto:admission@usth.edu.vn)
+    *   Website: [admission.usth.edu.vn](http://admission.usth.edu.vn)
+    *   Address: R102, A21 Building, 18 Hoang Quoc Viet, Cau Giay District, Hanoi

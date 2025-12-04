@@ -1,0 +1,23 @@
+URL: https://usth.edu.vn/en/dr-nguyen-xuan-bach-6518/
+Title: Dr. Nguyen Xuan Bach
+================================================================================
+**Qualifications**
+
+*   **2016:** Engineer, Hanoi University of Science and Technology, Vietnam.
+*   **2017:** PhD, The École Nationale Supérieure de Mécanique et d’Aérotechnique (ENSMA), France.
+
+**Research Interests**
+
+*   Thermal radiation
+*   Thermal convection
+*   Metamaterials
+*   Photons
+
+**Publications**
+
+*   Nguyen, X.B., Nguyen, H.T., Hoang, T.T., Pham, T.S., Le, K.Q. and Ngo, Q.M., 2023. Analytical Approach to Realize Locally Integrated Absorption of Metal-Dielectric-Metal Plasmonic Metasurfaces. *Plasmonics*, 18(4), pp.1297-1305.
+*   Nguyen, H.T., Hoang, T.T., Nguyen, X.B., Dung, T.Q., Pham, T.S., Le, K.Q., Lazarouk, S. and Ngo, Q.M., 2022. Enhanced Near-Infrared Fluorescent Sensing Using Metal-Dielectric-Metal Plasmonic Array. *Plasmonics*, 17(6), pp.2337-2344.
+*   Hoang, T. T., Pham, T. S., Nguyen, X. B., Nguyen, H. T., Le, K. Q., & Ngo, Q. M. (2022). High contrast and sensitive near-infrared refractive index sensors based on metal-dielectric-metal plasmonic metasurfaces. *Physica B: Condensed Matter*, 631, 413469.
+*   Hoang, T. T., Pham, V. D., Pham, T. S., Nguyen, X. B., Le, K. Q., & Ngo, Q. M. (2022). Effects of size and surrounding medium on whispering-gallery-mode lasers in Er3+-doped silica microspheres. *Optical and Quantum Electronics*, 54(3), 1-15.
+*   Nguyen, X. B., Saury, D., & Lemonnier, D. (2022). Coupled natural convection and radiation in a cubic cavity filled with an air-H2O mixture in the presence of a heated obstacle. *Progress in Computational Fluid Dynamics, an International Journal*, 22(3), 139-158.
+*   NGUYEN, X.B., 2020. *DOCTEUR DE L’ECOLE NATIONALE SUPERIEURE DE MECANIQUE ET D’AEROTECHNIQUE* (Doctoral dissertation, Université de Poitiers).

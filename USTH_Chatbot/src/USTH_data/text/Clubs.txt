@@ -1,0 +1,15 @@
+URL: https://usth.edu.vn/en/student-affairs-usth/student-activities/clubs/
+Title: Clubs
+================================================================================
+Here's the cleaned and formatted list of clubs:
+
+**Clubs**
+
+*   **UCC - USTH Coders Club**
+*   **USTH Eco Club**
+*   **Sane - USTH Psychology Club**
+*   **USTH Volunteer - The Youth Rangers**
+*   **USTH Football Club**
+*   **BnA - USTH Book and Action Club**
+*   **M&M Not Chocobeans**
+*   **USTH Basketball Club**

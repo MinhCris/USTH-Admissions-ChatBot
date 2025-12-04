@@ -1,0 +1,143 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-applied-engineering-and-technology/training-aet/bachelor-aet/electrical-engineering-and-renewable-energy/#5
+Title: Bachelor in Electrical Engineering and Renewable Energy
+================================================================================
+## Bachelor in Electrical Engineering and Renewable Energy
+
+This 3-year English-taught program aims to train high-quality professionals in the field of electricity and renewable energies.
+
+**Table of Contents**
+
+1.  Introduction
+2.  Program Curriculum
+3.  Program Outcomes
+4.  Career Opportunities
+5.  Contact Information
+
+**1. Introduction**
+
+The global power generation and consumption landscape is undergoing a critical transformation. The need to meet increasing electricity demand while reducing reliance on fossil fuels and minimizing greenhouse gas emissions is paramount. This necessitates the application of advanced technological solutions in:
+
+*   Power generation
+*   Improved electricity transmission and consumption efficiency
+*   Development of new renewable energy sources to replace fossil fuels
+
+This requires talented and passionate engineers and young professionals with strong creativity, knowledge, and skills in the power and energy sector.
+
+The University of Science and Technology of Hanoi (USTH) offers an ideal environment for training human resources in this field, with a team of highly qualified lecturers, researchers, and experts in electricity and renewable energies.
+
+This program equips students with:
+
+*   Fundamental knowledge in electrical engineering and technologies for renewable energy applications.
+*   Basic knowledge of modern technologies in:
+    *   Computers
+    *   Telecommunications
+    *   The Internet of Things
+    *   Intelligent control in power generation, transmission, distribution, and energy management.
+
+**2. Program Curriculum**
+
+The curriculum provides a strong foundation in core areas such as:
+
+*   Electrical engineering
+*   Electronics
+*   Thermodynamics
+*   Heat and mass transfer
+
+It also offers in-depth technical knowledge on:
+
+*   Energy production and utilization, with a focus on electricity transmission, distribution, and use.
+*   Smart grids
+*   Renewable energy technologies, including:
+    *   Photovoltaic systems
+    *   Wind power
+    *   Hydropower
+    *   Biofuels
+    *   Fuel cells
+    *   Energy efficiency
+    *   Energy management
+
+**Curriculum Breakdown:**
+
+| Year | Course                                            | ECTS | Course                                                | ECTS | Total ECTS |
+| :--- | :------------------------------------------------ | :--- | :---------------------------------------------------- | :--- | :--------- |
+| **General Education**                                   |      |      | **Basic Sciences**                                    |      | **60**     |
+| English                                             | 8    |      |                                                       |      |            |
+| Management Sciences                                 | 2    |      |                                                       |      |            |
+| Oriented Courses                                    | 12   |      |                                                       |      |            |
+| **2nd Year**                                        |      |      | **French**                                            | 8    | **60**     |
+| French                                              | 8    |      | Applied Informatics in Electric and Energy Systems     | 2    |            |
+| Numerical methods                                 | 3    |      | Electrical circuits 2                                   | 4    |            |
+| Probability and Statistics                        | 4    |      | Electrical energy storage                             | 4    |            |
+| Fluid Mechanics                                     | 3    |      | Electronics                                           | 4    |            |
+| Thermodynamics 2                                    | 3    |      | Heat and mass transfer                                | 4    |            |
+| Electrical circuit 1                                 | 4    |      | Product design 1                                      | 3    |            |
+| Conversion of Energy                                | 3    |      | Sensors and Analytical devices                        | 4    |            |
+| Materials for energy                                | 3    |      | Signal processing                                     | 2    |            |
+| **Elective management science courses (choose one)** |      |      | **Law on Intellectual Property rights**              | 2    |            |
+|                                                     |      |      | **Project Management**                                | 2    |            |
+| **3rd Year**                                        |      |      | **Electric transmission and distribution**             | 3    | **60**     |
+| Group project (3 months)                          | 3    |      | Biomass & Biofuels                                    | 4    |            |
+| Control engineering                                 | 3    |      | Energy economics and markets                          | 2    |            |
+| Electrical machines                                 | 4    |      | Photovoltaic systems                                  | 4    |            |
+| Power electronics and applications                    | 4    |      | Smart-grid technology                                 | 4    |            |
+| Product design 2                                      | 3    |      | Internship (3 – 6 months)                             | 9    |            |
+| French                                              | 7    |      | **Elective courses (choose 8 ECTS)**                  |      |            |
+|                                                     |      |      | Hydroelectric power                                   | 4    |            |
+|                                                     |      |      | Power supply and energy management for buildings      | 4    |            |
+|                                                     |      |      | Wind power                                            | 4    |            |
+|                                                     |      |      | Geothermal energy                                     | 4    |            |
+| **Elective management science courses (choose one)** |      |      | Startups                                              | 2    |            |
+|                                                     |      |      | Scientific writing and communication                  | 2    |            |
+
+**3. Program Outcomes**
+
+Graduates of the Electrical Engineering and Renewable Energy program will be able to:
+
+*   Apply knowledge of mathematics, science, and engineering to the electrical and energy fields.
+*   Design and conduct experiments, analyze, and interpret data in the electrical and energy fields.
+*   Function effectively in multidisciplinary teams.
+*   Identify, formulate, and solve engineering problems in the electrical and energy fields.
+*   Understand professional and ethical responsibilities.
+*   Communicate effectively.
+*   Understand the impact of engineering solutions in a global, economic, environmental, and societal context.
+*   Use the skills and modern tools necessary for engineering practice in the electrical and energy fields.
+*   Apply the fundamentals of energy conversion and energy efficiency applications.
+*   Understand the obligations for implementing sustainable energy solutions.
+
+**4. Career Opportunities**
+
+*   **Higher Studies and Research:**
+
+    *   This Bachelor's degree qualifies graduates to enroll in the "Master in Green Electricity and Bio Energy" at USTH or other Master's programs in the Electricity and Energy fields.
+    *   The Master's program provides in-depth, specialized knowledge.
+    *   Opportunities exist for internships and further studies at over 40 universities and research institutions in France.
+    *   Graduates may become advisors, teachers, or researchers at partner institutions.
+*   **Business and Industrial Careers:**
+
+    *   With a strong engineering focus, graduates have promising career potential.
+    *   They are well-suited for roles as technicians, consultants, and analysts in institutions related to energy management, production, and use, especially electricity.
+    *   Graduates can design and apply technologies and equipment for controlling, monitoring, and managing energy systems.
+
+**Examples of potential workplaces for graduates:**
+
+*   Power plants and electricity transmission/distribution companies (e.g., EVN and affiliated companies).
+*   Consulting, design, and construction firms for electrical and renewable energy systems (e.g., ARTELIA, VNEEC, GREENVIET).
+*   Government agencies involved in energy management and utilization (e.g., organizations under the General Department of Energy, Ministry of Industry and Trade, Ministry of Science and Technology, Ministry of Construction).
+*   Non-governmental organizations related to renewable energy and sustainable development (e.g., GIZ, GREENID, SNV NETHERLANDS, USAID).
+*   Universities, institutes, and research centers (e.g., Centers for Energy Consultants – VECC, Power Engineering Consulting Joint Stock Companies 1, 2, 3, 4 of EVN in Vietnam, Institute of Energy Science-VAST, Institute of Electronics, Computer Science and Automation).
+
+**5. Contact Information**
+
+*   **About the Training Program:**
+
+    *   Department of Applied Engineering and Technology
+    *   Tel: (+84-24) 3791 8719
+    *   Email: en_dept@usth.edu.vn
+    *   Address: Room 302, 3rd floor, A21 building, University of Science and Technology of Hanoi
+*   **About Admission:**
+
+    *   Department of Admission
+    *   Tel: (+84) 24 77 74 77 48 / (+84)24 77 72 77 48
+    *   Email: admission@usth.edu.vn
+    *   Website: admission.usth.edu.vn
+    *   Address: R102, A21 Building, 18 Hoang Quoc Viet, Cau Giay District, Hanoi

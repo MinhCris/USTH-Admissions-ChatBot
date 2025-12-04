@@ -1,0 +1,76 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2018-20433/
+Title: Các công bố khoa học năm 2018
+================================================================================
+Các công bố khoa học năm 2018
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2018 của Khoa.
+Ndikumana, E., Ho Tong Minh, D.,
+Dang Nguyen, H.T.
+, Baghdadi, N., Courault, D., Hossard, L., El Moussawi, I., 2018: Estimation of Rice Height and Biomass Using Multitemporal SAR Sentinel-1 for Camargue, Southern France. Remote Sens, 10, 1394.
+https://doi.org/10.3390/rs10091394
+Tangang, F., S. Supari, J.X. Chung, F. Cruz, E. Salimun, S.T. Ngai, L. Juneng, Je. Santisirisomboon, Ja. Santisirisomboon,
+T. Ngo-Duc
+, T. Phan-Van, G. Narisma, P. Singhruck, D. Gunawan, E. Aldrian, A. Sopaheluwakan, G. Nikulin, H. Yang, A.R.C.Remedio, D. Sein, and D. Hein-Griggs, 2018: Future changes in annual precipitation extremes over Southeast Asia under global warming of 2°C. APN Science Bulletin, 8(1).
+https://doi.org/10.30852/sb.2018.436
+Luo, P.P., D. Mu, H. Xue,
+T. Ngo-Duc
+, K. Dang-Dinh, K. Takara, D. Nover, S.G. Schladow, 2018:An Assessment of flood inundation in Hanoi Central Area, Vietnam under historical and future extreme rainfall,
+Scientific Reports
+, 8: 12623.
+https://doi.org/10.1038/s41598-018-30024-5
+Bablet, A.,
+P.V.H. Vu
+, S. Jacquemoud, F. Viallefont-Robinet, S. Fabre, X. Briottet, M. Sadeghi, M.L. Whiting, F. Baret, J. Tian, 2018: MARMIT: A multilayer radiative transfer model of soil reflectance to estimate surface soil moisture content in the solar domain (400–2500 nm),
+Remote Sensing of Environment
+, 217, 1-17,
+https://doi.org/10.1016/j.rse.2018.07.031
+.
+Phan-Van, T., T. Nguyen-Xuan, H.Van Nguyen, P. Laux, H. Pham-Thanh, and
+T. Ngo-Duc
+, 2018: Evaluation of the NCEP Climate Forecast System and Its Downscaling for Seasonal Rainfall Prediction over Vietnam,
+Weather and Forecasting
+, 33, 615–640,
+https://doi.org/10.1175/WAF-D-17-0098.1
+Nguyen, TH.
+, SK. Min, S. Paik, and D. Lee, 2018: Time of emergence in regional precipitation changes: an updated assessment using the CMIP5 multi-model ensemble,
+Clim. Dyn.
+,
+https://doi.org/10.1007/s00382-018-4073-y
+H. Phan
+, H. Halloin, P. Laurent, 2018: IGOSat – A 3U Cubesat for measuring the radiative/electrons content in low Earth orbit and ionosphere,
+Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment
+, ISSN 0168-9002,
+https://doi.org/10.1016/j.nima.2018.03.065
+P. Natoli, M. Ashdown, …,
+D.T. Hoang
+, …, 2018: Exploring cosmic origins with CORE: mitigation of systematic effects, Journal of Cosmology and Astroparticle Physics,
+http://iopscience.iop.org/article/10.1088/1475-7516/2018/04/022/meta
+J. Delabrouille, …,
+D.T. Hoang
+, …, 2018: Exploring Cosmic Origins with CORE: Survey requirements and mission design, Journal of Cosmology and Astroparticle Physics,
+http://iopscience.iop.org/article/10.1088/1475-7516/2018/04/014/meta
+LiteBIRD collaboration, Y. Sekimoto, …,
+D.T. Hoang
+, …, Concept design of the LiteBIRD satellite for CMB B-mode polarization, SPIE Astronomical Telescopes + Instrumentation, 2018, Texas-USA, DOI:
+https://doi.org/10.1117/12.2313432
+QUBIC collaboration, M. Salatino, Benoit Bélier , Claude Chapron ,
+Duc Thuong Hoang
+, …, Performance of NbSi Transition-Edge Sensors read out with a 128 MUX factor for the QUBIC experiment , SPIE Astronomical Telescopes + Instrumentation, 2018, Texas-USA, DOI:
+https://doi.org/10.1117/12.2312080
+QUBIC collaboration, A. J. May, …,
+D.T. Hoang
+, …, Thermal architecture for the QUBIC cryogenic receiver, SPIE Astronomical Telescopes + Instrumentation, 2018, Texas-USA, DOI:
+https://doi.org/10.1117/12.2312085
+Nguyen-Thi, T.,
+T. Ngo-Duc
+, T. Phan-Van, 2019: Climate analog locations of cities and disappearing climate in Vietnam,
+VNU Journal of Science: Earth and Environmental Sciences
+, (ISSN 2588-1094), 35(4), 12-21, doi:
+https://doi.org/10.25073/2588-1094/vnuees.4409
+. (in English)
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

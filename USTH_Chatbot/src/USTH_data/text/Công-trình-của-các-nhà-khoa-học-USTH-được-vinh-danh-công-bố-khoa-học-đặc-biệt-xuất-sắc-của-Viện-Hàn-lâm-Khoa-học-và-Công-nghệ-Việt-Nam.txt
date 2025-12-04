@@ -1,0 +1,39 @@
+URL: https://usth.edu.vn/cong-trinh-cua-cac-nha-khoa-hoc-usth-duoc-vinh-danh-cong-bo-khoa-hoc-dac-biet-xuat-sac-cua-vien-han-lam-khoa-hoc-va-cong-nghe-viet-nam-23902/
+Title: Công trình của các nhà khoa học USTH được vinh danh công bố khoa học đặc biệt xuất sắc của Viện Hàn lâm Khoa học và Công nghệ Việt Nam
+================================================================================
+**USTH Scientists' Work Recognized as Outstanding Scientific Publication by the Vietnam Academy of Science and Technology**
+
+A research paper titled "The teleconnection of the two types of ENSO and Indian Ocean Dipole on Southeast Asian autumn rainfall anomalies" by Dr. Nguyen Le Dung – Lecturer at the Faculty of Space and Application, along with his colleagues at the REMOSAT research group (Remote sEnsing and MOdeling of Surface and ATmosphere), Faculty of Space and Application, USTH and Tokyo Metropolitan University (TMU), has been recognized by the Vietnam Academy of Science and Technology as one of the outstanding scientific publications in the field of Earth Sciences in 2024.
+
+The study was published in the international journal *Climate Dynamics* (Q1 journal in Earth Sciences, Scimago H-index: 191) on June 23, 2024, Volume 62, pages 1–23. This marks a breakthrough in clarifying the mechanisms and extent of influence of major climate phenomena on rainfall in Southeast Asia.
+
+This is the second consecutive year that the REMOSAT research group at USTH has been recognized by the Vietnam Academy of Science and Technology for its research on the impact of large-scale climate phenomena on Southeast Asian climate. Previously, the study "The distinct impacts of the two types of ENSO on rainfall variability over Southeast Asia" was recognized as an outstanding scientific publication in 2023. REMOSAT was established in 2016, with three main research directions: Climate modeling and earth observation, Satellite technology, and Astrophysics.
+
+**Key Findings:**
+
+*   **Focus:** The study delves into the analysis and comparison of the impacts of ENSO, ENSO Modoki, and IOD on autumn rainfall variability in Southeast Asia.
+*   **Methodology:** The research used SST data from HadISST and ERA5 reanalysis data with high resolution.
+*   **Outcomes:**
+    *   Showed that El Niño (La Niña) Modoki can either increase or decrease rainfall, depending on the geographical location.
+    *   Specifically, the rainfall-reducing impact of El Niño Modoki is stronger (weaker) in the north (south) of Southeast Asia compared to El Niño. Conversely, La Niña Modoki causes significantly more rainfall than La Niña in northern Southeast Asia.
+    *   La Niña Modoki slightly increased rainfall in eastern Indonesia, while decreasing rainfall in central and western Indonesia.
+    *   The researchers suggest these differences in ENSO Modoki are caused by the different SST anomaly distributions, resulting in the northward shift of the Walker circulation and the appearance of an anomalous cyclonic circulation over the Philippine Sea.
+    *   IOD events also affect rainfall, with positive (negative) IOD events decreasing (increasing) autumn rainfall. However, the impact of IOD is weaker near the Pacific Ocean and stronger in the equatorial regions near the Indian Ocean.
+*   **Significance:** The research highlights the need for improved climate models, more accurate rainfall predictions, and better adaptation and mitigation strategies in Southeast Asia.
+*   **Practical Applications:** The study provides crucial information for policymakers in disaster management, such as forecasting droughts and floods, optimizing irrigation systems, and protecting vulnerable areas.
+
+**Background on Climate Phenomena:**
+
+*   **El Niño Southern Oscillation (ENSO):** A major climate pattern with a strong impact on the global climate system, and is split into two phases: El Niño and La Niña.
+    *   **El Niño:**  Occurs when sea surface temperatures (SST) in the central and eastern tropical Pacific increase above average, often causing severe droughts in Southeast Asia.
+    *   **La Niña:** Characterized by unusually cold SST in the same region, often leading to floods or increased rainfall.
+*   **ENSO Modoki:** A relatively new form of ENSO that occurs when there is a simultaneous occurrence of warm (cold) SST anomalies in the central Pacific and cold (warm) anomalies in the eastern and western Pacific.
+*   **Indian Ocean Dipole (IOD):** Characterized by cooler (warmer) than average sea surface temperatures in the eastern tropical Indian Ocean and warmer (cooler) than average temperatures in the western tropical Indian Ocean.
+
+**Dr. Nguyen Le Dung's Representation:**
+
+Dr. Nguyen Le Dung represented the research team at the 2024 Work Review Conference and the 2025 Plan Implementation.
+
+**Further Information:**
+
+The detailed study can be accessed at: [https://doi.org/10.1007/s00382-024-07163-9](https://doi.org/10.1007/s00382-024-07163-9)

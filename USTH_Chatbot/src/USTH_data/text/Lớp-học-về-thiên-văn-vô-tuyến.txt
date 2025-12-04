@@ -1,0 +1,36 @@
+URL: https://usth.edu.vn/lop-hoc-ve-thien-van-vo-tuyen-6211/
+Title: Lớp học về thiên văn vô tuyến
+================================================================================
+Lớp học về thiên văn vô tuyến
+09:00 AM – 05:00 PM
+29/07/2019
+Ngày 29/7, Khoa Vũ trụ và Ứng dụng USTH sẽ tổ chức lớp học về thiên văn vô tuyến với chủ đề “Khoa học với kính viễn vọng James Clerk Maxwell Telescope (JCMT)”.
+Thời gian:
+Từ 9h-17h ngày 29/7/2019
+Địa điểm:
+Phòng 811, Trường Đại học Khoa học và Công nghệ Hà Nội (USTH), Tòa nhà A21, 18 Hoàng Quốc Việt, Hà Nội
+Tham dự lớp học, sinh viên, học viên, nhà nghiên cứu thiên văn học và những người quan tâm tới thiên văn nói chung và thiên văn học vô tuyến nói riêng sẽ được cung cấp các kiến thức tổng quan nhất về ngành thiên văn học vô tuyến và thiên văn học hạ milimet, cũng như được hướng dẫn cách sử dụng và phân tích dữ liệu thu được từ kính thiên văn JCMT ở bước sóng hạ milimet.
+Lớp học diễn ra trong 1 ngày và được giảng dạy bởi GS. Mark G. Rawlings đến từ Đài thiên văn Đông Á (Việt Nam là thành viên).
+Kính thiên văn JCMT là kính viễn vọng bước sóng dưới milimet được đặt tại Đài thiên văn Mauna Kea ở Hawaii. Đây là kính viễn vọng một đĩa lớn nhất thế giới, được thiết kế để thu nhận tín hiệu ở các bước sóng hạ milimet. JCMT được sử dụng để nghiên cứu Hệ Mặt Trời, bụi và khí ở môi trường liên sao, và các thiên hà xa xôi. Đặc biệt JCMT cho phép người dùng thiên văn học ở Việt Nam được sử dụng dữ liệu của nó.
+Lưu ý:
+Để tham gia lớp học một cách hiệu quả, người học cần phải:
++ Trang bị máy tính chạy hệ điều hành Linux (ưu tiên CentOS, RHEL, Ubuntu…) hoặc phiên bản MacOS gần nhất;
++ Cài đặt phiên bản mới nhất của phần mềm Starlink (tại
+đây
+)
++ Tải sẵn những dữ liệu để thực hành (tải tại
+đây
+)
+Hình thức đăng ký:
+Các ứng viên đăng ký trực tiếp tại: https://bit.ly/2SoZaha
+Thông tin chi tiết xem tại:
+https://space.usth.edu.vn/en/news/seminars-and-space-talks/short-course-on-radio-astronomy-science-with-jcmt-165.html
+Mọi thắc mắc liên hệ:
+Nguyễn Thị Trà – Trợ lý Khoa Vũ trụ và Ứng dụng
+Email: nguyen-thi.tra@usth.edu.vn
+ĐT: (+84-4) 32 12 15 72
+Chia sẻ
+0
+Thông tin liên quan
+SpaceTalk NO. 99 Generation of Digital Elevation Models using remote sensing data
+SpaceTalk NO. 98 The MicroCrab Mission: An innovative pathfinder to CO2 monitor

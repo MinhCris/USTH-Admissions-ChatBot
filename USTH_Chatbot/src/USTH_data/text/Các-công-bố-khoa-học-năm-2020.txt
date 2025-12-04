@@ -1,0 +1,156 @@
+URL: https://usth.edu.vn/cac-cong-bo-khoa-hoc-nam-2020-20439/
+Title: Các công bố khoa học năm 2020
+================================================================================
+Các công bố khoa học năm 2020
+Là khoa có số công bố khoa học dẫn đầu USTH, Khoa Vũ trụ và Ứng dụng đã và đang phát huy thế mạnh về nghiên cứu trong lĩnh vực: thiết kế hệ thống vệ tinh, xác định các thành phần và cơ chế trong vũ trụ, mô hình hóa khí hậu toàn cầu, đánh giá biến động các đối tượng bề mặt trái đất sử dụng viễn thám, đánh giá sức khỏe cây trồng sử dụng dữ liệu máy bay không người lái.
+Dưới đây là danh sách các công bố khoa học năm 2020 của Khoa.
+Pham-Duc,Binh
+, Nguyen,Ho, Le Minh,Cuong, Khanh,Linh Hoang,Trung,Tran: A Bibliometric and Content Analysis of Articles in Remote Sensing from Vietnam Indexed in Scopus for the 2000-2019 period.
+Serials Review
+,
+https://www.tandfonline.com/doi/full/10.1080/00987913.2020.1854155
+.
+Binh Pham-Duc
+, Trung Tran, Thao-Phuong-Thi Trinh,Tien-Trung Nguyen, Ngoc-Trang Nguyen, Hien-Thu-Thi Le: A Spike in the Scientific Output on Social Sciences in Vietnam for recent three Years: Evidence from Bibliometric Analysis in Scopus database (2000-2019). ”Journal of Information Science,
+https://journals.sagepub.com/doi/10.1177/0165551520977447
+Ngo-Duy Tung
+and Thiem Hoang, 2020: Rotational Disruption of Dust and Ice by Radiative Torques in Protoplanetary Disks and the Implications for Observations.
+The Astrophysical Journal, Volume 901, Number 1
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/abacbf
+Thiem Hoang and
+Ngo-Duy Tung
+, 2020: Evolution of Dust and Water Ice in Cometary Comae by Radiative Torques.
+The Astrophysical Journal, Volume 901, Number 1
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/abafa5
+Pham-Thanh, H.,
+T. Ngo-Duc*
+, J. Matsumoto, T. Phan-Van, H. Vo-Van, 2020: Rainfall trends in Vietnam and their association with Tropical Cyclones during 1979-2019.
+SOLA, 16, 166-169
+,
+https://doi.org/10.2151/sola.2020-029
+.
+Tangang, F., J.X. Chung, L. Juneng, …
+T. Ngo-Duc
+et al., 2020: Projected Future Changes in Rainfall in Southeast Asia based on CORDEX–SEA multi-model simulations.
+Climate Dynamics, 55(5), 1247-1267
+,
+https://doi.org/10.1007/s00382-020-05322-2
+.
+Trang Thu Nguyen, Trung Tran, Loc My Thi Nguyen, Thuan Van Pham, Tram Phuong Thuy Nguyen, Hieu Trung Pham,
+Binh Pham-Duc
+, 2020: Influence of ethnic culture in choosing the learning type of ethnic minorities: Evidence from Northwest of Vietnam.
+Cogent Social Sciences, 6,1753487
+,
+https://doi.org/10.1080/23311886.2020.1753487
+Thiem Hoang,
+Nguyen Chau Giang
+,
+Le Ngoc Tram
+, 2020: Gamma-ray Burst Afterglows: time-varying extinction, polarization, and colors due to rotational disruption of dust grains.
+The Astrophysical Journal, Volume 895, Number 1
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/ab8ae1
+P. Lesaffre, P. Todorov, F. Levrier, V. Valdivia, N.Dzyurkevich, B. Godard,
+L.N. Tram
+, A. Gusdorf, A. Lehmann, E. Falgarone, 2020: Molecules production and excitation by dissipation of 2D turbulence.
+Monthly Notices of the Royal Astronomical Society, Volume 495, Issue 1, June 2020, Pages 816–834
+,
+https://doi.org/10.1093/mnras/staa849
+Le Ngoc Tram
+, Thiem Hoang, Archana Soam, Pierre Lesaffre, William Reach, 2020: Modeling rotational disruption of grains and microwave emission from spinning dust in AGB envelopes.
+The Astrophysical Journal, Volume 893, Number 2
+,
+https://doi.org/10.3847/1538-4357/ab7b5e
+Binh Pham-Duc
+, Florence Sylvestre, Fabrice Papa, Frédéric Frappart, Camille Bouchez & Jean-Francois Crétaux, 2020: The Lake Chad hydrology under current climate change.
+Scientific Report,10, 5498
+,
+http://doi.org/10.1038/s41598-020-62417-w
+Shin, S., Y. Pokhrel, D. Yamazaki, X. Huang, N. Torbick, J. Qi, S. Pattanakiat,
+T. Ngo-Duc
+, T. Nguyen, 2020: High Resolution Modeling of River-floodplain-reservoir Inundation Dynamics in the Mekong River Basin.
+Water Resources Research
+,
+https://doi.org/10.1029/2019WR026449
+.
+Supari, S., L. Juneng, F. Cruz, J.X. Chung, S.T. Ngai, E. Salimun, M.S.F. Mohd, J. Santisirisomboon, P. Singhruck, P.V. Tan,
+T. Ngo-Duc
+, G. Narisma, E. Aldrian, D. Gunawan, A. Sopaheluwakan, 2020: Multi-model Projections of Precipitation Extremes in Southeast Asia based on CORDEX-Southeast Asia simulations.
+Environmental Research, 184, 109350
+,
+https://doi.org/10.1016/j.envres.2020.109350
+.
+Thiem Hoang, and
+Le Ngoc Tram
+, 2020: Rotational Desorption of Ice Mantles from Suprathermally Rotating Grains around Young Stellar Objects.
+The Astrophysical Journal, Volume 891, Number 1
+,
+https://iopscience.iop.org/article/10.3847/1538-4357/ab6eff
+Aires, F.; Venot, J.-P.; Massuel, S.; Gratiot, N.;
+Binh Pham-Duc
+; Prigent, C. , 2020: Surface Water Evolution (2001–2017) at the Cambodia/Vietnam Border in the Upper Mekong Delta Using Satellite MODIS Observations.
+Remote Sensing, 12, 800
+,
+https://doi.org/10.3390/rs12050800
+.
+Binh Pham-Duc
+, and Trung Tran, 2020: Potential of Sentinel-1 SAR observations to monitor floods in the North Vietnam.
+International Journal of Scientific and Technology Research, 9, 4
+,
+http://www.ijstr.org/paper-references.php?ref=IJSTR-0420-34427
+Nguyen Chau Giang
+, Thiem Hoang, and
+Le Ngoc Tram
+, 2020: Time-varying Extinction, Polarization, and Colors of Type Ia Supernovae due to Rotational Disruption of Dust Grains.
+The Astrophysical Journal, 888, 93
+,
+https://doi.org/10.3847/1538-4357/ab5d37
+.
+Herrmann, M.,
+T. Ngo-Duc
+, L. Trinh-Tuan, 2020: Impact of climate change on sea surface wind in Southeast Asia, from climatological average to extreme events: results from a RegCM4 dynamical downscaling of CNRM-CM5 in the CORDEX-SEA framework.
+Climate Dynamics
+,
+https://doi.org/10.1007/s00382-019-05103-6
+.
+Tong Si Son
+, Jean-Paul Deroin, and Pham Thi Lan, 2020: An optimal waterline approach for studying tidal flat morphological changes using remote sensing data: A case of the northern coast of Vietnam.
+Estuarine, Coastal and Shelf Science, 236: 5
+,
+https://doi.org/10.1016/j.ecss.2020.106613
+Tong Si Son
+, Thi Lan Pham, Quoc Long Nguyen, Thi Thu Ha Le, Le Hung Trinh, Xuan Cuong Cao, Adeel Ahmad, Thi Huyen Ai Tong, 2020: The Study Of Land Cover Change Using Change Vector Approach Integrated With Unsupervised Classification Method: A Case In Duy Tien (Vietnam).
+Geography, Environment, Sustainability, 13: 2, 175-184
+,
+https://doi.org/10.24057/2071-9388-2019-62
+Tong Si Son
+, Quang Toan LE, Phan Long VU, Thi-Lan PHAM, Le Thi Thu Ha, Thi-Huyen-Ai TONG, Vu Giang NGUYEN, 2020: Coupling Satellite Images and Unmanned Aerial Vehicle Data to Monitor the Exploitation of Open-Pit Mine.
+Inżynieria Mineralna-Journal of the Polish Mineral Engineering Society, 1: 2, 291–300
+,
+http://www.potopk.com.pl/archiwum.html
+Bui Ngoc Quy, Le Dinh Hien, Nguyen Quoc Long,
+Tong Si Son
+, Duong Anh Quan, Pham Van Hiep, Phan Thanh Hai, Pham Thi Lan, 2020: Method of Defining the Parameters for UAV Point Cloud Classification Algorithm.
+Inżynieria Mineralna-Journal of the Polish Mineral Engineering Society, 1: 2, 49–56
+,
+http://www.potopk.com.pl/archiwum.html
+Giang Tuan Linh, Dang Kinh Bac, Le Quang Toan, Nguyen Vu Giang,
+Tong Si Son
+, Pham Van-Manh, 2020: U-Net Convolutional Networks for Mining Land Cover Classification Based on High-Resolution UAV Imagery.
+IEEE Access, 8, 186257-186273
+,
+https://doi.org/10.1109/ACCESS.2020.3030112
+H. Sugai, …,
+D.-T. Hoang
+, …, 27 January 2020: Updated Design of the CMB Polarization Experiment Satellite LiteBIRD.
+Journal of Low Temperature Physics, 199, pages1107–1117
+,
+https://doi.org/10.1007/s10909-019-02329-w
+Chia sẻ
+0
+Thông tin liên quan
+Các công bố khoa học năm 2024
+Các công bố khoa học năm 2023
+Các công bố khoa học năm 2022

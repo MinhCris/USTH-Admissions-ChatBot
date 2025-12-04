@@ -1,0 +1,22 @@
+URL: https://usth.edu.vn/en/dr-doan-nhat-quang-6251/
+Title: Dr. Doan Nhat Quang
+================================================================================
+## Qualifications
+
+*   **2009:** Engineer, National Institute of Applied Sciences of Rouen, France
+*   **2009:** Master's Degree, University of Rouen Normandy, France
+*   **2013:** PhD, Université Paris 13 Nord, France
+
+## Research Interests
+
+*   Machine Learning
+*   Data Mining
+*   Information Retrieval
+*   Neural Networks
+
+## Publications
+
+*   Tran Khanh Dung, Doan Nhat Quang, Dang Thanh Trung, 2019, *A Precise Method for Modelling Service Systems using UML*, INTERNATIONAL JOURNAL OF ENGINEERING RESEARCH & TECHNOLOGY (IJERT) Volume 08, Issue 07 (July 2019)
+*   Nguyen Huu Hai, Doan Nhat Quang, Pham Thanh Nam, and Phan Trung Kien – *Customer clustering based on purchased items from social network* – In Proceeding of the 7th Conference on Information Technology and Its Application, 28 September 2018, DaNang, Vietnam.
+*   Nhat-Quang Doan, Hanane Azzag, Mustapha Lebbah – *Hierarchical Laplacian Score for unsupervised feature selection* – IEEE World Congress on Computational Intelligence (IEEE WCCI 2018). In Proceeding of International Joint Conference on Neural Networks (IJCNN 2018), 8 – 13 July 2018, Rio de Janeiro, Brazil.
+*   Chi Cuong Nguyen, Giang Son Tran, Thi Phuong Nghiem, Nhat Quang Doan, Damien Gratadour, Jean Christophe Burie, Chi Mai Luong, “Towards Real-Time Smile Detection based on Faster Region Convolutional Neural Network” in Proceedings of the 1st International Conference on Multimedia Analysis and Pattern Recognition, MAPR’18, 2018.

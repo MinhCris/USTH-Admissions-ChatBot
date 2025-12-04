@@ -1,0 +1,53 @@
+URL: https://usth.edu.vn/le-bao-ve-luan-van-thac-si-nganh-cong-nghe-thong-tin-va-truyen-thong-nam-2022-14121/
+Title: Lễ bảo vệ luận văn Thạc sĩ ngành Công nghệ thông tin và Truyền thông năm 2022
+================================================================================
+Lễ bảo vệ luận văn Thạc sĩ ngành Công nghệ thông tin và Truyền thông năm 2022
+Ngày 04 và 06/10/2022, Khoa Công nghệ thông tin và Truyền thông (USTH) đã tổ chức Lễ bảo vệ luận văn Thạc sĩ ngành Công nghệ thông tin và Truyền thông cho các học viên của Khoa.
+Lễ bảo vệ luận văn Thạc sĩ có sự tham dự của lãnh đạo khoa là Tiến sĩ Trần Giang Sơn, Đồng Trưởng khoa
+và Giáo sư Lilian Aveneau, giảng viên Đại học Poitiers (Pháp), với tư cách là chủ tịch Hội đồng đánh giá luận văn, đồng thời là điều phối chương trình Thạc sĩ
+. Tham dự Hội đồng còn có các
+giảng viên cơ hữu
+của khoa cũng như các giáo sư, nhà nghiên cứu, giảng viên quốc tế thuộc các trường đại học đối tác Pháp (tham gia theo hình thức trực tuyến),
+với tư cách là phản biện
+.
+Bên cạnh đó,
+thành viên khách mời của buổi lễ
+còn có sự góp mặt của giảng viên hướng dẫn, bạn bè của học viên.
+Nội dung các đề tài tham gia bảo vệ xoay quanh nhiều chủ đề hấp dẫn và cập nhật những xu hướng mới nhất trong lĩnh vực công nghệ thông tin và truyền thông, đồng thời mang tính ứng dụng cao và có thể tạo công cụ hỗ trợ trong cả các lĩnh vực khác.
+Các học viên đã trải qua một đợt thực tập từ 3-6 tháng tại doanh nghiệp hoặc phòng thí nghiệm. Báo cáo viết và thuyết trình trước hội đồng tất cả bằng tiếng Anh.
+Một số đề tài của các học viên như:
+Detecting landmarks on insect wings using keypoint matching method
+(Học viên Hà Viễn Dương, M2),
+Train image-text foundation model(s) for Vietnamese language
+(Học viên Vũ Đinh Anh, M1),
+Development of tools to enables to use Virtual Reality with GAMA simulations
+(Học viên Lê Nguyên Khôi, M1),
+Development of tools to enable users to interact with simulations through tangible interfaces
+(Học viên Hồ Đức Trung, M1)
+, Develop mobile application multiple platform by flutter
+(Hoc viên Nguyễn Tất Hùng, M1)
+, Handwritten signature verification
+(Học viên Phạm Minh Long, M1),
+Human Single Camera Tracking
+(Học viên Nguyễn Ngọc Sơn, M1),
+Indexing and retrieval microservice for data lake
+(Học viên Phạm Phan Bách, M1).
+Một số hình ảnh các học viên thuyết trình Luận văn thạc sĩ:
+Sau phần thuyết trình của học viên, các thành viên trong Hội đồng đã đưa ra những nhận xét, gợi ý và định hướng hướng nghiên cứu giúp học viên tiếp tục phát triển đề tài tiếp theo trong tương lai. Theo đánh giá của các thành viên trong Hội đồng, các học viên Thạc sĩ đã có quá trình học tập nghiêm túc, trình bày được những kết quả nghiên cứu có giá trị khoa học và tính ứng dụng cao trong thực tiễn. Tuy nhiên, một số bài luận vẫn cần cải thiện thêm và đòi hỏi sự đầu tư nghiên cứu chi tiết hơn từ học viên.
+Các học viên lắng nghe phản biện từ Hội đồng
+Sau khi kết thúc buổi lễ, anh Hà Viễn Dương (hiện là quản lý tại MobiFone), một trong các học viên tham gia bảo vệ Luận văn thạc sĩ, chia sẻ: “Lựa chọn học Thạc sĩ Công nghệ thông tin và Truyền thông tại USTH là lựa chọn vô cùng đúng đắn. Tại đây, anh được trải nghiệm môi trường học tập quốc tế ngay tại Việt Nam đồng thời có thể lấy bằng của cả USTH và bằng Master của đại học Pháp sau khi tốt nghiệp
+(Đại học Poitiers)
+.
+K
+hi biết đến
+Chương trình cấp 2 bằng song song
+và Đại học Pháp
+cho Thạc sĩ Công nghệ Thông  tin và Truyền thông tại USTH
+, anh đã thay đổi ý định đi du học và chọn theo học Master tại khoa ICT của trường. Chương trình học Thạc sĩ ICT 2 năm tại USTH thật sự khó và nhiều thử thách, các giảng viên của Khoa ở Việt Nam và các giảng viên nước ngoài ở các trường đại học Pháp đều rất nghiêm khắc trong giảng dạy, nhưng đồng thời cũng rất nhiệt tình, thân thiện và luôn sẵn sàng giúp đỡ học viên. Tuy đã có kinh nghiệm lâu năm trong lĩnh vực công nghệ thông tin và truyền thông, anh vẫn được cập nhật rất nhiều kiến thức mới, dẫn đầu xu hướng, và rất hữu ích cho công việc của anh khi theo học tại USTH”. Cuối cùng anh xin gửi lời cảm ơn chân thành đến các thầy cô và nhắn nhủ các bạn học viên đang dự định theo học Thạc sĩ ICT hãy chọn USTH nếu bạn có mong muốn được “học thật”, sẵn sàng thử thách và phát triển bản thân.
+Đây cũng là lời tri ân của các học viên tới khoa Công nghệ thông tin và Truyền thông (USTH), các giảng viên hướng dẫn đã hỗ trợ và giúp đỡ hết sức tận tình, tạo mọi điều kiện thuận lợi, động viên tinh thần cho học viên trong suốt quá trình học tập, nghiên cứu.
+Từ năm học 2022, chương trình được cập nhật nhiều môn mới như (Data visualization, Machine Learning, Deep Learning,…) để phù hợp với sự phát triển của ngành và nhu cầu thực tế của mảng phân tích khoa học dữ liệu (Data Science).
+Mọi thông tin chương trình Thạc sĩ được mô tả rất chi tiết tại:
+https://usth.edu.vn/thac-si-nganh-cong-nghe-thong-tin-va-truyen-thong-7238/
+Chúc các học viên Thạc sĩ ICT sẽ tiếp tục vững vàng và thành công trên con đường sự nghiệp tiếp theo!
+Chia sẻ
+0

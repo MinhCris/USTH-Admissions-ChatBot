@@ -1,0 +1,47 @@
+URL: https://usth.edu.vn/en/dr-bui-quang-thanh-9215/
+Title: Dr. Bui Quang Thanh
+================================================================================
+## Qualifications
+
+*   **2008:** B.Eng. Mechatronics Engineering, Hanoi University of Science and Technology, Vietnam
+*   **2011:** M.Sc. Precision Mechatronics Engineering, Minghsin University of Science and Technology (MUST), Taiwan
+*   **2017:** Ph.D. Nano-mechatronics, Korea University of Science and Technology (UST), South Korea
+*   **2018:** Postdoctoral Fellow, Korea Institute of Machinery and Materials
+
+## Research Interests
+
+*   Structure/System Design, Dynamics, Measurement and Control
+*   Signal Processing, Feature Extraction and Data Analytics
+*   Prognostics and Health Management
+*   Fluid Dynamics: Aerodynamics and Hydrodynamics
+
+## Awards
+
+*   **2014:** Excellent Mentor Award, Korea University of Science and Technology
+*   **2013:** Best Poster Award, Vibration and Control Conference, The Korea Society of Manufacturing Technology Engineers
+
+## Publications
+
+*   Bui QT, Ro SK, Park JK (2017) A static model for micro-pattern forming prediction in rolling-based surface texturing. *International Journal of Advanced Manufacturing Technology*: DOI 10.1007/s00170-017-0345-7
+*   Bui QT, Ro SK, Park JK (2016) Controlling the depth of micro-channels formed during rolling-based surface texturing. *Journal of Korea Society of Manufacturing Technology Engineers*: DOI 10.7735/ksmte.2016.25.6.410
+
+## Conferences
+
+*   Bui QT, Ro SK, Park JK (2018) Actuator design for adaptive nut in smart ball screw system. *Proceedings of KSMTE spring conference*, Daejeon-Korea
+*   Bui QT, Ro SK, Park JK (2017) An investigation on dynamic modeling of a preload adjustable ball screw system. *Proceedings of the 7th international conference on Manufacturing, Machine Design and Tribology*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2017) A study on monitoring ball screw defects through ball pass frequency. *Proceedings of KSMTE spring conference*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2016) A proposed method for controlling micro-channel forming in rolling-based surface texturing. *Proceedings of The International Conference on Micro Manufacturing (ICOMM)*, California-USA, Paper#18
+*   Bui QT, Ro SK, Park JK (2016) An elastic-plastic deformation analysis on micron textured lamina surface in rolling contact. *Proceedings of International conference on manufacturing technology engineers (ICMTE)*, Seoul-Korea
+*   Bui QT, Ro SK, Park JK (2016) A static model for micro-pattern forming prediction in rolling based surface texturing. *Proceedings of KSMTE spring conference*, Daejeon-Korea
+*   Bui QT, Ro SK, Park JK (2016) An analysis on load and micro plastic deformation behavior in rolling-based surface texturing. *Proceedings of KSMTE autumn conference*, Jeju-Korea
+*   Ro SK, Bui QT, Park JK, Ehmann K (2016) Desktop Roll Machine for Forming Corner-Cubic Micro Patterns on Biomedical Needles for Ultrasound Visibility. *Proceedings of ICOMM*, California-USA, Paper#123
+*   Bui QT, Ro SK, Park JK (2015) Oscillating roller method for micro dimples forming in rolling-based surface texturing. *Proceedings of KSMTE spring conference*, Daejeon-Korea
+*   Bui QT, Ro SK, Park JK (2015) Dynamic analysis and displacement simulation of a Piezoelectric-driven compliant mechanism. *Proceedings of KSMTE autumn conference*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2014) Design and analysis on a high-precision flexure-based mechanism. *Proceedings of International conference on manufacturing technology engineers (ICMTE)*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2013) PID control for piezoelectric-used precision positioning in micro rolling machine. *Proceedings of KSMTE spring conference*, Busan-Korea
+*   Bui QT, Ro SK, Park JK (2013) Design and analysis for position control of a 2-DOF Roller in Micro-Rolling Machine, *Vibration and Control Division Conference 2013*, Gumi-Korea
+*   Bui QT, Ro SK, Park JK (2013) Roller Position-Based Deformation Control of Micro Surface Texturing, *Proceedings of ICMTE*, Shanghai-China
+*   Bui QT, Ro SK, Park JK (2013) A study on relationship between rolling Force and channel Deformation in Surface Texturing, *Proceedings of KSMTE Autumn Conference*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2012) Estimating Roll Displacement and Aluminum Surface Deformation During Micro-rolling Process. *Proceedings of KSMTE spring conference*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2012) Analysis of Grid-pattern on Metal Sheet by Micro Roll Texturing Process. *Proceedings of International symposium on Green Manufacturing and Applications (ISGMA)*, Jeju-Korea
+*   Bui QT, Ro SK, Park JK (2012) A study on relationship between pattern size and roll displacement of micro-rolling system, *Proceedings of ICMTE*, Seoul-Korea

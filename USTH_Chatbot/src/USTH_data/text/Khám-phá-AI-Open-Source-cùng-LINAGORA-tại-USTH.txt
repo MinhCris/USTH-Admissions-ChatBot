@@ -1,0 +1,50 @@
+URL: https://usth.edu.vn/kham-pha-ai-open-source-cung-linagora-tai-usth-25157/
+Title: Khám phá AI & Open Source cùng LINAGORA tại USTH
+================================================================================
+## LINAGORA & USTH Workshop: AI & Open Source - Shaping the Future of Technology
+
+**Date:** April 10, 2025
+
+**Location:** University of Science and Technology of Hanoi (USTH)
+
+**Event:**  Workshop "AI & Open Source: Shaping the Future of Technology," co-organized by USTH and LINAGORA VIETNAM.
+
+**Objective:** To provide USTH students with insights into international technological thinking and to explore career opportunities within the open-source software and artificial intelligence fields.
+
+**Key Participants:**
+
+*   **LINAGORA:**
+    *   Mr. Alexandre Zapolsky - Founder and Chairman
+    *   Mr. Stéphane Bruley - Chief Technology Officer
+    *   Mr. René Cordier - Java Backend Team Leader
+    *   Ms. Nghiêm Thị Tuyết Nhung - Human Resources Director
+*   **USTH:**
+    *   Dr. Trần Hoàng Tùng - Vice Dean, Faculty of Information and Communication Technology
+    *   Ms. Phạm Thị Thanh Nga - Head of Student Affairs Department
+    *   USTH students interested in AI and open-source software
+
+**Highlights:**
+
+*   **"Make AI Great Again" by Mr. Alexandre Zapolsky:**
+    *   Shared perspectives on the future of AI.
+    *   Emphasized that AI represents a nation's culture, values, and digital sovereignty.
+    *   Advocated for Vietnam to develop an independent, open AI ecosystem that serves the common good.
+    *   **Quote:**  "We need an AI that reflects the spirit and culture of Vietnam."
+*   **"Beyond the Code: Unlocking Opportunities with Linagora’s Open Source DNA" by Mr. Stéphane Bruley:**
+    *   Presented the practical value of open-source software.
+    *   Highlighted opportunities for learning through real-world projects, contributing to the global community, and career development at LINAGORA.
+    *   **Quote:** "With open source, you don't just learn to code – you make your mark on the world's technology map."
+*   **"The Rise of Open-Source AI: Unlocking the Future with Open AI Models" by Dr. Trần Hoàng Tùng:**
+    *   Discussed the development of open-source AI models like LLaMA 4, DeepSeek V3, and OpenEuroLLM, which are approaching the performance of commercial models such as GPT-4.
+    *   Emphasized the trend of "AI democratization," creating opportunities for students to contribute to, improve, and innovate AI applications.
+    *   **Quote:** "You don't need to work at OpenAI or Google to shape the future of AI – the tools are open, and the doors are open to you."
+
+**Overall Impact:**
+
+The workshop provided USTH students with new knowledge and insights into the roles of AI and open-source software in global digital transformation.  It marked the beginning of a long-term partnership between USTH and LINAGORA aimed at developing high-quality technology human resources and contributing to a sustainable digital economy for Vietnam.
+
+**Related Information:**
+
+*   USTH Talk 2025: Dialogue forum between students and the school for a better learning environment
+*   Internship & Career Fair 2025: DISCOVER – CONNECT – SUCCEED
+*   Career Fair 2024 – Golden opportunities for students to enter promising green careers

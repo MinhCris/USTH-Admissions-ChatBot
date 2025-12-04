@@ -1,0 +1,26 @@
+URL: https://usth.edu.vn/en/dr-nguyen-ngoc-duc-5138/
+Title: Dr. Nguyen Ngoc Duc
+================================================================================
+**Qualifications**
+
+*   **PhD (2021)**: University of Science and Technology of Hanoi & University Grenoble Alpes – France (co-tutelle PhD program)
+
+**Research Interests**
+
+*   Designing devices for energy conversion and storage
+
+**Teaching Interests**
+
+*   Nanochemistry
+*   Catalysis
+*   Chemistry of Materials in Energy Conversion and Storage II
+
+**Publications**
+
+1.  **Le, H. V.**, **Nguyen, M. D.**, **Pham, Y. T. H.**, **Nguyen, D. N.**, **Le, L. T.**, Han, H., Tran, P. D. (2021). Decoration of AgOx hole collector to boost photocatalytic water oxidation activity of BiVO4 photoanode. *Materials Today Energy*, *21*, 100762.
+2.  **Truong, Q. D.**, Nakayasu, Y., **Nguyen, Q. T.**, **Nguyen, D. N.**, **Nguyen, C. T.**, Devaraju, M. K., Rangappa, D., Nayuki, K., Sasaki, Y., Tran, P. D., Tomai, T., Honma, I. (2020). Defect-rich exfoliated MoSe2 nanosheets by supercritical fluid process as an attractive catalyst for hydrogen evolution in water. *Applied Surface Science*, *505*, 144537.
+3.  **Truong, Q. D.**, Yin, L.-C., **Hung, N. T.**, **Nguyen, D. N.**, Gambe, Y., Nayuki, K., Sasaki, Y., Kobayashi, H., Saito, R., Tran, P. D., Honma, I. (2020). Anionic redox in a-(Mo3S11)n polymer cathode for all-solid-state Li-ion battery. *Electrochimica Acta*, *332*, 135218.
+4.  **Tran, T. D.**, **Nguyen, M. T. T.**, **Le, H. V.**, **Nguyen, D. N.**, **Truong, Q. D.**, Tran, P. D. (2018). Gold nanoparticles as an outstanding catalyst for the hydrogen evolution reaction. *Chemical Communications*, *54*(27), 3363.
+5.  **Nguyen, D. N.**, **Nguyen, L. N.**, **Nguyen, P. D.**, Thu, T. V., **Nguyen, A. D.**, Tran, P. D. (2016). Crystallization of Amorphous Molybdenum Sulfide Induced by Electron or Laser Beam and Its Effect on H2-Evolving Activities. *The Journal of Physical Chemistry C*, *120*(50), 28789.
+
+*Note: Authors in bold are assumed to be primary authors.  This is based on the format of the original document.*

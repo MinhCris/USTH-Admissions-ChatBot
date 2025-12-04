@@ -2,9 +2,14 @@
 
 import os
 import json
-from sentence_transformers import SentenceTransformer
+import google.generativeai as genai
 from tqdm import tqdm
 import hashlib
+from dotenv import load_dotenv
+
+load_dotenv()
+# Configure Gemini
+genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 # Thêm hàm để tính hash của tệp
 
@@ -30,12 +35,13 @@ def save_processed_files(processed_files, processed_files_path):
         json.dump(processed_files, f, indent=4)
 
 
-model = SentenceTransformer('all-MiniLM-L6-v2')
-
-
 def create_embedding(text):
-    embedding = model.encode(text)
-    return embedding.tolist()
+    embedding = genai.embed_content(
+        model="models/embedding-001",
+        content=text,
+        task_type="retrieval_document"
+    )
+    return embedding["embedding"]
 
 
 def process_embeddings(input_dir, output_file, processed_files_path):

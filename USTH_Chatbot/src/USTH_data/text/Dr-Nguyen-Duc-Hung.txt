@@ -1,0 +1,25 @@
+URL: https://usth.edu.vn/en/dr-nguyen-duc-hung-9458/
+Title: Dr. Nguyen Duc Hung
+================================================================================
+**Qualifications**
+
+*   **2012:** Bachelor of Aerospace Engineering, Hanoi University of Science and Technology.
+*   **2014:** Master of Aerospace Engineering, Bandung Institute of Technology (ITB), Indonesia.
+*   **2020:** Doctorate in Aerospace Engineering, Nagoya University, Japan.
+
+**Research Interests**
+
+*   Flight Dynamics and Testing
+*   Attitude and Heading Reference System – AHRS.
+*   Guidance, Navigation and Control (GN&C) of UAVs and small Satellites.
+*   Launch Vehicle Trajectory Optimization.
+
+**Publications**
+
+*   Satoru Suganuma, Kohei Shimamura, Maho Matsukura, **Duc Hung Nguyen**, Koichi Mori: “28 GHz Microwave-powered propulsion efficiency for free-flight demonstration”, *Journal of Spacecraft and Rockets*, 59 (2022), pp. 342-347.
+
+*   **Nguyen Duc Hung**, Satoru Suganuma, Kohei Shimamura and Koichi Mori: “Millimeter Wave Power Transfer to an Autonomously Controlled Micro Aerial Vehicle”, *Transactions of the Japan Society for Aeronautical and Space Sciences*, 63 (2020), pp. 101-108.
+
+*   **Nguyen Duc Hung**, Yu Liu and Koichi Mori: “Unsteady Aerodynamic Parameters Estimation of Multirotor Helicopter”, *Transactions of the Japan Society for Aeronautical and Space Sciences*, 62 (2019), pp. 32-40.
+
+*   **Nguyen Duc Hung**, Yu Liu and Koichi Mori: “Experimental Study for Aerodynamic Performance of Quadrotor Helicopter”, *Transactions of the Japan Society for Aeronautical and Space Sciences*, 61 (2018), pp. 29-39.

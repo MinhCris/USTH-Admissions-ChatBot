@@ -1,0 +1,60 @@
+URL: https://usth.edu.vn/nhom-sinh-vien-usth-thoi-hon-cho-cay-coi-23692/
+Title: Nhóm sinh viên USTH “thổi hồn” cho cây cối, giải Nhất cuộc thi RESET 2024
+================================================================================
+## USTH Students "Breathe Life" into Plants, Win First Prize at RESET 2024
+
+The Nature Voice application, combining Artificial Intelligence (AI) and Internet of Things (IoT) technology to create a bridge between humans and nature, developed by a team of students from the Faculty of Information Technology and Communications at USTH, has won first prize at the RESET 2024 competition. The competition was organized by the Ho Chi Minh Communist Youth Union of Hanoi City.
+
+**RESET 2024 Competition:**
+
+The competition, "Technological Challenge Applying Artificial Intelligence to Connecting the Supply Chain of Small and Medium Enterprises (RESET 2024)", was organized by the Hanoi Youth Union. Its objectives are to:
+
+*   Promote learning about Artificial Intelligence (AI).
+*   Encourage ideas for digital transformation, innovation, green economy, and sustainable development.
+*   Foster the creation of practical technological products, solutions, and services for the economy and society.
+
+The competition attracted 1,000 contestants from universities, colleges, and academies. The USTH student team, consisting of Nguyễn Khắc Công (Data Science), Nguyễn Văn Phú (Data Science), Bùi Đinh Lam (Data Science), Nguyễn Trọng Nghĩa (Information Technology - Communications), and Nguyễn Quang Ngọc (Information Technology - Communications), with their Nature Voice application, excelled among the many promising competitors to win the top prize.
+
+**Origin of the Idea: Love for Nature**
+
+Nature Voice was born from a real-world problem: today's young generation, especially Gen Z and Gen Alpha, grow up in a digital environment where exposure to nature is becoming increasingly limited. This leads to a reduced awareness of environmental protection and a weakened connection with nature.
+
+The research team observed a gap in the market: the lack of products that are both interactive and educational to promote environmental protection awareness. The idea of turning plants into "friends" who can "talk" and express emotions was born from this observation.
+
+"We want everyone who takes care of plants not just to see it as a responsibility, but also as a joy and inspiration. The fact that plants can 'talk' will help create an emotional connection, thereby forming the habit of caring for plants and loving nature in the most natural way," shared Nguyễn Khắc Công, the team leader.
+
+**Unique Features of Nature Voice**
+
+Nature Voice is an application that combines Artificial Intelligence (AI) and Internet of Things (IoT) technology to create a bridge between humans and nature, especially for young people. This project addresses the lack of connection with nature and helps young people form the habit of caring for plants and protecting the environment in a natural way through interesting and highly interactive experiences.
+
+**Key Features:**
+
+*   **AI and IoT Integration:** The application uses compact IoT sensors attached to the plant pots to measure important environmental factors such as soil moisture, surrounding temperature, and light levels.
+*   **Data Processing and Feedback:** These sensors send data to a mobile application where AI processes and converts the information into vivid feedback. For example, the plant can "talk" to the caregiver as a real friend, with simple but emotional answers like, "I feel great, thank you for taking care of me!" or "I'm thirsty, please water me!"
+*   **Plant "Personality":** Each plant will have its own "personality," created by AI based on how the user cares for the plant.
+*   **Smart Alerts and Monitoring:** The application helps users monitor the plant's condition and prompts them with notifications when the plant needs water, light, or a change of location. Features such as plant health checks via images (taking photos and analyzing leaves to detect signs of disease or nutrient deficiency) help users identify problems early and take timely corrective measures.
+*   **Social Media Integration:** Nature Voice connects with social media platforms like TikTok and Instagram, allowing users to share their plant care moments. This encourages users to continue caring for their plants and creates a strong community to spread the message of green living and environmental protection.
+
+Nguyễn Quang Ngọc, a team member, emphasized that Nature Voice is not only a plant care tool but also an educational platform for environmental protection, helping users connect with, understand, and love nature more through technology.
+
+**Challenges and Growth:**
+
+The team faced significant challenges during the 3-month project, including developing natural language AI that allows plants to "talk" realistically, not mechanically. Nguyễn Văn Phú explained:
+
+"We encountered many difficulties when integrating natural language AI technology with IoT sensors, such as how to process the data accurately and meaningfully while facing limitations in time and resources, especially in developing the interactive communication features of the plants without being too complex. However, thanks to the close coordination among the team members, we overcame these challenges."
+
+The team also faced challenges in integrating hardware with software to ensure the IoT sensors functioned stably and accurately. Despite this, the members persevered with their passion and teamwork to solve the issues.
+
+"Every time we successfully tested, making the plants more and more 'alive,' we felt happy and gained a lot of motivation," shared Bùi Đình Lam.
+
+Through the project, the team honed effective coordination skills, from clearly assigning tasks to seamlessly integrating hardware and software, while also enhancing their expertise in AI, IoT, and product development. The project also provided the opportunity for team members to understand the practical needs of users and how to build highly applicable solutions – a key to success in the field of Information Technology.
+
+**Future Vision:**
+
+The Nature Voice project is highly regarded for bringing a new advancement in the field of plant care technology and for its profound environmental education significance. The application helps users, especially young people, raise their awareness of protecting nature by better understanding the needs and "emotions" of plants. At the same time, Nature Voice encourages the formation of green and sustainable living habits by creating the inspiration to care for plants regularly. With the social media connection feature, the application hopes to create an inspiring green living movement, where users can share their plant care moments on platforms like TikTok and Instagram.
+
+The research team is currently developing the beta version and seeking investors to bring the product to market, with the ambition of expanding its features to include smart home integration and outdoor plant care.
+
+Nguyễn Trọng Nghĩa, a Nature Voice team member, expressed the hope that the project will not only be limited to plant care but will also build a strong user community where people can share experiences and spread the message of environmental protection.
+
+The Nature Voice application is not only a testament to the creativity of the young Vietnamese generation but also affirms the potential of technology in creating a more sustainable world.

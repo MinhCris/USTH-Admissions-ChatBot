@@ -1,0 +1,27 @@
+URL: https://usth.edu.vn/khoa-trung-tam/innovation-hub-uih/khoi-nghiep-uih/gioi-thieu-san-pham/
+Title: Giới thiệu sản phẩm
+================================================================================
+## Product Introductions
+
+**1. AI Software for Lung Nodule Detection**
+
+*   **Product Description:** AI software application utilizing AI models to assist in identifying and classifying lung nodules on CT scans. This facilitates the detection and categorization of nodules.
+    *   [Details]
+
+**2. GEL RUTIN ETHOSOMES**
+
+    *   [Details]
+
+**3. BERBERINE NANO LIPID GEL**
+
+    *   [Details]
+
+**4. USTH Research Group Announces "Artificial Leaf" with 1.9% Efficiency**
+
+*   **Summary:** A research group at USTH has announced the results of their research on creating an "artificial leaf" capable of producing H2 fuel from water and sunlight.
+    *   [Details]
+
+**5. Report on the Successful Development of the "Artificial Leaf" on VTV1**
+
+*   **Summary:**  A report focusing on the development of clean and sustainable energy through the production of hydrogen fuel, based on the research by the Chemistry research group in Transformation and Storage.
+    *   [Details]

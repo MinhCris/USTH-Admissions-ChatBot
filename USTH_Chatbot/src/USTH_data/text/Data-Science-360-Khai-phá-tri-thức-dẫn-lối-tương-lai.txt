@@ -1,0 +1,40 @@
+URL: https://usth.edu.vn/data-science-360-khai-pha-tri-thuc-dan-loi-tuong-lai-25494/
+Title: Data Science 360° - Khai phá tri thức, dẫn lối tương lai
+================================================================================
+## Data Science 360° – Khai Phá Tri Thức, Dẫn Lối Tương Lai
+
+**Join us for an insightful event exploring the world of Data Science!**
+
+**Date & Time:** May 23, 2025, 14:00 – 16:30
+
+**Location:** Hội trường A30, 18 Hoàng Quốc Việt, Cầu Giấy, Hà Nội
+
+**Presented by:** USTH in collaboration with One Mount Group
+
+**Guest Speaker:** Anh Trần Chí Cương - Data Science Technical Lead, One Mount Group
+
+**About the Event:**
+
+In the age of digital transformation, Data Science has become a leading field shaping the future of technology and business. This event offers students a practical perspective, going beyond theory to demonstrate how data drives decision-making.
+
+**Event Highlights:**
+
+*   **Real-world Data Science Workflow:** Understand the practical workflow of a Data Scientist, from raw data to actionable insights.
+*   **Case Studies from One Mount Group:** Learn about real-world projects, data processing methods, and value extraction within a leading company.
+*   **Essential Skills for Success:** Discover the key technical and soft skills needed to excel in the data field.
+*   **Career Paths & Opportunities:** Receive career guidance, from Data Analyst to Machine Learning Engineer.
+*   **Learning Resource Recommendations:** Get recommendations for valuable learning resources, from beginner to advanced levels.
+*   **Q&A Session:** Engage directly with experts and have your questions answered.
+
+**Why You Should Attend:**
+
+*   Gain cutting-edge knowledge from a leading technology company.
+*   Receive clear guidance on career paths in Data Science.
+*   Receive free learning materials after the event.
+*   Network with experts and fellow students passionate about data.
+
+**Register Now:**
+
+[https://forms.gle/PdnekyV6qJgSL1mu9](https://forms.gle/PdnekyV6qJgSL1mu9)
+
+**Data is more than just numbers – it's the key to the future.** Join USTH to explore the landscape of Data Science through a practical lens.

@@ -1,0 +1,73 @@
+URL: https://usth.edu.vn/khoi-dong-chuong-trinh-thuc-tap-cho-sinh-vien-usth-tai-tap-doan-viettel-3606/
+Title: Khởi động chương trình thực tập cho sinh viên USTH tại Tập đoàn Viettel
+================================================================================
+Khởi động chương trình thực tập cho sinh viên USTH tại Tập đoàn Viettel
+Từ tháng 2 năm 2022, chương trình thực tập cho sinh viên USTH thuộc 3 ngành: Vũ trụ và Ứng dụng, An toàn thông tin, Công nghệ thông tin và Truyền thông tại Tập đoàn Viettel sẽ chính thức khởi động. Đây là hoạt động đầu tiên bắt đầu chuỗi sự kiện hợp tác trong đào tạo giữa hai bên trong năm nay.
+Cách mạng công nghiệp 4.0 đang diễn ra nhanh và mạnh mẽ trên nhiều phương diện của đời sống xã hội. Trong xu thế này, USTH đã có những bước chuyển mình linh hoạt, thắt chặt sợi dây liên kết giữa trường đại học – doanh nghiệp nhằm trang bị cho sinh viên những kiến thức, kỹ năng thiết yếu đáp ứng nhu cầu của thị trường lao động.
+Trong khuôn khổ thỏa thuận hợp tác với Tập đoàn Viettel, sinh viên USTH không chỉ có cơ hội được học tập dưới sự giảng dạy, hướng dẫn của các chuyên gia hàng đầu đến từ doanh nghiệp Công nghệ – Viễn thông hàng đầu Việt Nam mà còn có cơ hội trở thành thực tập sinh tại các công ty trực thuộc đơn vị này. Đây là bước khởi đầu quan trọng, tạo nền tảng thuận lợi để sinh viên “cọ xát” với môi trường làm việc chuyên nghiệp, tích lũy kinh nghiệm thực tế, đồng thời tiếp cận với các cơ hội tuyển dụng ngay sau khi tốt nghiệp.
+Cụ thể, tháng 2/2022, Viettel sẽ có chương trình thực tập dành riêng cho sinh viên các ngành đào tạo: Vũ trụ và Ứng dụng, An toàn thông tin, Công nghệ thông tin và Truyền thông tại 6 công ty trực thuộc Tập đoàn. Đây là hoạt động đầu tiên khởi đầu cho chuỗi các sự kiện hợp tác giữa Nhà trường và Tập đoàn Viettel trong năm nay.
+Thông tin cụ thể về các vị trí thực tập, công ty nhận thực tập, mô tả công việc và tiêu chí tuyển dụng đã được các Khoa chuyên môn gửi đến sinh viên. Sinh viên quan tâm có thể tìm hiểu và nộp hồ sơ ứng tuyển.
+CÁC VỊ TRÍ THỰC TẬP TẠI TẬP ĐOÀN VIETTEL
+STT
+Công ty
+Vị trí
+1
+Tổng Công ty Công Nghiệp Công Nghệ Cao Viettel
+Thực tập sinh Trí tuệ nhân tạo
+2
+Thực tập sinh Phát triển phần mềm ứng dụng
+3
+Thực tập sinh Phát triển Back-end
+4
+Tổng Công ty Mạng lưới Viettel
+Thực tập sinh QHTK CNTT/Thực tập sinh Tối ưu ứng dụng CNTT/Thực tập sinh Thiết kế Triển khai CNTT
+5
+Thực tập sinh ATTT
+6
+Thực tập sinh IP Cố định băng rộng, truyền hình
+7
+Ban Quản trị dữ liệu Viettel
+Thực tập sinh Phát triển luồng dữ liệu lớn (Data Warehouse ETL Developer)
+8
+Thực tập sinh Phát triển ứng dụng dữ liệu (Data Application Engineer)
+9
+Thực tập sinh JS Developer/Python Developer
+10
+Thực tập sinh Phân tích dữ liệu (Data Analyst)
+11
+Tổng Công ty Giải pháp Doanh nghiệp Viettel (VTS)
+Thực tập sinh Giải pháp nghiệp vụ (Business Analyst)
+12
+Thực tập sinh kiểm thử phần mềm (Tester)
+13
+Thực tập sinh phát triển phần mềm (Software Engineer)
+14
+Tổng Công ty Dịch vụ số Viettel – Viettel Digital
+Thực tập sinh phát triển Java (Java Developer Intern)
+15
+Java Intern (Trung tâm Công nghệ)
+16
+Thực Tập Sinh Kiểm Thử (Tester Intern)
+17
+DevOps Intern
+18
+Viettel Cyber Security (Công ty An ninh mạng Viettel)
+1. Malware/ Exploit
+2. Nghiên cứu an ninh hệ thống web.
+3. Nghiên cứu an ninh mạng lõi viễn thông (hoặc vô tuyến)
+4. Lập trình hệ thống (Linux, Windows).
+5. Nghiên cứu BigData, Data Mining
+6. Đánh giá sản phẩm ATTT
+19
+Viện Hàng không Vũ trụ Viettel
+1. Xử lý ảnh & AI
+2. Phát triển phần mềm ứng dụng/ kiểm thử
+3. Phát triển phần mềm nhúng
+4. Điện – Điện tử
+5. Điều khiển tự động
+Chia sẻ
+0
+Thông tin liên quan
+Phụ huynh chia sẻ về Trường: Tôi luôn dành cho USTH một tình cảm đặc biệt
+USTH vinh dự đón Phó Chủ tịch nước tham dự Lễ Khai giảng năm học 2022-2023
+Integration week 2022 chào đón tân sinh viên Gen 13

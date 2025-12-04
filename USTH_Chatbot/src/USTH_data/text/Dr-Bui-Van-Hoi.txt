@@ -1,0 +1,47 @@
+URL: https://usth.edu.vn/en/dr-bui-van-hoi-5033/
+Title: Dr. Bui Van Hoi
+================================================================================
+**Van Hoi Bui**
+
+**Qualifications**
+
+*   09/2002 – 09/2006: Bachelor of Analytical Chemistry, Hanoi University of Natural Science
+*   09/2008 – 07/2009: Master of Organic Materials Nanostructure and Durability, University of South Toulon-Var, France
+*   04/2010 – 12/2013: Ph.D. in Analytical Chemistry and Environment, University of Bordeaux 1, France
+*   08/2014 – Present: Lecturer and Researcher, University of Science and Technology of Hanoi
+
+**Teaching Interests**
+
+*   Environmental Analytical Chemistry (B2-AES)
+*   Applied Spectrometry for Environmental Analysis (B3-AES)
+*   Fundamental of Analytical Chemistry (B2-CHEM)
+*   Practical of Analytical Chemistry (B3-CHEM)
+*   Environmental Chemistry (M1-AES)
+*   Practical of Chemistry (B1)
+
+**Research Interests**
+
+*   Analytical Chemistry and Environment
+
+**Publications**
+
+*   **2022**
+    *   Bui, V. H., Vu, T. K., To, H. T., & Negishi, N. (2022). Application of TiO2-ceramic/UVA photocatalyst for the photodegradation of sulfamethoxazole. *Sustainable Chemistry and Pharmacy*, *26*, 100617.
+    *   Hoang, D. H., Hang, T. T., Thuy, N. T. M., Thu, B. T., Bui, V. H., & Huyen, T. T. T. (2022). Degradation of antibiotic sulfamethoxazole in aqueous media by UVA/TiO2 pure-brookite photocatalysis. *Vietnam Journal of Science and Technology*, *60*(2), 225-236.
+    *   Pham, D. C., Cao, T. M. D., Nguyen, M. C., Nguyen, T. D., Nguyen, V. H., Bui, V. H., & Nguyen, T. T. T. (2022). Integrating Photocatalysis and Microfiltration for Methylene Blue Degradation: Kinetics and Cost Estimation. *Chemical Engineering and Technology*, *45*(00), 1–12.
+*   **2021**
+    *   Pham, T. D., Bui, V. P., Pham, T. N., Le, T. M. D., Nguyen, K. T., Bui, V. H., & Nguyen, T. D. (2021). Removal of Anionic Azo Dye New Coccine Using Silica and Silica-gel with Surface Modification by Polycation. *Polymers*, *13*, 1536. [https://doi.org/10.3390/polym13101536](https://doi.org/10.3390/polym13101536)
+    *   Vu, C. T., Le, P. T., Chu, D. B., Bui, V. H., Phung-Thi, L. A., Nguyen, H. L. Y., Labanowski, J., Mondamert, L., Herrmann, M., & Behra, P. (2021). One-step purification/extraction method to access glyphosate, glufosinate, and their metabolites in natural waters. *Journal of Chromatography*, *462188*, S0021-9673(21)00312-5.
+    *   Bui, V. H., Vu, C.-T., Phung-Thi, L.-A., Nguyen, T. T., Nguyen, P. T., Mai, H., Le, P.-T., Nguyen, T.-H., Thanh Duong, D., Nguyen Thi, H., Le-Van, D., & Chu, D. B. (2021). Determination of Pharmaceutical Residues by UPLC-MS/MS Method: Validation and Application on Surface Water and Hospital Wastewater. *Journal of Analytical Methods in Chemistry*, 2021, 6628285.
+*   **2020**
+    *   Huong, M., Bui, V. H., Hue, N. T., & Thanh, D. T. M. (2020). Removal efficiency of Fe, Zn and Ni from wastewater of academic campus using hybrid constructed wetlands. *Vietnam Journal of Chemistry*, *58*(4), 547 – 552. DOI: 10.1002/vjch.202000026.
+    *   Mai, H., Maeght, J.-L., Bui, V. H., & Valentin, C. (2020). Assessment of heavy metal concentrations and its potential eco-toxic effects in soils and sediments in Dong Cao catchment Northern Vietnam. *Vietnam Journal of Earth Sciences*, *42*(2), 187-204. DOI: 10.15625/0866-7187/42/2/15046
+*   **2019**
+    *   Vu-Duc, N., Nguyen-Quang, T., Le-Minh, T., Nguyen-Thi, X., Tran, T. M., Vu, H. A., Nguyen, L.-A., Doan-Duy, T., Bui-Van, H., Vu, C.-T., Le-Van, D., Phung-Thi, L.-A., Vu-Thi, H.-A., & Chu, D. B. (2019). Multiresidue pesticides analysis in vegetables in Vietnam by ultrahigh performance liquid 1 chromatography in combination with high resolution mass spectrometry (UPLC-Orbitrap MS). *Journal of Analytical Methods in Chemistry*, 2019, 3489634. [https://doi.org/10.1155/2019/3489634](https://doi.org/10.1155/2019/3489634)
+    *   Bui, V. H., Duong, N. T., Anh, N. H., Dung, N. T., Thien, N. D., Cuong, N. H., Hiep, N. T., & Quynh, H. T. T. (2019). Granulation of aerobic granular sludge (AGS) using sequenching batch reactor (SBR) and their application on removal of paracetamol in wastewater. *V24, 4B/2019*, 131-136.
+*   **2016**
+    *   Bui, V. H., & Mazellier, P. (2016). Occurrence and photo-degradation of 9 pharmaceuticals residues in effluents of wastewater treatment plants. *Journal of Analytical Sciences, Vietnam*, *21*(4), 139-149.
+*   **2015**
+    *   Bui, V. H., & Mazzellier, P. (2015). Occurrence of 20 pharmaceutical residues in surface water of Seine River (France). *Journal of Analytical Sciences, Vietnam*, 96-105.
+*   **2005**
+    *   Tran, T. M. L., Nguyen, T. P., & Bui, V. H. (2005). The investigation of BDST mathematical model with respect to the Cu2+ fixed bed column adsorption of the modified coconut activated carbon by using nitric acid. *Proceeding of the second national conference on analytical sciences*. 14-15/12/2005, 39-45.

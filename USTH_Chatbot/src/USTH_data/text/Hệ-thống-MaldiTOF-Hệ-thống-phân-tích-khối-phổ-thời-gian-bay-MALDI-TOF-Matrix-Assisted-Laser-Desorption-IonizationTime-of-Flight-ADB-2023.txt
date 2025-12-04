@@ -1,0 +1,36 @@
+URL: https://usth.edu.vn/he-thong-malditof-he-thong-phan-tich-khoi-pho-thoi-gian-bay-maldi-tof-matrix-assisted-laser-desorption-ionization-time-of-flight-adb-2023-16610/
+Title: Hệ thống MaldiTOF Hệ thống phân tích khối phổ thời gian bay MALDI-TOF (Matrix-Assisted Laser Desorption Ionization/Time of Flight) ADB 2023
+================================================================================
+Hệ thống MaldiTOF Hệ thống phân tích khối phổ thời gian bay MALDI-TOF (Matrix-Assisted Laser Desorption Ionization/Time of Flight) ADB 2023
+Model: MALDI Biotyper – BD sirius IVD System (MALDI Biotyper sirius one BD)
+Hãng sản xuất : Bruker Daltonics GmbH & Co. KG
+Nhà cung cấp : Becton Dickinson Holdings Pte Ltd
+Năm sản xuất : 2021 trở đi
+Giới thiệu
+–
+Việc kết hợp MALDI Biotyper vào quy trình của QC dẫn đến tận dụng đáng kể nguồn tài nguyên vì nó thay thế phương pháp định danh hóa học và sinh hóa truyền thống.
+Quy trình công việc MALDI Biotyper được thiết kế sao cho mạnh mẽ và dễ dàng thao tác nhất.
+–
+Chỉ cần một vài bước đơn giản để định danh vi sinh vật ở mức cao và đáng tin cậy.
+–
+Quá trình thu thập khối phổ và so sánh với phổ đã được chuẩn hóa, dẫn đến việc định danh vi sinh vật có độ chính xác cao trong mỗi lần chạy.
+–
+Theo dõi toàn bộ quá trình có thể thực hiện nhờ sử dụng barcode của MALDI lên đĩa
+petri đang thử nghiệm.
+–
+Thông thường, không nhiều hơn một khuẩn lạc thuần từ đĩa nuôi cấy hoặc hoặc một phần nhỏ từ canh trường là bắt buộc. Toàn bộ phương pháp chỉ mất khoảng vài phút và ít hơn 1h cho 96 mẫu và cho kết quả nhanh hơn 24h so với những phương pháp truyền thống.
+– Sau khi có được dữ liệu phổ và phổ phù hợp thì hệ thống sẽ tạo ra một báo cáo trực quan với kết quả định danh cho từng mẫu.
+–
+Quy trình làm việc của MALDI Biotyper nhanh chóng và dễ thực hiện. Việc định danh
+vi sinh vật thì nhanh, nhạy và chính xác, và kết quả rất dễ giải thích. Ngoài việc tiết kiệm chi phí về thời gian định danh giảm đáng kể, các phòng thí nghiệm được hưởng lợi từ chi phí cho mỗi xét nghiệm thấp hơn so với các phương pháp sinh hóa và phân tử truyền thống.
+Chức năng
+Định danh vi sinh bằng dấu ấn sinh học phân tử MALDI Biotyper định danh vi sinh bằng kỹ thuật khối phổ MALDI-TOF (Matrix-Assisted Laser Desorption Ionization/Time of Flight) để xác định dấu ấn protein duy nhất của mỗi vi sinh vật. Mẫu phổ đặc trưng của dấu ấn protein được dùng để định danh chính xác và tin cậy một loại vi sinh vật cụ thể bằng cách kết hợp hàng ngàn phổ tham chiếu từ các chủng vi sinh vật.
+Ứng dụng
+Ứng dụng định danh vi sinh vật như : Vi khuẩn Gram +/-, nấm men, nấm sợi, vi khuẩn lao
+Thông tin liên hệ
+Phòng Quản trị thiết bị
+Tel: (+84-24) 37 91 8510
+Email: emd@usth.edu.vn
+Địa chỉ: Phòng 718, tầng 7, tòa A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0

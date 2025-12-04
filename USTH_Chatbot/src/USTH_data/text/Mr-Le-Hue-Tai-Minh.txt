@@ -1,0 +1,45 @@
+URL: https://usth.edu.vn/en/mr-le-hue-tai-minh-5013/
+Title: Mr. Le Hue Tai Minh
+================================================================================
+## Qualifications
+
+*   Engineering Degree, Hanoi University of Science and Technology
+*   Master's Degree, Hanoi University of Science and Technology
+
+## Teaching Interests
+
+*   Automobile Structure
+*   Automobile Design
+
+## Research Interests
+
+*   Energy Efficiency of Hybrid Automobiles
+
+**Research Focus:**
+
+Hybrid cars are gaining popularity due to their fuel efficiency, particularly in traffic congestion. However, research on this advantage is limited. Fuel consumption is highly dependent on fluctuating and unstable driving conditions, varying by day, time period, and road type. Therefore, the research will employ:
+
+*   **Driving Simulators:** Using detailed models like CarSim and Fastsim for vehicle fuel estimation.
+*   **Data Analysis:** Comparing energy usage results from dynamic simulators with probe information and mobile fuel consumption data to validate simulation accuracy.
+
+## Selected Publications
+
+**International Publications**
+
+*   Le Hue Tai Minh, Dam Hoang Phuc, Le Van Nghia, “Experimental evaluation of Hybrid Vehicle fuel economy in real driving cycles: a case study in Hanoi”, *International Review of Mechanical Engineering (IREME)*, Vol. 17, No.8, ISSN 1970-8734, 2023, https://doi.org/10.15866/ireme.v17i8.23772
+*   Le Thanh Nhan, Dam Hoang Phuc, Le Hue Tai Minh, V. Kharytonchyk, V. A. Kusyak, Nguyen Thanh Cong, ” The Influence of Road Adhesion Coefficient on Energy Consumption and Dynamics of Battery Electric Vehicles”, *Science and Technique*, số 2, V.23, 2024, https://doi.org/10.21122/2227-1031-2024-23-2-151-162
+
+**National Publications**
+
+*   Le Hue Tai Minh, Dam Hoang Phuc, Le Thanh Nhan, Nguyen Van Hieu, “Evaluation of Regenerative Braking Energy for Electric Vehicles in different Driving Cycle”, *Transport and Communications Science Journal*, Special issue, p.199-206, 2023.
+*   Le Hue Tai Minh, Le Van Nghia, Dam Hoang Phuc, Trinh Ngoc Anh, “Assessment of Energy Consumption Calculation Models for Electric Vehicles in different Driving cycles”, *Transport and Communications Science Journal*, Special issue, p.191-198, 2023.
+*   Le Van Nghia, Dam Hoang Phuc, Le Hue Tai Minh, Nguyen Trung Dat, Nguyen Tien Dat, “Prediction of Fuel Consumption for Hybrid Electric Vehicles using the Averaging method”, *Vietnam Mechanical Engineering Journal*, No. 2815-5505, 2022.
+*   Le Van Nghia, Dam Hoang Phuc, Le Hue Tai Minh, Nguyen Quoc Trieu, Bui The Dat, “An Energy Consumption Calculation Method for Electric Vehicles on given Driving Cycle”, *Vietnam Mechanical Engineering Journal*, No. 2815-5505, 2022.
+*   Lê Huệ Tài Minh, Lê Văn Nghĩa, Đàm Hoàng Phúc, bài báo “Xây dựng mô hình tính toán năng lượng tiêu thụ cho các loại xe sử dụng nguồn năng lượng khác nhau” đăng trên *Tạp chí Cơ khí Việt Nam* số 9 năm 2020.
+
+**Conferences**
+
+*   Le Van Nghia, Le Hue Tai Minh, Dam Hoang Phuc, Duong Ngoc Khanh, Bui The Dat, “The efficiency of changing traditional vehicle by EVs on taxi service: A case study on the energy consumption and emission levels in Hanoi city”, *International Conference on Engineering Research and Applications (ICERA)*, 2023.
+*   Le Van Nghia, Le Hue Tai Minh, Nguyen Thanh Tung, Nguyen Van Hieu, “Calculation of vehicle energy consumption on driving cycles using ADVISOR tool”, *АВТОТРАКТОРОСТРОЕНИЕ И АВТОМОБИЛЬНЫЙ ТРАНСПОРТ*, số 978-985-583-994-2, 2023.
+*   Le Thanh Nhan, Le Hue Tai Minh, Dam Hoang Phuc, Nguyen Thanh Tung, “An overview of EVs regenerative braking energy calculation”, *АВТОТРАКТОРОСТРОЕНИЕ И АВТОМОБИЛЬНЫЙ ТРАНСПОРТ*, số 978-985-583-994-2, 2023.
+*   Le Hue Tai Minh, Le Van Nghia, Nguyen Thanh Tung, Dam Hoang Phuc, “Calculation of regenerative braking energy during EV’s driving cycles by using FASTSim in a case of Hanoi city”, *АВТОТРАКТОРОСТРОЕНИЕ И АВТОМОБИЛЬНЫЙ ТРАНСПОРТ*, số 978-985-583-994-2, 2023.

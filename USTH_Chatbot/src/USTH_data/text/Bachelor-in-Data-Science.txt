@@ -1,0 +1,101 @@
+URL: https://usth.edu.vn/en/category/academic-departments-and-centers/department-of-information-and-communication-technology-ict/training-ict/bachelor-ict/data-science/
+Title: Bachelor in Data Science
+================================================================================
+## Bachelor in Data Science
+
+**1. Program Introduction:**
+
+The Fourth Industrial Revolution (Industry 4.0) emphasizes interconnectivity, automation, and real-time data exchange.  The exponential growth of big data from the Internet of Things (IoT) and Artificial Intelligence (AI) presents significant opportunities.  Analyzing this data provides valuable insights, leading to benefits in business, scientific research, and areas like natural disaster prediction and epidemic forecasting.
+
+Data science is a rapidly growing field, attracting significant investment in sectors like Science & Technology, Marketing, Banking & Finance, and Insurance. This field is in high demand globally, especially in Vietnam.  Harvard Business Review has identified Data Science as a leading profession of the 21st century. In the US, Data Science consistently ranks among the top recruited and highest-paying occupations.  The Bachelor Program in Data Science at USTH is designed to meet the growing need for skilled professionals in this area, building upon USTH's strengths in information technology, statistics, and big data analysis.
+
+**2. Program Curriculum:**
+
+The program is a 3-year (6-semester) program:
+
+*   **Year 1 (60 credits):** Provides foundational knowledge in Science & Technology.
+*   **Year 2 (60 credits):** Focuses on ICT and Applied Mathematics, core components of Data Science.
+*   **Year 3 (60 credits):** Specialization in applied data science within scientific and technological disciplines such as Biotechnology, Environmental Science, Remote Sensing, and Applied Mathematics.
+
+**Course Breakdown:**
+
+| No. | Course Name                          | Group    | ECTS |
+|-----|--------------------------------------|----------|------|
+| **Semester 1: 29 ECTS**                  |          |      |      |
+| 1   | English                              | Language | 8    |
+| 2   | Management Sciences                  | MS       | 2    |
+| 3   | Linear Algebra                       | MATHS    | 4    |
+| 4   | Introduction to Informatics          | ICT      | 3    |
+| 5   | Fundamental Physics I                | PHYSICS  | 4    |
+| 6   | Cellular Biology                     | BIOLOGY  | 4    |
+| 7   | General Chemistry I                  | CHEMISTRY| 4    |
+| **Semester 2: 31 ECTS**                  |          |      |      |
+| 1   | Basic Programming                    | ICT      | 4    |
+| 2   | Calculus I                           | MATHS    | 4    |
+| 3   | Fundamental Physics II               | PHYSICS  | 4    |
+| 4   | Genetics                             | BIOLOGY  | 3    |
+| 5   | General Chemistry II                 | CHEMISTRY| 4    |
+| 6   | Introduction to Algorithms         | ICT      | 3    |
+| 7   | Computer Architecture                | ICT      | 3    |
+| 8   | Calculus II                          | MATHS    | 3    |
+| 9   | Discrete Mathematics                 | MATHS    | 3    |
+| **Semester 3: 32 ECTS**                  |          |      |      |
+| 1   | Management Sciences                  | MS       | 2    |
+| 2   | French                               | Language | 8    |
+| 3   | Probability                          | MATHS    | 3    |
+| 4   | Numerical Methods                    | MATHS    | 3    |
+| 5   | Data Structures and Algorithms       | ICT      | 3    |
+| 6   | Object-oriented Programming        | ICT      | 4    |
+| 7   | Fundamentals of Databases            | ICT      | 3    |
+| 8   | Machine Learning and Data Mining I   | DS       | 3    |
+| 9   | Signal and Systems                   | ICT      | 3    |
+| **Semester 4: 28 ECTS**                  |          |      |      |
+| 1   | Advanced Programming                 | ICT      | 4    |
+| 2   | Algebraic Structures                 | MATHS    | 3    |
+| 3   | Statistics                           | MATHS    | 3    |
+| 4   | Introduction to Artificial Intelligence| DS       | 3    |
+| 5   | Image Processing                     | DS       | 3    |
+| 6   | Machine Learning and Data Mining II  | DS       | 3    |
+| 7   | Software Engineering                 | ICT      | 3    |
+| 8   | Fundamentals of Optimization          | MATHS    | 3    |
+| 9   | Applied Statistics and Experimental Design| MATHS    | 3    |
+| **Semester 5: 30 ECTS**                  |          |      |      |
+| 1   | Management Sciences                  | MS       | 2    |
+| 2   | French                               | Language | 7    |
+| 3   | Fundamentals of Data Science         | DS       | 3    |
+| 4   | Advanced Databases                   | ICT      | 3    |
+| 5   | Distributed Systems                  | ICT      | 3    |
+| 6   | Computer Vision                      | DS       | 3    |
+| 7   | Data Visualization                   | DS       | 3    |
+| 8   | Web/Text Mining                      | DS       | 3    |
+| 9   | Introduction to Bioinformatics       | Applied DS| 3    |
+| **Semester 6: 30 ECTS**                  |          |      |      |
+| 1   | Analysis of Spatial and Temporal Data| Applied DS| 3    |
+| 2   | Natural Language Processing          | Applied DS| 3    |
+| 3   | Time Series Data and Analysis        | Applied DS| 3    |
+| 4   | Graph Analytics for Big Data         | Applied DS| 3    |
+| 5   | Machine Learning in Medicine         | Applied DS| 3    |
+| 6   | Group Project                        | DS       | 3    |
+| 7   | Internship                           | DS       | 12   |
+
+**Program Highlights:**
+
+*   Students will gain expertise in data mining, machine learning, visualization, predictive modeling, statistics, and analysis, along with proficiency in statistics-oriented programming languages and big data tools.
+*   The program emphasizes practical skills with a balanced teaching approach: approximately 50% theory and 50% practical work. In "theory-oriented" courses, this ratio may be 70% lectures and 30% practical work.
+*   The program is entirely taught in English, creating an international learning environment. This provides advantages in self-study and research.
+*   Internships (full-time) are available in companies or laboratories, facilitated by USTH's partnerships.
+*   Students will also develop professional working skills, logical thinking, and soft skills such as presentation, teamwork, leadership, and report writing, preparing them for the international job market.
+
+**3. Career Opportunities:**
+
+Graduates are well-prepared for roles such as:
+
+*   Data Analyst
+*   Data Engineer
+*   Database Administrator
+*   Machine Learning Engineer
+*   Data Scientist
+*   Data Architect
+*   Statistician
+*   Business Analyst
+*   Data and Analytics Manager

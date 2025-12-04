@@ -1,0 +1,25 @@
+URL: https://usth.edu.vn/en/national-defense-and-security-education-5193/
+Title: National defense and security education
+================================================================================
+## National Defense and Security Education Program
+
+**Subject Code:** QP1.001
+
+**Subject:** National Defense and Security Education
+
+**Total Hours:** 165
+
+**Modules:**
+
+| No. | Content                                                                    | Hours |
+|-----|-----------------------------------------------------------------------------|-------|
+| 1   | National Defense and Security Policy of the Communist Party of Vietnam      | 30    |
+| 2   | Defense and Security Mission                                               | 30    |
+| 3   | General Military, Tactics, Pistol Shooting Techniques and Use of Grenades | 85    |
+| 4   | General Understanding of the Army                                          | 20    |
+
+**Program Details:**
+
+*   **Duration:** 3 weeks (typically after the end of the first year)
+*   **Venue:** Quan su Bo Tu lenh Thu do School, Son Tay, Hanoi
+*   **Participants:** All Vietnamese students of the formal training system

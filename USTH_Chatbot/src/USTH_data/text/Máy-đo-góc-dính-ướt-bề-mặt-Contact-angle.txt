@@ -1,0 +1,49 @@
+URL: https://usth.edu.vn/may-do-goc-dinh-uot-be-mat-contact-angle-16528/
+Title: Máy đo góc dính ướt bề mặt (Contact angle)
+================================================================================
+Máy đo góc dính ướt bề mặt (Contact angle)
+Model: DSA25S
+Nhà sản xuất: KRUSS
+Năm sản xuất: 2020
+Thông số kỹ thuật
+–
+Hiệu năng:
++ 150 fps tại 1200 × 1200 px
++ 500 fps tại 1200 × 350 px
++ 800 fps tại 1200 × 200 px
++ 2000 fps tại 1200 × 60 px
+–
+Hệ quang:
++ Phóng đại 6.5X
++ Góc quan sát: ±3o
++ Trường nhìn: 3.2mm x 3.2mm tới 18.5 x 18.5mm.
+–
+Nguồn sáng:
++ LED đơn sắc công suất cao
++ Bước sóng: 470nm
++ Trường sáng: Ø42mm.
+–
+Hệ thống định liều điều khiển bằng phần mềm:
++ Tốc độ tiêm: 10-900µL với xy lanh thủy tinh
++ Độ phân giải: 0.1µL.
+–
+Bộ nghiêng điều khiển bằng phần mềm:
++ Dải nghiêng: 0-90o
++ Độ phân giải: 0.01o
++ Độ chính xác: 0.5o
+–
+Góc tiếp xúc: 0 – 180o, độ phân giải: 0.01o, độ chính xác: 0.3o.
+–
+Độ căng bề mặt: 0.01-2000mN/m, độ phân giải: 0.01mN/m, độ chính xác: 0.3mN/m.
+Chức năng
+– Đo góc tiếp xúc động và tĩnh.
+– Xác định độ thấm ướt bề mặt.
+– Xác định năng lượng bề mặt riêng của bề mặt rắn.
+– Xác định sức căng bề mặt và ứng sức mặt phân cách của chất lỏng.
+Thông tin liên hệ
+Phòng Quản trị thiết bị
+Tel: (+84-24) 37 91 8510
+Email: emd@usth.edu.vn
+Địa chỉ: Phòng 718, tầng 7, tòa A21, Trường Đại học Khoa học và Công nghệ Hà Nội
+Chia sẻ
+0

@@ -1,0 +1,21 @@
+URL: https://usth.edu.vn/en/academic-departments-and-centers/department-of-applied-engineering-and-technology/events-aet/
+Title: Events AET
+================================================================================
+Here's the cleaned and formatted version of the text, preserving all the important information:
+
+**Events: AET**
+
+*   **02**
+    *   **Seminar Series:** Chemical Applications to Solve Energy Problems
+    *   **Date:** 02/Apr/2019
+    *   **Time:** 4:00 PM - 5:30 PM
+
+*   **23**
+    *   **Seminar:** Mechatronics in Vibration Damping Systems
+    *   **Date:** 23/Nov/2018
+    *   **Time:** 9:00 AM - 10:30 AM
+
+*   **03**
+    *   **Workshop:** Nearly Zero Energy Building
+    *   **Date:** 03/Apr/2018
+    *   **Time:** 3:00 PM - 5:00 PM

@@ -1,0 +1,45 @@
+URL: https://usth.edu.vn/en/dr-nguyen-hoang-ha-6264/
+Title: Dr. Nguyen Hoang Ha
+================================================================================
+## Qualifications
+
+**Education:**
+
+*   **2013 - 2016:** Aix-Marseille University, France
+    *   **Major:** Computer Science
+    *   **Degree:** PhD
+*   **2005 - 2008:** VNU University of Engineering and Technology
+    *   **Major:** Information Technology
+    *   **Degree:** Master
+*   **2001 - 2005:** VNU University of Engineering and Technology
+    *   **Major:** Information Technology
+    *   **Degree:** Bachelor
+
+## Research Interests
+
+*   Computer Graphics
+*   Computer Vision
+*   Machine Learning
+*   Neural Networks
+
+## Publications
+
+1.  Hoang Ha Nguyen, Bich Hai Ho, Hien Phuong Lai, Hoang Tung Tran, Anne Laure Bañuls, Jorian Prudhomme, Huu Ton Le, "A lightweight keypoint matching framework for insect wing morphometric landmark detection", *Ecological Informatics*, Volume 70, 2022, 101694, ISSN 1574-9541, https://doi.org/10.1016/j.ecoinf.2022.101694.
+
+2.  V. -N. Huynh and H. -H. Nguyen, “Fast pornographic video detection using Deep Learning,” 2021 RIVF International Conference on Computing and Communication Technologies (RIVF), 2021, pp. 1-6, doi: 10.1109/RIVF51545.2021.9642154.
+
+3.  Tôn, L., & Hà, N. (2020). Phân loại chữ số cho các camera nhận diện biển báo giao thông tại Việt Nam. *TNU Journal of Science and Technology, 225*(06), 451-458. Truy xuất từ http://jst.tnu.edu.vn/jst/article/view/3147
+
+4.  H. H. Nguyen, B. Desbenoit, and M. Daniel, Realistic urban road network modelling from GIS data. Accepted to *Eurographics Workshop on Urban Data Modelling and Visualization* 2016, Liège, Belgium, December 8th 2016.
+
+5.  Nguyen Thi Thu, Vuong Quang Phuong, Nguyen Hoang Ha, and Hoang Do Thanh Tung. Improving the Accuracy in Wifi-based Indoor Positioning with Kalman, In the proceeding of the national conference on some selected issues in information and communication technology, Hanoi, October 2016, p. 146-150.
+
+6.  H. H. Nguyen, B. Desbenoit, and M. Daniel. Realistic road path reconstruction from GIS data, *Computer Graphics Forum* (in ISI), 33(7):259–268, 2014.
+
+7.  Huu-Nghi Le, Hoang-Ha Nguyen, and Do-Thanh-Tung Hoang. A model of DB Transforming Tool for online Applications, The 4th International Conference FITAT 2011, page 135-139, Cheongju, South Korea, May 2011, p. 135-139.
+
+8.  Hoang-Ha Nguyen, Huu-Nghi Le, and Do-Thanh-Tung Hoang. Model of Reporting tool as a Service, The 4th International Conference FITAT 2011, Cheongju, South Korea, May 2011, p. 16-18.
+
+9.  Dang Huu Dao, Nguyen Hoang Ha, Nguyen Minh Tuan, Hoang Do Thanh Tung, On a database denormalization process, *Journal of Computer Sciene and Cybernetics*, volume 25 S2 (2009), p.188-200.
+
+10. Ninh-Thuan Truong, Hoang-Ha Nguyen, Mai-Thuong Tran, and Viet-Ha Nguyen. Verifying the compatibility of components, Workshop of Vietnam-Japan on Software Engineering (JVSE), 2007, p. 37-46.

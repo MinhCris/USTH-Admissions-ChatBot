@@ -1,0 +1,20 @@
+URL: https://usth.edu.vn/en/dr-nghiem-thi-phuong-6283/
+Title: Dr. Nghiem Thi Phuong
+================================================================================
+**Qualifications**
+
+*   **2008:** Engineer degree in Information Technology, Hanoi University of Science and Technology (HUST), Vietnam.
+*   **2014:** Ph.D. in Computer Science, IRIT laboratory, Institute National Polytechnique de Toulouse, France.
+
+**Research Interests**
+
+*   Image Processing
+*   Data Mining
+*   Machine Learning
+*   Information Retrieval
+
+**Publications**
+
+*   Nguyen, C. C., Tran, G. S., Nguyen, V. T., Burie, J.-C., & Nghiem, T. P. (2021). Pulmonary Nodule Detection based on Faster R-CNN with Adaptive Anchor Box. *IEEE Access*.
+*   Tran, G. S., Viet, K. Q., & Nghiem, T. P. (2022). Convolutional Neural Network for Classification of Skin Cancer Images. In *Machine Learning and Deep Learning Techniques for Medical Science* (book series). CRC Press | Taylor & Francis Group, USA.
+*   Tran, G. S., Nghiem, T. P., Nguyen, V. T., Luong, C. M., & Burie, J.-C. (2019). Improving Accuracy of Lung Nodule Classification Using Deep Learning with Focal Loss. *Journal of HealthCare Engineering*, *2019*, Article ID 5156416, 9 pages.

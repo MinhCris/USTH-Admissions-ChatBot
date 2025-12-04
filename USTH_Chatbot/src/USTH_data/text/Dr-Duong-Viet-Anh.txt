@@ -1,0 +1,42 @@
+URL: https://usth.edu.vn/en/dr-duong-viet-anh-5022/
+Title: Dr. Duong Viet Anh
+================================================================================
+**Qualifications**
+
+*   Bachelor's Degree in Mechanical Engineering, Hanoi University of Science and Technology
+*   Master's Degree in Mechanical Engineering, Institute of Technology Bandung, Indonesia
+*   PhD in Mechatronics Engineering, Da-Yeh University, Taiwan
+
+**Teaching Interests**
+
+*   Introduction to Mechatronics
+*   General Mechanics of Rigid Solids
+*   PLC Programming
+*   Sensors and Analytical Devices
+*   Applied Informatics in Electric and Energy Systems
+*   Electrical Energy Storage
+
+**Research Interests**
+
+*   **Robust Control Theory and Its Applications**
+
+    *   Focus: Dealing with systems exhibiting modeling uncertainty, which arises from discrepancies between the actual plant and the mathematical model used for controller design.
+    *   Motivation: Addressing the negative impacts of uncertainties (parameter variations, unmodeled dynamics, model approximations) and disturbances on system performance and stability.
+*   **Heat and Mass Transfer Enhancement in Mechanical Devices**
+
+    *   Focus: Improving the rate of transfer of mass, momentum, and thermal energy in various applications.
+    *   Applications: Industrial processes (shape optimization, performance enhancement in automobiles and aerodynamics), electronic devices (heat exchangers – heat sinks, immersion cooling systems).
+    *   Motivation: Addressing the limitations of existing heat exchangers in terms of heat transfer efficiency and performance to reduce energy consumption and associated costs.
+
+**Selected Publications**
+
+*   **International Publications**
+
+    *   Duong, V. A., & Tsai, Y. W. (2017). A Novel Interpretation of the Invariance Condition of Mismatched Uncertain Large-Scale Systems. *International Journal of Control, Automation and Systems*, *15*(4), 1577-1591.
+    *   Tsai, Y. W., & Duong, V. A. (2017). Necessary and Sufficient Invariance Conditions in Mismatched Uncertain Variable Structure Systems. *Journal of the Chinese Institute of Engineers*, *40*(5), 411-420.
+
+*   **Conferences**
+
+    *   Tsai, Y. W., Duong, V. A., & Phan, V. D. (2016). Two Sets of Switching Surfaces for a Class of Mismatched Uncertain Systems: An LMI approach. *Proceedings of IEEE International Conference on Control and Robotics Engineering*, Singapore.
+    *   Tsai, Y. W., Phan, V. D., & Duong, V. A. (2016). Sliding Mode Control for Active Magnetic Bearings of a Flywheel Energy Storage System. *Proceedings of IEEE International Conference on Control and Robotics Engineering*, Singapore.
+    *   Tsai, Y. W., Phan, V. D., Duong, V. A., Trang, N. C., & Chu, T. D. (2015). Model Predictive Control Nonlinear System of Active Magnetic Bearings for a Flywheel Energy Storage System. *Lecture Notes in Electrical Engineering*, Springer link, *Vol. 371*, 541-551.

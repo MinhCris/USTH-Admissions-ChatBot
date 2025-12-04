@@ -1,0 +1,29 @@
+URL: https://usth.edu.vn/en/management-science-program-5185/
+Title: Management Science Program
+================================================================================
+## Management Science Program
+
+**Overview:**
+
+This program aims to provide students with the essential knowledge, tools, and skills needed to navigate the transition to sustainability through science, technology, and innovation. The program will enhance students' understanding and experience, improving their ability to manage work in a scientific and logical manner.
+
+**Program Structure:**
+
+**Bachelor Program:**
+
+| Subject Code | Subject                                      | Credit | No. of Hours | Note                     |
+|-------------|----------------------------------------------|--------|-------------|--------------------------|
+| MS1.001     | Foundation of Economics                      | 2      | 20          | Choose 1 out of 2 courses |
+| MS1.002     | Fundamentals of Law and Law on Science and Technology of Vietnam | 2      | 20          |                           |
+| MS2.005     | Basic Principles of Project Management       | 2      | 20          | Choose 1 out of 2 courses |
+| MS2.006     | Intellectual Property Management             | 2      | 20          |                           |
+| MS3.001     | Scientific Writing and Communication         | 2      | 20          | Choose 1 out of 2 courses |
+| MS3.002     | Start-up                                      | 2      | 20          |                           |
+
+**Master Program:**
+
+| Subject Code | Subject                                            | Credit | No. of Hours |
+|-------------|----------------------------------------------------|--------|-------------|
+| MMS1.1      | Science and Technology Management                 | 1.5    | 20          |
+| MMS2.1      | Science and Technology Innovation Management       | 1.5    | 20          |
+| MMS2.2      | Research Methods in Science and Technology Studies | 1.5    | 20          |

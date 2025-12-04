@@ -1,0 +1,51 @@
+URL: https://usth.edu.vn/buoi-bao-ve-luan-van-thac-si-nganh-cong-nghe-thong-tin-va-truyen-thong-nam-2024-22302/
+Title: Buổi bảo vệ luận văn thạc sĩ ngành Công nghệ thông tin và Truyền thông năm 2024
+================================================================================
+Buổi bảo vệ luận văn thạc sĩ ngành Công nghệ thông tin và Truyền thông năm 2024
+Ngày 18 – 20/09/2024, Khoa Công nghệ thông tin và Truyền thông (USTH) đã tổ chức thành công buổi bảo vệ luận văn thạc sĩ ngành Công nghệ thông tin và Truyền thông cho các học viên của Khoa.
+Tham dự buổi bảo vệ luận văn thạc sĩ có sự hiện diện của TS. Trần Giang Sơn – Đồng Trưởng khoa Khoa Công nghệ thông tin và Truyền thông (ICT), GS. Lilian Aveneau – Đại học Poitiers (Pháp), với tư cách là Chủ tịch Hội đồng đánh giá luận văn, đồng thời là điều phối chương trình thạc sĩ. Ngoài ra, Hội đồng còn có sự góp mặt của các giảng viên cơ hữu tại USTH cũng như các giáo sư, nhà nghiên cứu, giảng viên quốc tế thuộc các trường đại học đối tác Pháp
+(tham gia theo hình thức trực tuyến)
+với tư cách là phản biện.
+Nội dung đề tài của các học viên đều cập nhật những xu thế mới nhất trong lĩnh vực công nghệ thông tin, đồng thời có tính ứng dụng cao, có thể áp dụng rộng rãi trong nhiều lĩnh vực và ngành công nghiệp khác, góp phần phát triển khoa học công nghệ trong đời sống.
+Học viên
+Đề tài
+Phạm Minh Long
+Deep learning based methods for pan-sharpening of remote sensing images
+Nguyễn Thị Lý Linh
+Image processing methods for analysis of rice field fertilizer status using multispectral Image
+Hà Ngọc Linh
+College student dropout prediction and analysis
+Tạ Quang Hiếu
+Enhance the recognition of handwritten Vietnamese text using a transformer model.
+Nguyễn Xuân Tùng
+Deep Learning based Image Fusion Methods of Visible and Infrared Images for Object Detection tasks
+Phạm Phan Bách
+Regression methods for analysis of rice spectral reflectance data
+Nguyễn Tất Hùng
+Processing blood cell images using deep learning techniques
+Nguyễn Thành Đô
+VR Interaction Possibilities: Prototyping with SIMPLE’s Coupling Tool in Unity and GAMA
+Nguyễn Ngọc Hải
+Lane Segmentation Applied for Controlling Autonomous Vehicles Based on Deep Learning
+Nguyễn Đăng Minh
+Simulation of Climate in Vietnam and Southeast Asia
+Tạ Quang Minh
+Book recommendation with Collaborative Filtering
+Phạm Gia Phúc
+Skin cancer classification using deep learning
+Lê Chí Thành
+Building a 3D interior scanner with a LiDAR-equipped mobile phone
+Nguyễn Tự Tùng
+Collaborative filtering approach using sequential mining in recommendation system
+Sau phần thuyết trình của học viên, các thành viên trong Hội đồng đã đưa ra nhận xét, gợi ý và định hướng giúp các bạn tiếp tục phát triển hướng nghiên cứu tiếp theo trong tương lai. Theo đánh giá của Hội đồng, hầu hết các học viên thạc sĩ đã có quá trình học tập, nghiên cứu nghiêm túc, trình bày được những kết quả nghiên cứu có giá trị và tính ứng dụng cao trong thực tiễn.
+Kết thúc buổi bảo vệ, các học viên đã gửi lời cảm ơn đến đội ngũ giảng viên của Khoa vì đã luôn tận tình hướng dẫn và hỗ trợ các bạn trong suốt thời gian học tập, nghiên cứu tại USTH.
+Chúc các học viên thạc sĩ ICT sẽ tiếp tục gặt hái nhiêu thành công trên con đường sự nghiệp tiếp theo!
+Thông tin chương trình đào tạo thạc sĩ ngành Công nghệ thông tin và Truyền thông:
+tại đây
+Một số hình ảnh trong buổi bảo vệ:
+Chia sẻ
+0
+Thông tin liên quan
+Hoàng Minh Chí: “Montpellier cho em những ưu đãi đặc biệt”
+Phiêu lưu ký tại Toulouse (Pháp) của chàng trai ngành Khoa học dữ liệu
+Chinh phục học bổng Eramus+ cùng cô sinh viên ngành Khoa học dữ liệu

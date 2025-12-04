@@ -1,0 +1,42 @@
+URL: https://usth.edu.vn/en/dr-nguyen-thi-kieu-oanh-6890/
+Title: Assoc. Prof. Nguyen Thi Kieu Oanh
+================================================================================
+**Qualifications**
+
+*   **2023:** Associate Professor, Department of Life Sciences, University of Science and Technology of Hanoi, Vietnam
+*   **2020:** Deputy Director of Department of Life Sciences, University of Science and Technology of Hanoi, Vietnam
+*   **2018:** Visiting Researcher, RIKEN, Japan
+*   **2015:** Visiting Researcher, Department of Biology, University of York, United Kingdom
+*   **2014:** Lecturer, Department of Life Sciences, University of Science and Technology of Hanoi, Vietnam
+*   **2013:** PhD in Plant Biology, University of Picardie Jules Verne, Amiens, France
+*   **2009:** Pharmacist Degree in General Pharmacy, Hanoi University of Pharmacy
+
+**Research Interests**
+
+*   **Plant Metabolomics:** Small molecule extraction, isolation and derivatization, chromatographic separation, detection by mass spectrometry and use of algorithms in R to facilitate mining complex metabolomics data, including correlation networks, multivariate analysis, and molecular networking to identify active natural products, ensure the quality control of herbal medicines, and understand metabolic pathway responses to changing environments.
+*   **Natural Product-Based Drug Discovery:** Extraction and isolation of natural compounds, followed by in-vitro and in-vivo bioassays.
+
+**Selected Publications**
+
+*   Nguyen, P. N., Do, T. Y., Do, T. N., Gontier, E., Le, L. N. H. T., Le, L. T. V. A., Mai, N. T. P., Sato, M., Hirai, M. Y., & Oanh, N. T. K. (2024). Widely targeted metabolomics reveals the species-specific, matureness-specific and postharvest-specific discriminations in the chemical profiles of Vietnamese endemic golden camellias. *International Journal of Food Science & Technology*.
+*   Phan, U. T. T., Nguyen, H. D., Nguyen, T. K. O., Tran, T. H., Le, T. H., & Tran, T. T. P. (2024). Anti-inflammatory effect of *Piper longum* fruit methanolic extract on lipopolysaccharide-treated RAW 264.7 murine macrophages. *Heliyon*.
+*   Osial, M., Wilczewski, S., Szulc, J., Nguyen, H. D., Nguyen, T. K. O., Skórczewska, K., Majkowska-Pilip, A., Żelechowska-Matysiak, K., Nieciecka, D., Pregowska, A., Nguyen, P. T., Tymoszuk, A., & Giersig, M. (2023). Nanohydroxyapatite Loaded with 5-Fluorouracil and *Calendula officinalis* L. Plant Extract Rich in Myo-Inositols for Treatment of Ovarian Cancer Cells. *Coatings*.
+*   Nguyen, K. O. T., Do, T., Dang, K. P., Sato, M., & Hirai, M. Y. (2023). Single-grain-based widely targeted metabolomics profiling of sixty-four accessions of Japanese wild soybean (*Glycin soja* Sieb. Et Zucc.). *International Journal of Food Science & Technology*.
+*   Nguyen, Q. H., Le, T. T. H., Nguyen, S. T., Nguyen, K. O., Quyen, D. V., Hayer, J., Bañuls, A. L., & Tran, T. T. T. (2023). Meta-analysis of putative plasmids in clinical multidrug-resistant *Escherichia coli* isolates from Vietnamese patients. *Frontiers in Microbiology*, *14*, 1640.
+*   Nguyen, V. P., Le, T. V. A., To, H. T. M., Nguyen, T. K. O., & Mai, N. T. P. (2023). Systemic adaptation of rice plants under low phosphate conditions. *Italian Journal of Agronomy*, *18*, 2181.
+*   Nghia, T. H., Khanh, V. T., Vu, C. T., Nguyen, N. T. K., Van Anh, N. T., Luyen, L. H., Negishi, N., Ouillon, S., & Hoi, B. V. (2023). Removal of carbamazepine in aqueous solution by TiO2 ceramic photo-catalyst under simulated solar light: kinetics, effects of environmental factors and degradation pathways. *Water*, *15*(8), 1583.
+*   Nguyen, T. H. T., Nguyen, H. D., Le, M. H., Nguyen, T. T. H., Nguyen, T. D., Nguyen, D. L., Nguyen, Q. H., Nguyen, T. K. O., Michalet, S., Dijoux-Franca, M. G., & Pham, H. N. (2023). Efflux pump inhibitors in controlling antibiotic resistance: Outlook under a heavy metal contamination context. *Molecules*, *28*(7), 2912.
+*   Fahmé, P., Ramadan, F., Le, D. T., Nguyen Thi, K. O., Ghayad, S. E., Hussein, N., Diaz, C., Croset, M., Clézardin, P., & Cohen, P. A. (2022). The intricate interplay between the ZNF217 oncogene and epigenetic processes shapes tumor progression. *Cancers*, *14*(24), 6043.
+*   Le, V. A., Mai Nga, T. P., Nguyen, P. N., & Nguyen, T. K. O. (2023). Genotypic and phenotypic diversity of endemic Golden Camellias collected from the North of Vietnam. *Chemistry & Biodiversity*, *20*(1), e202200843.
+*   Nguyen, P. N., Nguyen, T. K. O., Tran, D. Q., & Pham, T. H. (2023). Prediction of cytotoxicity against HepG2 by quantitative structure-activity relation (QSAR) modelling. *Trends in Sciences*, *20*(7), 5388.
+*   Nguyen Thi, K. O., Nguyen, P. L., Le, H. T., & Le, H. L. (2022). Discriminative chemical profiles of Shan Tuyet tea (*Camellia sinensis* var. *Shan*) and Sinensis tea (*Camellia sinensis* var. *sinensis*) collected in Ta Xua, Son La, Vietnam and their correlation with antioxidant activity. *Natural Product Communications*, *17*(9), 1-9.
+*   Nguyen, N. L., Bui, V. H., Pham, H. N., To, H. M., Dijoux-Franca, M. G., Vu, C. T., & Nguyen, T. K. O. (2022). Ionomics and metabolomics analysis reveal the molecular mechanism of metal tolerance of *Pteris vittata* dominating in a mining site of Thai Nguyen province, Vietnam. *Environmental Science and Pollution Research*, *29*(58), 87268-87280.
+*   Nguyen Thi, K. O., Le, T. H., Nguyen, H. D., Nguyen, Q. H., Do, T. Y., Mai, T. P. N., & Le, T. V. A. (2022). Phytochemical Composition and Potential Bioactivities of the Essential Oil from the Peels of *Paramignya trimera* (Oliv.) Guillaum from Vietnam. *Journal of Essential Oil Bearing Plants*, *25*(2), 273-281.
+*   Nguyen, T. K. O., Do, H. G., Duong, N. T., Nguyen, T. D., & Nguyen, Q. T. (2021). Geographical Discrimination of *Curcuma longa* in Vietnam Based on LC-HRMS Metabolomics. *Natural Product Communications*, *16*(10), 1-10. doi:10.1177/1934578X211045479
+*   Nguyen, T. K. O., Nguyen, N. L., Pham, H. N., Sawada, Y., Hirai, M. Y., Dauwe, R., & Dijoux-Franca, M. G. (2021). Development of a *Pteris vittata* compound database by widely targeted metabolomics profiling. *Biomedical Chromatography*, *35*(8), e5110. doi: 10.1002/bmc.5110. Epub 2021 Mar 26. PMID: 33675049.
+*   Nguyen, T. K. O., Marcelo, P., Gontier, E., & Dauwe, R. (2019). Metabolic markers for the yield of lipophilic indole alkaloids in dried woad leaves (*Isatis tinctoria* L.). *Phytochemistry*, *163*, 89-98.
+*   Vu, T. D., Jousse, C., Pawlicki-Jullian, N., Schiltz, S., Nguyen, T. K. O., Tran, T. L. M., Bouquet, L. A., Hehn, A., Boitel-Conti, M., Moussaron, J., Biteau, F., Assaf-Ducrocq, C., Robin, C., Bourgaud, F., Guckert, A., & Gontier, E. (2018). *Datura innoxia* plants hydroponically-inoculated with *Agrobacterium rhizogenes* display an enhanced growth and alkaloid metabolism. *Plant Science*, *277*, 166-176.
+*   Pham, H. N., Michalet, S., Bodilis, J., Nguyen, T. D., Nguyen, T. K. O., Le, T. P. Q., Haddad, M., Nazaret, S., & Dijoux-Franca, M. G. (2017). Impact of metal stress on the production of secondary metabolites in *Pteris vittata* and associated rhizosphere bacterial communities. *Environmental Science and Pollution Research*, *24*, 16735-16750.
+*   Nguyen, T. K. O., Jamali, A., Grand, E., Morreel, K., Marcelo, P., Gontier, E., & Dauwe, R. (2017). Phenylpropanoid profiling reveals a class of Hydroxycinnamoyl glucaric acid conjugates in *Isatis tinctoria* leaves. *Phytochemistry*, *144*, 127-140.
+*   Nguyen, T. K. O., Lanoue, A., Dauwe, R., & Gontier, E. (2015). Unraveling the biochemical mechanism underlying increased hyoscyamine levels in *Agrobacterium rhizogenes* induced hairy roots of *Datura innoxia*. *Phytochemistry*, *116*, 94-103.
+*   Nguyen, T.K.O., Dauwe, R., Bourgaud, F., & Gontier, E (2013). From bioreactor to entire plants: development of production systems for secondary metabolites; In Advances in Botanical Research; Ed. Guivarc’h; Biosynthesis of Alkaloids in Plants, Chapter 9: Bioengineering of alkaloid production in plant. *Advances in Botanical Research*, *68*, 205-230.

@@ -1,22 +1,19 @@
-import openai
-from openai import OpenAI
+import google.generativeai as genai
 import os
 import json
-from database import search_embeddings, collection
-from sentence_transformers import SentenceTransformer
+from database import search_embeddings
+from dotenv import load_dotenv
 
-openai.api_key = os.getenv("OPENAI_API_KEY")
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+load_dotenv()
+# Configure Gemini
+genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 def load_conversation(session_id):
     file_path = f"data/sessions/{session_id}.json"
     if os.path.exists(file_path):
         with open(file_path, 'r', encoding='utf-8') as f:
-            conversation = json.load(f)
-    else:
-        conversation = []
-    return conversation
-
+            return json.load(f)
+    return []
 
 def save_conversation(session_id, conversation):
     os.makedirs("data/sessions", exist_ok=True)
@@ -24,82 +21,67 @@ def save_conversation(session_id, conversation):
     with open(file_path, 'w', encoding='utf-8') as f:
         json.dump(conversation, f, ensure_ascii=False, indent=4)
 
-
 def create_embedding(text):
-    model = SentenceTransformer('all-MiniLM-L6-v2')
-    embedding = model.encode(text)
-    return embedding.tolist()
+    embedding_model = genai.get_model('embedding-001')
+    result = embedding_model.embed_content(text)
+    return result['embedding']
 
-
-async def generate_answer_stream(question, session_id=None, model_name="gpt-3.5-turbo"):
-    conversation = []
-    if session_id:
-        conversation = load_conversation(session_id)
-
-    # Tạo embedding cho câu hỏi
+async def generate_answer_stream(question, session_id=None, model_name="gemini-2.0-flash-lite"):
+    conversation = load_conversation(session_id) if session_id else []
+    
+    # Get relevant context
     query_embedding = create_embedding(question)
-    # Tìm kiếm các embeddings tương tự từ Milvus
     search_results = search_embeddings(query_embedding, top_k=5)
-    retrieved_texts = []
-    for result in search_results:
-        doc_id = result.id
-        retrieved_texts.append(f"Document ID: {doc_id}")
-
-    # Kết hợp các đoạn văn bản truy xuất được vào cuộc hội thoại
-    context = "\n".join(retrieved_texts)
-    conversation.append(
-        {"role": "user", "content": f"{question}\nContext:\n{context}"})
-
-    response = client.chat.completions.create(
-        model=model_name,
-        messages=conversation,
-        stream=True
-    )
-
-    # Gửi phản hồi dạng streaming
+    context = "\n".join(f"Document ID: {result.id}" for result in search_results)
+    
+    # Initialize model and generate response
+    model = genai.GenerativeModel(model_name)
+    chat = model.start_chat(history=conversation)
+    
+    response = chat.send_message(f"{question}\nContext:\n{context}", stream=True)
     assistant_reply = ""
+    
     for chunk in response:
-        if 'choices' in chunk:
-            delta = chunk['choices'][0]['delta']
-            if 'content' in delta:
-                text = delta['content']
-                assistant_reply += text
-                yield f"data: {text}\n\n"
-
-    # Lưu lại lịch sử hội thoại
+        if chunk.text:
+            assistant_reply += chunk.text
+            yield f"data: {chunk.text}\n\n"
+    
+    # Save conversation if session exists
     if session_id:
-        conversation.append({"role": "assistant", "content": assistant_reply})
+        conversation.extend([
+            {"role": "user", "content": question},
+            {"role": "assistant", "content": assistant_reply}
+        ])
         save_conversation(session_id, conversation)
 
-
-def generate_answer(question, search_results, session_id=None, model_name="gpt-3.5-turbo"):
-    conversation = []
-    if session_id:
-        conversation = load_conversation(session_id)
-
-    # # Tạo embedding cho câu hỏi
-    # query_embedding = create_embedding(question)
-    # # Tìm kiếm các embeddings tương tự từ Milvus
-    # search_results = search_embeddings(query_embedding, top_k=5)
-    # retrieved_texts = []
-    # for result in search_results:
-    #     doc_id = result.id
-    #     retrieved_texts.append(f"Document ID: {doc_id}")
-
-    # Kết hợp các đoạn văn bản truy xuất được vào cuộc hội thoại
-    # context = "\n".join(retrieved_texts)
-    conversation.extend(
-        [{"role": "system", "content": f"Dựa vào kết quả truy vấn tài liệu dưới đây để trả lời câu hỏi của người dùng. \nThông tin tài liệu: {search_results}"},
-        {"role": "user", "content": f"Câu hỏi: {question}\n{search_results}"}])
-
-    response = client.chat.completions.create(
-        model=model_name,
-        messages=conversation
+async def generate_answer(question, search_results=None, session_id=None, model_name="gemini-2.0-flash-lite"):
+    conversation = load_conversation(session_id) if session_id else []
+    
+    # Get relevant context if search_results not provided
+    if search_results is None:
+        query_embedding = create_embedding(question)
+        search_results = search_embeddings(query_embedding, top_k=5)
+    
+    # Format context from search results
+    context = "\n".join(f"=============== {result}" for result in search_results)
+    
+    # Initialize model and generate response
+    model = genai.GenerativeModel(model_name)
+    chat = model.start_chat(history=conversation)
+    print("CONTEXT: ", context)
+    response = chat.send_message(
+        f"Dựa vào kết quả truy vấn tài liệu dưới đây để trả lời câu hỏi của người dùng. \nThông tin tài liệu: {context}\n\nCâu hỏi: {question}"
     )
-    # Lưu lại lịch sử hội thoại
+    assistant_reply = response.text
+    
+    # Save conversation if session exists
     if session_id:
-        conversation.append({"role": "assistant", "content": response.choices[0].message.content.strip()})
+        conversation.extend([
+            {"role": "user", "content": question},
+            {"role": "assistant", "content": assistant_reply}
+        ])
         save_conversation(session_id, conversation)
-    return response.choices[0].message.content.strip()
+    
+    return assistant_reply
 
     

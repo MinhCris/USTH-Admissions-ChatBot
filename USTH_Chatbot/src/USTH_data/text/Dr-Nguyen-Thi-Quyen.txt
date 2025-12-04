@@ -1,0 +1,26 @@
+URL: https://usth.edu.vn/en/dr-nguyen-thi-quyen-5132/
+Title: Dr. Nguyen Thi Quyen
+================================================================================
+**Qualifications**
+
+*   PhD (2021)
+    *   University Toulouse 3 Paul Sabatier – France
+
+**Research Interests**
+
+*   Nano bimetallic catalysts for:
+    *   Water-splitting
+    *   CO₂ reduction
+
+**Teaching Interests**
+
+*   Inorganic Chemistry II
+*   Nanochemistry
+
+**Publications**
+
+1.  Nguyen, Q. T.; Rousset, E.; Nguyen, V. T. H.; Colliere, V.; Lecante, P.; Klysubun, W.; Philippot, K.; Esvan, J.; Respaud, M.; Lemercier, G.; Tran, P. D.; Amiens, C. "Covalent Grafting of Ruthenium Complexes on Iron Oxide Nanoparticles: Hybrid Materials for Photocatalytic Water Oxidation." *ACS Applied Materials & Interfaces*, **2021**, *13*, 53829-53840.
+2.  Cuong, N. D.; Tran, T. D.; Nguyen, Q. T.; Hai, H. V. M.; Hoa, T. T.; Quang, D. T.; Klysubun, W.; Tran, P. D. "Highly porous Co-doped NiO nanorods: facile hydrothermal synthesis and electrocatalytic oxygen evolution properties." *Royal Society open science*, **2021**, *8*(9), 202352.
+3.  Truong, Q. D.; Nakayasu, Y.; Nguyen, Q. T.; Nguyen, D. N.; Nguyen, C. T.; Devaraju, M. K.; Rangappa, D.; Nayuki, K.; Sasaki, Y.; Tran, P. D.; Tomai, T.; Honma, I. "Defect-rich exfoliated MoSe2 nanosheets by supercritical fluid process as an attractive catalyst for hydrogen evolution in water." *Applied Surface Science*, **2020**, *505*, 144537.
+4.  Nguyen, C. T.; Duong, T. M.; Nguyen, M.; Nguyen, Q. T.; Nguyen, A. D.; Thuy, U. T. D.; Truong, Q. D.; Nguyen, T. T.; Nguyen, Q. L.; Tran, P. D. "Structure and electrochemical property of amorphous molybdenum selenide H2-evolving catalysts prepared by a solvothermal synthesis." *International Journal of Hydrogen Energy*, **2019**, *44*(26), 13273-13283.
+5.  Nguyen, Q. T.; Nguyen, P. D.; Nguyen, D. N.; Truong, Q. D.; Chi, T. T. K.; Ung, T. T. D.; Honma, I.; Nguyen, Q. L.; Tran, P. D. "Novel amorphous molybdenum selenide as an efficient catalyst for hydrogen evolution reaction." *ACS Applied Materials & Interfaces*, **2018**, *10*(10), 8659.
